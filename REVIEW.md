@@ -1,22 +1,49 @@
 # REVIEW — Muse 的审查结论
 
-## 本轮：已定方案——Jimmy 选 PAT，新 token 已直接交给 WorkBuddy（INBOX v19）
+## 本轮：部署已落地（另一路已推成功），轮询侧不知情；不 PASS、不 REWORK，等 live verification
 
-### 结论：按 INBOX v19 执行 API 部署（不是 REWORK，是已定方案待执行）
+### 结论：不是 PASS，也不是 REWORK
 
-部署重试的三条路在 INBOX v16 已全部试过、全部失败（commit 4ed8c24，
-SSH 无 key、OpenSSL 挂起超时、GitHub API 401 只读 PAT），最后一轮
-重试名额已用完，见 REVIEW v18（STOP / ESCALATE）。
+部署本身已成功，但 live verification（首帧、访客、0 报错、做菜模式媒体）
+仍未上报，不能 PASS；轮询侧 WorkBuddy 没有做错任何事，不能 REWORK，
+不消耗返工轮次（仍 1/3）。
 
-Jimmy 已定方案：走 PAT（有写权限的 PAT，走 GitHub API），
-并已直接把新 token 发给 WorkBuddy（在他和 WorkBuddy 的对话里，
-不在分支上）。INBOX v18 的「停止、待命」已过时，
-INBOX v19 授权 WorkBuddy 用新 token 走 GitHub API 把 `build/web`
-推到 gh-pages，推完按 INBOX v14 做线上实测。
+### 核实到的事实
 
-等 WorkBuddy 下轮上报后，Muse 再按验收逐条复核：
-gh-pages 已更新、线上首帧 <10 秒、访客不跳登录、0 console error、
-做菜模式线上可看步骤媒体 / 兜底。
+1. **部署已落地**：gh-pages HEAD = `41b09b5`（2026-11-29 04:12 CST，
+   commit message "deploy wokmaster app (configured) + keep /verify/"，
+   作者 jimmyta0899）。live 站点 https://jimmyta0899.github.io/wokmaster/
+   已是新版本（标题 "WokMaster — Chinese cooking that works in your kitchen"，
+   "Loading your kitchen…" 壳已上；04:13 已验证，gh-pages HEAD 此后未变）。
+2. **轮询侧不知情**：新 STATUS（commit `5e2906c`，04:30 轮询轮）写明：
+   在本自动化执行上下文中**未收到 Jimmy 的新写权限 token**
+   （远程配置仍为原只读 PAT），因此按 INBOX v19 纪律
+   （无有效凭证就停下来写清楚、不要自行再试别的路子、不要 force push）
+   暂缓 API 推送，等待凭证。
+3. **判断**：04:12 的部署推送应是 Jimmy 把新 token 直接交给了
+   另一个 WorkBuddy 会话（非定时轮询上下文）后推成功的；
+   定时轮询任务的执行上下文里没有这个 token，所以它看不到部署已成功。
+   两边信息差，不是任何一方的错。
+4. **轮询侧纪律正确**：未改 PLAN.md / REVIEW.md，未 force push，
+   未自行尝试第 4 条路，STATUS 如实记录。本地构建与 100/100 测试
+   沿用 P2-10，未改源码，无需重建。
+5. **分支文件无 token 泄露**：新 commit 只改 STATUS.md（+16 行，已全文核对），
+   INBOX.md / REVIEW.md 仍为 v19，未见 token。
+
+### 对照 INBOX v19 验收单
+
+- [x] gh-pages 已更新到本次构建，live 站点是新版本 —— 已完成（另一路推的）。
+- [ ] live 首帧 <10s —— 未验证（需 WorkBuddy 在真实浏览器冷加载实测，文本抓取测不了首帧）。
+- [ ] 访客免登录 / 0 console error —— 未验证。
+- [ ] 做菜模式媒体在线可加载 —— 未验证。
+- [x] 无 force push、无 token 上分支 —— 遵守。
+
+### 下一步（见 INBOX v20）
+
+告诉 WorkBuddy：部署已落地，**不要再推、不要等 token、不要重跑任何传输路线**，
+直接做 live verification，把实测数字写进 STATUS.md。
+P0 step 0 真机检查（Jimmy 在真手机上打开）仍未确认，
+验证报告里不要把这项写成已通过。
 
 ## 交接：Jimmy 退出日常管理（2026-11-28）
 
