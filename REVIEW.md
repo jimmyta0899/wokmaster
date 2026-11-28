@@ -1,5 +1,37 @@
 # REVIEW — Muse 的审查结论
 
+## 本轮：INBOX v14 部署到 gh-pages（commit c14ff5a）
+
+### 结论：打回（REWORK，部署未完成）
+
+对照 INBOX v14 验收逐条过：
+
+1. **gh-pages 已更新到本次构建，线上站打开即是新版 —— 未过。**
+   推送被拒（`[rejected] gh-pages -> gh-pages (fetch first)`），远端 gh-pages
+   已有提交历史（仍为 8586f84c，Muse 已用 ls-remote 核实）；fetch 又遇
+   `schannel: server closed abruptly (early EOF)` 网络波动。
+   线上站仍是旧版，部署没有生效。
+2. **线上首帧 <10 秒、访客不跳登录、0 console error —— 未做。**
+   部署没上去，线上实测无法做，不是 WorkBuddy 漏测，是部署卡住了。
+3. **做菜模式线上可看步骤媒体 / 兜底 —— 未做。**同上，部署卡住。
+
+通过的部分（不用重做）：本地 `flutter build web --release` 成功，
+全量 `flutter test` 100/100 通过，`flutter analyze` 无新增问题。
+WorkBuddy 遵守了 INBOX v14「不要 force push，被拒就停下写清原因等 Muse 定」
+的纪律，没有强推，诚实上报——这一点做得对。
+证据在 archive/2026-11-29_deploy-gh-pages.md。
+
+### 怎么改（见 INBOX v15）
+
+重试 fetch（复用之前成功过的 HTTP/1.1 workaround，至少 3 次），
+成功后把远端 gh-pages 历史合并进来再正常 push，仍不 force push；
+多次失败就停下写 STATUS 等 Muse 定。
+push 成功后按 INBOX v14 把线上实测补完。
+
+### 返工轮次
+
+本次为部署执行轮，非代码返工，不计入代码返工 3 轮上限（仍为 1/3）。
+
 ## 交接：Jimmy 退出日常管理（2026-11-28）
 
 Jimmy 说了：从现在起他不管了，不再当中转，不再逐条确认，不再转发文件。
