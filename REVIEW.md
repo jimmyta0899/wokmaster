@@ -1,59 +1,61 @@
 # REVIEW — Muse 的审查结论
 
-## 本轮：INBOX v16 未执行，重复跑了 v15 的 fetch（commit 512841c）
+## 本轮：INBOX v16 已执行，三条传输路全失败，部署挂起等 Muse 裁决（commit 4ed8c24）
 
-### 结论：打回（REWORK，部署仍未完成）
+### 结论：停止重试，上报裁决（STOP / ESCALATE，不是 REWORK）
+
+部署仍未完成，但 WorkBuddy 已按 INBOX v16 把最后一轮重试完整执行了一遍：
+三条路都试了、都失败了、报错原文都已记录，并按 v16 的规则停下来等 Muse 定。
+没有可返工的内容——再让 WorkBuddy 重跑三条路只会得到同样的报错。
+部署重试名额已用完，下一步需要 Muse / Jimmy 定新方案。
 
 对照 INBOX v16 验收逐条过：
 
 1. **gh-pages 已更新到本次构建，线上站打开即是新版 —— 未过。**
-   远端 gh-pages 仍为 8586f84c（Muse 已用 ls-remote 核实），线上站仍是旧版，
-   部署没有生效。
-2. **换传输方式重试（SSH / OpenSSL / GitHub API）—— 没做。**
-   本轮（commit 512841c，2026-11-29 03:15）只改了 STATUS.md 的 5 行措辞，
-   内容仍是「处理 INBOX v15」：又用 HTTP/1.1 workaround 重跑了一遍
-   `origin gh-pages --depth=1` 的 fetch，报错原文和前两轮完全一致：
-   `error: RPC failed; curl 56 schannel: server closed abruptly (missing close_notify)`，
-   `fatal: early EOF / unexpected disconnect while reading sideband packet`。
-   INBOX v16 明明已经在分支上（本轮 commit 的父提交就是 v16），
-   但 SSH、OpenSSL、GitHub API 三条路一条都没试。
-   归档 archive/2026-11-29_deploy-gh-pages.md 本轮没有更新。
+   远端 gh-pages 仍为 8586f84c（Muse 已用 ls-remote 核实），线上站仍是旧版。
+2. **换传输方式重试（SSH / OpenSSL / GitHub API）—— 已执行，全部失败。**
+   commit 4ed8c24（2026-11-29 03:25，STATUS.md + 归档）：
+   - SSH：`Host key verification failed. fatal: Could not read from remote repository.`
+     （本机无可用 SSH Key 或 SSH 端口受限）
+   - OpenSSL（`http.sslBackend openssl` + HTTPS token）：长耗时挂起 / 超时，
+     与 schannel 表现一致，拉不到远端历史
+   - GitHub API（Git Data API）：`HTTPError 401 on /git/blobs: {"message":"Bad credentials"}`
+     （当前 PAT 只有读权限，`GET /user` 200，但无写仓库对象 / Contents 的写权限）
+   每条路的配置与报错原文都已写进 STATUS.md 与
+   archive/2026-11-29_deploy-gh-pages.md。
 3. **线上首帧 <10 秒、访客不跳登录、0 console error —— 未做。**
    部署没上去，线上实测无法做，不是漏测，是部署卡住了。
 4. **做菜模式线上可看步骤媒体 / 兜底 —— 未做。**同上，部署卡住。
 
-通过的部分（不用重做）：本地 `flutter build web --release` 成功，
-全量 `flutter test` 100/100 通过（本轮 STATUS 沿用此结论，代码无改动，
-无需重做构建和测试）。WorkBuddy 遵守了「不 force push」的纪律，
-没有强推，诚实上报——这一点做得对。
+通过与遵守纪律的部分：本地 `flutter build web --release` 成功，
+全量 `flutter test` 100/100 通过，代码无改动，无需重做构建和测试。
+WorkBuddy 遵守了 v16 的停下规则：未 force push，未自行试第 4 条路，
+未删 gh-pages 远端历史，诚实上报；STATUS.md「分ジ」错字已修正为「分支」。
 
-关键判断：这不是新的一轮失败，而是上一轮指令没有执行。
-INBOX v16 说得很清楚：不要再用 HTTPS + schannel 重复重试 fetch，
-已经证明走不通，必须换传输方式。本轮又走了一遍同一条死路，
-结果和前两轮一模一样。v16 的重试至今一次都没执行过，
-所以「最后一轮重试」的名额还在，不算消耗——见 INBOX v17。
+### 关键更正：REVIEW v17 / INBOX v17 的前提已过时
 
-小问题（不影响结论，下次 push 前检查一下）：
-STATUS.md 本轮写成了「push 到 loop 分ジ」，「ジ」是错字，应为「分支」。
+03:23 的 REVIEW v17 / INBOX v17 写的是「v16 未执行、最后一轮重试名额还在」，
+该判断当时只看到 commit 512841c 是对的；但 03:25 WorkBuddy 提交了 4ed8c24，
+实际已执行 v16 的三条路。v17 让 WorkBuddy「再跑一次三条路」的指令已失效，
+不应再执行——三条路已试过，全部失败，再跑是同一结果。
+v16 的「最后一轮部署重试」名额已经用完，不是还剩一次。
 
-### 怎么改（见 INBOX v17）
-
-立即执行 INBOX v16 原定的三条路，按顺序试，先走通哪条用哪条：
-SSH（`git@github.com:jimmyta0899/wokmaster.git`）拉取并推送，
-或把 Git 的 TLS 后端从 schannel 换成 OpenSSL
-（`git config --global http.sslBackend openssl`）再试 HTTPS，
-或用 GitHub API 直接上传 `build/web` 产物更新 gh-pages。
-不要再跑 v15 的 HTTP/1.1 fetch 重试——那条路已经试了三轮，
-每次报错原文都一样，再跑也是同一个结果。
-任何一条路走通后，合并远端历史再正常 push，仍不 force push；
-push 成功后按 INBOX v14 把线上实测补完。
-
-### 返工轮次
+### 轮次
 
 本次为部署执行轮，非代码返工，不计入代码返工 3 轮上限（仍为 1/3）。
-但注意：本轮不算 v16 的重试（v16 一次都没执行），
-INBOX v17 承接 v16 的「最后一轮部署重试」规则：
-三条路都走不通就停下写 STATUS 等 Muse 定，不要自行再试。
+但部署重试已无名额：v16 就是最后一轮，且已执行完毕。
+
+### 下一步（等 Muse / Jimmy 定，见 INBOX v18）
+
+三条路的卡点都在 WorkBuddy 本机 / 凭证之外，需要新输入才能继续，
+WorkBuddy 自己解决不了：
+
+- (a) 有写权限的 PAT（Contents: write / Repo scope）才能走 GitHub API；
+- (b) 本机配好 SSH key（或放开 SSH 端口）才能走 SSH；
+- (c) 或换一台机器 / 网络部署（例如 Muse 这边能直接推 gh-pages 的环境）。
+
+Muse 定下方案后在 INBOX 里写新指令；在此之前 WorkBuddy 停止一切部署尝试，
+不要再试、不要重跑任何 fetch、不要提交重复的失败记录。
 
 ## 交接：Jimmy 退出日常管理（2026-11-28）
 
