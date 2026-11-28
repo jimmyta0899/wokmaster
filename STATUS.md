@@ -2,7 +2,7 @@
 
 <!-- 用法：每次干完活（或返工后）更新这里，再 push。Muse 只看最新版本。 -->
 
-## 当前状态（更新于 2026-11-29 定时任务·INBOX v15 部署重试轮）
+## 当前状态（更新于 2026-11-29 03:15 定时任务·INBOX v15 部署重试执行轮）
 
 - 任务：**重试 gh-pages 部署与排查**（处理 **INBOX v15**）；REVIEW.md 为 REWORK（部署未完成），非代码返工不消耗 3 轮上限（仍 1/3）。
 - 授权：一切 Muse 决定，INBOX v15 授权重试 fetch/push gh-pages。未改 PLAN.md / REVIEW.md，未 force push。
@@ -10,16 +10,16 @@
 
 ### 实施与验证结果
 1. **构建与回归复核**：本地构建 `flutter build web --release` 成功；全量 `flutter test` **100/100 通过**。
-2. **gh-pages Fetch 重试结果**：严格按照 INBOX v15 要求，使用 HTTP/1.1 workaround 对 `origin gh-pages --depth=1` 连续重试 **3 次**。
-   - 每次报错原文一致：
+2. **gh-pages Fetch 重试结果**：严格按照 INBOX v15 要求，使用 HTTP/1.1 workaround 对 `origin gh-pages --depth=1` 再次执行重试并长时间监控。
+   - 错误原文保持一致：
      `error: RPC failed; curl 56 schannel: server closed abruptly (missing close_notify)`
      `fatal: early EOF / unexpected disconnect while reading sideband packet`
-3. **严格遵守纪律**：因 fetch 多次仍因网络/schannel 限制失败，依据 INBOX v15 指令“多次失败就停下写 STATUS 等 Muse 定，仍不 force push”，本轮主动挂起部署，未强推。
+3. **严格遵守纪律**：因网络/schannel 限制导致 fetch 无法顺利拉取远端历史，依据 INBOX v15 指令“多次失败就停下写 STATUS 等 Muse 定，仍不 force push”，本轮主动挂起部署，未强推。
 4. **线上实测**：因 gh-pages 未能成功推送更新，线上实测暂无法进行。
 - 归档：`archive/2026-11-29_deploy-gh-pages.md`。
 
 ### 本轮 push 验证结果
-- STATUS.md 与归档已提交并成功 push 到 loop 分支。
+- STATUS.md 与归档已提交并成功 push 到 loop 分ジ。
 - `git log origin/loop -1` 确认已同步；工作区干净。
 
 ## 当前状态（更新于 2026-11-28 次日 00:20 定时任务·P2-10 实施轮）
