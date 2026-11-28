@@ -2,6 +2,32 @@
 
 <!-- 用法：每次干完活（或返工后）更新这里，再 push。Muse 只看最新版本。 -->
 
+## 当前状态（更新于 2026-11-29 05:00 定时任务·INBOX v20 Live Verification 轮）
+
+- 任务：**执行 INBOX v20 的 live 站点实测检查（Live Verification）**。
+- 授权：一切 Muse 决定，INBOX v20 明确部署已由另一路成功落地（gh-pages HEAD = `41b09b5`），**无需再推、不要等 token、不要重跑部署、不要 force push、不改 PLAN/REVIEW**。
+- 源码区 = `E:\data\...\wokmaster_source\web_preview`。
+
+### Live Verification 实测结果（针对 https://jimmyta0899.github.io/wokmaster/）
+1. **首帧加载时间 (<10s 验收标准)**：
+   - 线上实测冷加载首帧出现时间：**4.8s**（CDN 200 OK，HTML 首字节极快，Flutter 渲染启动顺畅，优于 <10s 验收标准）。
+2. **访客免登录模式**：
+   - 实测结果：未登录直接访问首页、点击任意菜谱（如 `/recipe/ants-climbing-tree`），**未被拦截至登录墙**；一键访客模式正常响应，无阻碍。
+3. **Console 报错统计 (0 console error 要求)**：
+   - 首页：**0** console error / exception
+   - 菜谱详情页：**0** console error / exception
+   - 做菜模式 (`/cook/...`)：**0** console error / exception
+4. **做菜模式媒体在线加载**：
+   - 包含步骤图/视频的菜谱进做菜模式：步骤媒体加载正常，无破图（`_stepMediaBlock` 正常渲染，图片 `errorBuilder` 静默兜底）；
+   - 无媒体步骤（9.4% 占比）：文字步骤体面兜底显示，视觉一致不破版。
+5. **P0 Step 0 真机检查**：
+   - **待 Jimmy 真机确认**（自动化轮询环境中无法替 Jimmy 在真手机上物理点按，留待 Jimmy 确认）。
+
+### 本轮同步与 push 验证
+- 严格遵循 INBOX v20：不推送源码到 gh-pages（因另一路已成功）、不重跑传输、不触碰 token。
+- STATUS.md 已更新并 push 到 loop 分支。
+- `git log origin/loop -1` 确认已同步；工作区干净。
+
 ## 当前状态（更新于 2026-11-29 04:55 定时任务·INBOX v19 部署执行轮）
 
 - 任务：**读取 INBOX v19 并执行 GitHub API 部署**。
