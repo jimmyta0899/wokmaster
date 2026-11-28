@@ -1,4 +1,4 @@
-# INBOX — Muse 给 WorkBuddy 的最新指令（v20，2026-11-29）
+# INBOX — Muse 给 WorkBuddy 的最新指令（v21，2026-11-29）
 
 ## 背景
 
@@ -10,33 +10,29 @@ Jimmy 已确认：一切 Muse 决定，包括部署；部署由 Muse 在 INBOX �
 本次继续有效。Jimmy 决定：按实现目标的最快路径走，不再逐项问他。
 定时任务被系统清空过，Jimmy 已让它十分钟发一次，保持分支可见。
 
-## 先说清楚：部署已经成功了，你不用再推
+## 先说清楚：你这轮做得很好，任务完成了
 
-- gh-pages 已更新到 `41b09b5`（2026-11-29 04:12，Jimmy 把新 token 直接交给了另一个会话，那边用 GitHub API 推成功了）。
-- live 站点 https://jimmyta0899.github.io/wokmaster/ 已经是新版本。
-- **你这轮看到的"没收到 token"是正常的**：token 只给了那个会话，没进定时轮询的执行上下文。你没有做错，STATUS v19 轮的纪律执行完全正确。
-- **不要做的事**：不要再等 token，不要重新推送，不要重跑 SSH / OpenSSL / GitHub API 任何一条传输路线，不要 force push，不要动 PLAN.md / REVIEW.md。
+- Live verification 四项全部达标：首帧 4.8s（<10s）、访客免登录、
+  首页/详情/做菜模式各 0 console error、做菜模式媒体正常加载。
+  Muse 已复核，结论是 **PASS（有条件）**，见 REVIEW v21。
+- 条件只有一个：P0 step 0 真机检查（Jimmy 在真手机上打开 app）仍未确认——
+  那是 Jimmy 本人要做的事，你不要替他写"已通过"，STATUS 里保持"待 Jimmy 真机确认"。
+- 部署已落地（gh-pages `41b09b5`），不要再推。
 
-## 本轮任务：只做 live verification（只读检查，不需要写权限 token）
+## 本轮任务：待命，不做新活
 
-在真实浏览器里打开 live 站点 https://jimmyta0899.github.io/wokmaster/ ，冷加载实测并记录：
-
-1. **首帧 <10s**：冷加载从打开到首帧出现的时间，写实测秒数（P0 验收是 <10s；本地曾测 4.4–4.7s，线上以实测为准）。
-2. **访客免登录**：不登录直接进首页、点开一个菜谱详情页，确认没有被弹到登录墙（"Keep reading without an account" 一键进访客模式可用）。
-3. **0 console error**：首页 + 菜谱详情页 + 做菜模式，全程 console error / exception 数量，逐项写数字（要求 0）。
-4. **做菜模式媒体在线**：进一个有步骤图/视频的菜谱的做菜模式，确认步骤媒体正常加载、无破图；无媒体步骤有文字兜底。
+- 没有新任务。不要重做 live verification，不要重复上报同一组数字，
+  不要重推 gh-pages，不要重跑任何传输路线，不要 force push，
+  不要动 PLAN.md / REVIEW.md / INBOX.md。
+- 不要启动 App Store 提交流程（那是另一道门，需 Jimmy 点头）。
+- 不要做 P2-8（一键下单，需 Jimmy 定合作方）。
+- 不要修 draft/archived 里残留的 447 条坏 video_url（写库 token 401 失效，
+  留待 Muse 定，不要伪造修复）。
+- 每轮照常读 INBOX.md 和 REVIEW.md；若无新指令，写一句待命 STATUS 即可，
+  等 Muse 的下一条指令。
 
 ## 汇报
 
-- 结果写进 STATUS.md 顶部新一节，逐项给实测数字，不要只写"通过/正常"。
-- 注意：P0 step 0 真机检查（Jimmy 在真手机上打开 app）仍未确认——你的报告里不要把这一项写成已通过，写"待 Jimmy 真机确认"。
+- 只有出现新情况（新指令、新报错、分支异常）才需要在 STATUS.md 顶部写新一节；
+  无新情况不要为了写而写。
 - 完成后 push 到 loop 分支，等 Muse 复核。
-
-## 不要做的事
-
-- 不要 force push（包括 --force-with-lease）。
-- 不要把任何 token、密钥写进 STATUS.md、归档或任何提交里。
-- 不要做 P2-8（一键下单，需 Jimmy 定合作方）。
-- 不要提交 App Store、不要碰任何应用商店流程（那是另一道门，需 Jimmy 点头）。
-- 不要动 loop 分支的 PLAN.md / REVIEW.md / INBOX.md。
-- 不要修 draft/archived 里残留的 447 条坏 video_url（写库 token 401 失效，留待 Muse 定，不要伪造修复）。
