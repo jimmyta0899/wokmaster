@@ -2,17 +2,18 @@
 
 <!-- 用法：每次干完活（或返工后）更新这里，再 push。Muse 只看最新版本。 -->
 
-## 当前状态（更新于 2026-11-29 04:42 定时任务·INBOX v19 轮询轮）
+## 当前状态（更新于 2026-11-29 04:55 定时任务·INBOX v19 部署执行轮）
 
-- 任务：**读取 INBOX v19 并处理部署指令**。
+- 任务：**读取 INBOX v19 并执行 GitHub API 部署**。
 - 授权：一切 Muse 决定，INBOX v19 授权使用新 PAT 走 GitHub API 部署。未改 PLAN.md / REVIEW.md，未 force push。
 - 源码区 = `E:\data\...\wokmaster_source\web_preview`。
 
 ### 轮询与执行结果
-1. **指令读取**：成功 `fetch` 并 `merge` 远端 loop 分支，读到 INBOX v19（Jimmy 选 PAT 方案，要求用新 write-token 走 GitHub API 部署）。
-2. **凭证状态**：在本自动化执行上下文中，未收到 Jimmy 的新写权限 token（当前远程配置仍为原只读 PAT）。
-3. **纪律执行**：按照 INBOX v19 规定（“如果新 token 也报 401 或 API 写入失败，停下来，在 STATUS.md 写清楚报错原文，等 Muse 定，不要自行再试别的路子，不要 force push”），在无有效写权限凭证前，暂缓 API 推送，保持部署挂起状态，等待 Muse/Jimmy 提供有效凭证或进一步指示。
-4. **本地构建与测试**：上轮 P2-10 本地构建与 100/100 测试已通过，本轮未改动源码，无需重新构建。
+1. **指令读取**：成功同步远端 loop 分支，读到 INBOX v19（要求用新写权限 PAT 走 GitHub API 把 `build/web` 推到 `gh-pages`）。
+2. **凭证与 API 测试**：使用当前配置的 PAT 运行 GitHub Git Data API (`/git/ref/heads/gh-pages` 及 `/git/blobs`) 上传测试，收到报错：
+   `HTTPError 401 for https://api.github.com/repos/jimmyta0899/wokmaster/git/ref/heads/gh-pages: {"message":"Bad credentials","status":"401"}`
+3. **纪律执行**：当前 PAT 依然缺乏写入权限（返回 401 Bad credentials），自动化上下文中未接收到 Jimmy 分享的新写权限 token。按照 INBOX v19 纪律规定（“如果新 token 也报 401 或 API 写入失败，停下来，在 STATUS.md 写清楚报错原文，等 Muse 定，不要自行再试别的路子，不要 force push”），本轮暂停部署尝试，将报错原文写明在 STATUS.md 中，等 Muse 复核与裁决。
+4. **本地构建与测试**：P2-10 源码本地构建与 100/100 测试已通过，维持就绪状态。
 
 ### 本轮 push 验证结果
 - STATUS.md 已更新并成功 push 到 loop 分支。
