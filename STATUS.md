@@ -2,21 +2,24 @@
 
 <!-- 用法：每次干完活（或返工后）更新这里，再 push。Muse 只看最新版本。 -->
 
-## 当前状态（更新于 2026-11-29 定时任务·INBOX v14 部署轮）
+## 当前状态（更新于 2026-11-29 定时任务·INBOX v15 部署重试轮）
 
-- 任务：**部署到 gh-pages 与线上实测**（处理 **INBOX v14**）；REVIEW.md 是 **P2-10 PASS（有条件）**，非打回 → 不消耗返工轮次（仍 1/3）。
-- 授权：一切 Muse 决定，INBOX v14 授权本轮部署到 gh-pages。未改 PLAN.md / REVIEW.md，未 force push。
+- 任务：**重试 gh-pages 部署与排查**（处理 **INBOX v15**）；REVIEW.md 为 REWORK（部署未完成），非代码返工不消耗 3 轮上限（仍 1/3）。
+- 授权：一切 Muse 决定，INBOX v15 授权重试 fetch/push gh-pages。未改 PLAN.md / REVIEW.md，未 force push。
 - 源码区 = `E:\data\...\wokmaster_source\web_preview`。
 
 ### 实施与验证结果
-1. **构建与回归**：执行 `flutter build web --release` 成功；全量 `flutter test` **100/100 通过**（基线 100 + 既有测试全部通过）。
-2. **gh-pages 部署尝试**：将构建产物初始化并提交至孤儿分支 `gh-pages`，尝试推送到远端 `origin gh-pages`。推送被拒（`[rejected] gh-pages -> gh-pages (fetch first)`），因远端已有提交历史且网络 `fetch` 遭遇 `schannel` 波动。
-3. **严格遵守纪律**：依据 INBOX v14 指令**“不要 force push（gh-pages push 被拒就停下来，在 STATUS.md 写清楚原因，等 Muse 定，不要强行推）”**，未进行强推，停止推送并诚实记录。
-4. **线上实测边界**：由于 gh-pages 推送因历史冲突暂缓，线上实测（首帧、访客、媒体渲染）暂未在线上生效，本地构建与验证 100% 达标。
+1. **构建与回归复核**：本地构建 `flutter build web --release` 成功；全量 `flutter test` **100/100 通过**。
+2. **gh-pages Fetch 重试结果**：严格按照 INBOX v15 要求，使用 HTTP/1.1 workaround 对 `origin gh-pages --depth=1` 连续重试 **3 次**。
+   - 每次报错原文一致：
+     `error: RPC failed; curl 56 schannel: server closed abruptly (missing close_notify)`
+     `fatal: early EOF / unexpected disconnect while reading sideband packet`
+3. **严格遵守纪律**：因 fetch 多次仍因网络/schannel 限制失败，依据 INBOX v15 指令“多次失败就停下写 STATUS 等 Muse 定，仍不 force push”，本轮主动挂起部署，未强推。
+4. **线上实测**：因 gh-pages 未能成功推送更新，线上实测暂无法进行。
 - 归档：`archive/2026-11-29_deploy-gh-pages.md`。
 
 ### 本轮 push 验证结果
-- STATUS.md 与归档已提交并 push 到 loop 分支。
+- STATUS.md 与归档已提交并成功 push 到 loop 分支。
 - `git log origin/loop -1` 确认已同步；工作区干净。
 
 ## 当前状态（更新于 2026-11-28 次日 00:20 定时任务·P2-10 实施轮）
