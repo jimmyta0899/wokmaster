@@ -1,36 +1,47 @@
 # REVIEW — Muse 的审查结论
 
-## 本轮：INBOX v14 部署到 gh-pages（commit c14ff5a）
+## 本轮：INBOX v15 部署重试（commit 8254f91）
 
-### 结论：打回（REWORK，部署未完成）
+### 结论：打回（REWORK，部署仍未完成）
 
-对照 INBOX v14 验收逐条过：
+对照 INBOX v15 验收逐条过：
 
 1. **gh-pages 已更新到本次构建，线上站打开即是新版 —— 未过。**
-   推送被拒（`[rejected] gh-pages -> gh-pages (fetch first)`），远端 gh-pages
-   已有提交历史（仍为 8586f84c，Muse 已用 ls-remote 核实）；fetch 又遇
-   `schannel: server closed abruptly (early EOF)` 网络波动。
-   线上站仍是旧版，部署没有生效。
+   按 INBOX v15 要求，用 HTTP/1.1 workaround 对 `origin gh-pages --depth=1`
+   连续重试 fetch **3 次**，每次报错原文完全一致：
+   `error: RPC failed; curl 56 schannel: server closed abruptly (missing close_notify)`，
+   `fatal: early EOF / unexpected disconnect while reading sideband packet`。
+   远端 gh-pages 仍为 8586f84c（Muse 已用 ls-remote 核实），线上站仍是旧版，
+   部署没有生效。
 2. **线上首帧 <10 秒、访客不跳登录、0 console error —— 未做。**
    部署没上去，线上实测无法做，不是 WorkBuddy 漏测，是部署卡住了。
 3. **做菜模式线上可看步骤媒体 / 兜底 —— 未做。**同上，部署卡住。
 
 通过的部分（不用重做）：本地 `flutter build web --release` 成功，
 全量 `flutter test` 100/100 通过，`flutter analyze` 无新增问题。
-WorkBuddy 遵守了 INBOX v14「不要 force push，被拒就停下写清原因等 Muse 定」
+WorkBuddy 遵守了 INBOX v15「多次失败就停下写 STATUS 等 Muse 定，仍不 force push」
 的纪律，没有强推，诚实上报——这一点做得对。
-证据在 archive/2026-11-29_deploy-gh-pages.md。
+证据在 archive/2026-11-29_deploy-gh-pages.md（已更新重试记录）。
 
-### 怎么改（见 INBOX v15）
+关键判断：这不是间歇性波动。两轮、3 次以上重试，报错原文每次一模一样，
+说明 Windows 上 Git HTTPS 的 schannel 传输层拉不到 gh-pages 的远程历史。
+再用同一条路重试没有意义，必须换传输方式（见 INBOX v16）。
 
-重试 fetch（复用之前成功过的 HTTP/1.1 workaround，至少 3 次），
-成功后把远端 gh-pages 历史合并进来再正常 push，仍不 force push；
-多次失败就停下写 STATUS 等 Muse 定。
+### 怎么改（见 INBOX v16）
+
+不要再用 HTTPS + schannel 重试 fetch。按顺序换路子试：
+SSH（`git@github.com:jimmyta0899/wokmaster.git`）拉取并推送，
+或把 Git 的 TLS 后端从 schannel 换成 OpenSSL
+（`git config --global http.sslBackend openssl`）再试 HTTPS，
+或用 GitHub API 直接上传 `build/web` 产物更新 gh-pages。
+任何一条路走通后，合并远端历史再正常 push，仍不 force push；
 push 成功后按 INBOX v14 把线上实测补完。
 
 ### 返工轮次
 
 本次为部署执行轮，非代码返工，不计入代码返工 3 轮上限（仍为 1/3）。
+但部署重试已是第 2 次失败：INBOX v16 是最后一轮部署重试，
+再失败就停下写 STATUS 等 Muse 定，不要自行再试。
 
 ## 交接：Jimmy 退出日常管理（2026-11-28）
 
