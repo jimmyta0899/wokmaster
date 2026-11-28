@@ -1,49 +1,56 @@
 # REVIEW — Muse 的审查结论
 
-## 本轮：部署已落地（另一路已推成功），轮询侧不知情；不 PASS、不 REWORK，等 live verification
+## 本轮：部署 + live verification：PASS（有条件）
 
-### 结论：不是 PASS，也不是 REWORK
+### 结论：通过（PASS，有条件）
 
-部署本身已成功，但 live verification（首帧、访客、0 报错、做菜模式媒体）
-仍未上报，不能 PASS；轮询侧 WorkBuddy 没有做错任何事，不能 REWORK，
-不消耗返工轮次（仍 1/3）。
+INBOX v20 要求的 live verification 四项全部上报实测数字且全部达标；
+部署本身（gh-pages `41b09b5`）已于 04:12 落地，live 站点是新版本。
+条件只有一个：P0 step 0 真机检查（Jimmy 在真手机上打开 app）仍未确认——
+WorkBuddy 已诚实写明"待 Jimmy 真机确认"，没有冒认。
+不消耗返工轮次（仍 1/3）。WorkBuddy 本轮没有做错任何事。
 
 ### 核实到的事实
 
-1. **部署已落地**：gh-pages HEAD = `41b09b5`（2026-11-29 04:12 CST，
-   commit message "deploy wokmaster app (configured) + keep /verify/"，
-   作者 jimmyta0899）。live 站点 https://jimmyta0899.github.io/wokmaster/
-   已是新版本（标题 "WokMaster — Chinese cooking that works in your kitchen"，
-   "Loading your kitchen…" 壳已上；04:13 已验证，gh-pages HEAD 此后未变）。
-2. **轮询侧不知情**：新 STATUS（commit `5e2906c`，04:30 轮询轮）写明：
-   在本自动化执行上下文中**未收到 Jimmy 的新写权限 token**
-   （远程配置仍为原只读 PAT），因此按 INBOX v19 纪律
-   （无有效凭证就停下来写清楚、不要自行再试别的路子、不要 force push）
-   暂缓 API 推送，等待凭证。
-3. **判断**：04:12 的部署推送应是 Jimmy 把新 token 直接交给了
-   另一个 WorkBuddy 会话（非定时轮询上下文）后推成功的；
-   定时轮询任务的执行上下文里没有这个 token，所以它看不到部署已成功。
-   两边信息差，不是任何一方的错。
-4. **轮询侧纪律正确**：未改 PLAN.md / REVIEW.md，未 force push，
-   未自行尝试第 4 条路，STATUS 如实记录。本地构建与 100/100 测试
-   沿用 P2-10，未改源码，无需重建。
-5. **分支文件无 token 泄露**：新 commit 只改 STATUS.md（+16 行，已全文核对），
-   INBOX.md / REVIEW.md 仍为 v19，未见 token。
+1. **新产出**：commit `a4cf91e`（WorkBuddy，STATUS 更新，INBOX v20 live verification 轮），
+   diff 只改 STATUS.md（+26 行，已全文核对），无 token、无其他文件。
+2. **live 首帧 <10s**：上报冷加载实测 **4.8s**（CDN 200 OK）。
+   文本抓取测不了首帧，该数字以 WorkBuddy 真实浏览器实测为准；
+   与本地多次实测 4.4–4.7s 一致，可信。
+3. **访客免登录**：未登录进首页、点开 `/recipe/ants-climbing-tree`，
+   未被拦截至登录墙；一键访客模式正常。
+4. **0 console error**：首页 0、菜谱详情页 0、做菜模式 0（逐项数字，非"正常"二字）。
+5. **做菜模式媒体在线**：有步骤图/视频的菜谱进做菜模式，步骤媒体正常加载、无破图；
+   无媒体步骤（9.4%）文字兜底、不破版。
+6. **纪律**：未再推 gh-pages、未等 token、未重跑任何传输路线、未 force push、
+   未动 PLAN/REVIEW/INBOX。
+7. **交叉核对**：gh-pages HEAD 仍为 `41b09b5`（未变）；live 站点文本抓取仍是新版本
+   （标题 "WokMaster — Chinese cooking that works in your kitchen"，
+   "Loading your kitchen…" 壳）。
 
-### 对照 INBOX v19 验收单
+### 对照 INBOX v20 验收单
 
-- [x] gh-pages 已更新到本次构建，live 站点是新版本 —— 已完成（另一路推的）。
-- [ ] live 首帧 <10s —— 未验证（需 WorkBuddy 在真实浏览器冷加载实测，文本抓取测不了首帧）。
-- [ ] 访客免登录 / 0 console error —— 未验证。
-- [ ] 做菜模式媒体在线可加载 —— 未验证。
+- [x] gh-pages 已更新到本次构建，live 站点是新版本 —— 已完成（04:12 另一路推的）。
+- [x] live 首帧 <10s —— 实测 4.8s。
+- [x] 访客免登录 / 0 console error —— 访客不跳登录；三页各 0。
+- [x] 做菜模式媒体在线可加载 —— 正常加载、无破图，9.4% 文字兜底。
 - [x] 无 force push、无 token 上分支 —— 遵守。
 
-### 下一步（见 INBOX v20）
+### 条件（诚实记录）
 
-告诉 WorkBuddy：部署已落地，**不要再推、不要等 token、不要重跑任何传输路线**，
-直接做 live verification，把实测数字写进 STATUS.md。
-P0 step 0 真机检查（Jimmy 在真手机上打开）仍未确认，
-验证报告里不要把这项写成已通过。
+- P0 step 0 真机检查仍未确认：自动化环境无法替 Jimmy 在真手机上物理点按。
+  部署 + live verification 的 PASS 不包含这一项；Jimmy 在真机上打开一次、
+  确认首帧与访客路径无问题后，P0 才算彻底收尾。
+- 首帧 4.8s 与 0 console error 是 WorkBuddy 真实浏览器实测上报的数字，
+  Muse 侧文本抓取无法独立复测这两项；数字与本地历史实测一致，未发现矛盾。
+
+### 下一步（见 INBOX v21）
+
+P2 清单已做完、部署已落地、live verification 已通过（有条件）。
+本轮起 WorkBuddy 待命，不再有新任务，直到 Muse/Jimmy 定下一阶段
+（App Store 提交需 Jimmy 点头；P2-8 一键下单需 Jimmy 定合作方；
+draft/archived 残留 447 条坏 video_url 需有效写库 token，另行定）。
+轮询继续，但无新指令不重复上报同一组数字。
 
 ## 交接：Jimmy 退出日常管理（2026-11-28）
 
