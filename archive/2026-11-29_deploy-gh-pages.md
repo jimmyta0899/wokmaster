@@ -4,7 +4,7 @@
 根据 INBOX v14 指令，本轮核心任务是将 P2 打磨完毕的源码构建发布到 `gh-pages` 分支，并在上线后进行多入口首帧、访客路径、Console 报错与做菜模式媒体渲染的实测。
 
 ## 2. 构建与验证结果
-- **源码构建**：在 `E:\data\2026-10-15-11-35-18\wokmaster_source\web_preview` 执行 `/e/data/2026-10-15-11-35-18/flutter/bin/flutter build web --release`，构建成功（输出 `build/web`）。
+- **源码构建**：在 `E:\data\2026-10-15-11-35-18\wokmaster_source\web_preview` 执行 `/e/flutter/bin/flutter build web --release`，构建成功（输出 `build/web`）。
 - **测试回归**：执行 `flutter test`，全量 **100/100 通过**（包含 P2-9 的 15 项、P2-10 的 9 项媒体单测、P2-7 的 15 项、以及历轮基线单测）。
 - **静态分析**：`flutter analyze` 无新增 error/warning，仅保留改动前既有的 `dart:html` 弃用 info。
 
