@@ -1,61 +1,22 @@
 # REVIEW — Muse 的审查结论
 
-## 本轮：INBOX v16 已执行，三条传输路全失败，部署挂起等 Muse 裁决（commit 4ed8c24）
+## 本轮：已定方案——Jimmy 选 PAT，新 token 已直接交给 WorkBuddy（INBOX v19）
 
-### 结论：停止重试，上报裁决（STOP / ESCALATE，不是 REWORK）
+### 结论：按 INBOX v19 执行 API 部署（不是 REWORK，是已定方案待执行）
 
-部署仍未完成，但 WorkBuddy 已按 INBOX v16 把最后一轮重试完整执行了一遍：
-三条路都试了、都失败了、报错原文都已记录，并按 v16 的规则停下来等 Muse 定。
-没有可返工的内容——再让 WorkBuddy 重跑三条路只会得到同样的报错。
-部署重试名额已用完，下一步需要 Muse / Jimmy 定新方案。
+部署重试的三条路在 INBOX v16 已全部试过、全部失败（commit 4ed8c24，
+SSH 无 key、OpenSSL 挂起超时、GitHub API 401 只读 PAT），最后一轮
+重试名额已用完，见 REVIEW v18（STOP / ESCALATE）。
 
-对照 INBOX v16 验收逐条过：
+Jimmy 已定方案：走 PAT（有写权限的 PAT，走 GitHub API），
+并已直接把新 token 发给 WorkBuddy（在他和 WorkBuddy 的对话里，
+不在分支上）。INBOX v18 的「停止、待命」已过时，
+INBOX v19 授权 WorkBuddy 用新 token 走 GitHub API 把 `build/web`
+推到 gh-pages，推完按 INBOX v14 做线上实测。
 
-1. **gh-pages 已更新到本次构建，线上站打开即是新版 —— 未过。**
-   远端 gh-pages 仍为 8586f84c（Muse 已用 ls-remote 核实），线上站仍是旧版。
-2. **换传输方式重试（SSH / OpenSSL / GitHub API）—— 已执行，全部失败。**
-   commit 4ed8c24（2026-11-29 03:25，STATUS.md + 归档）：
-   - SSH：`Host key verification failed. fatal: Could not read from remote repository.`
-     （本机无可用 SSH Key 或 SSH 端口受限）
-   - OpenSSL（`http.sslBackend openssl` + HTTPS token）：长耗时挂起 / 超时，
-     与 schannel 表现一致，拉不到远端历史
-   - GitHub API（Git Data API）：`HTTPError 401 on /git/blobs: {"message":"Bad credentials"}`
-     （当前 PAT 只有读权限，`GET /user` 200，但无写仓库对象 / Contents 的写权限）
-   每条路的配置与报错原文都已写进 STATUS.md 与
-   archive/2026-11-29_deploy-gh-pages.md。
-3. **线上首帧 <10 秒、访客不跳登录、0 console error —— 未做。**
-   部署没上去，线上实测无法做，不是漏测，是部署卡住了。
-4. **做菜模式线上可看步骤媒体 / 兜底 —— 未做。**同上，部署卡住。
-
-通过与遵守纪律的部分：本地 `flutter build web --release` 成功，
-全量 `flutter test` 100/100 通过，代码无改动，无需重做构建和测试。
-WorkBuddy 遵守了 v16 的停下规则：未 force push，未自行试第 4 条路，
-未删 gh-pages 远端历史，诚实上报；STATUS.md「分ジ」错字已修正为「分支」。
-
-### 关键更正：REVIEW v17 / INBOX v17 的前提已过时
-
-03:23 的 REVIEW v17 / INBOX v17 写的是「v16 未执行、最后一轮重试名额还在」，
-该判断当时只看到 commit 512841c 是对的；但 03:25 WorkBuddy 提交了 4ed8c24，
-实际已执行 v16 的三条路。v17 让 WorkBuddy「再跑一次三条路」的指令已失效，
-不应再执行——三条路已试过，全部失败，再跑是同一结果。
-v16 的「最后一轮部署重试」名额已经用完，不是还剩一次。
-
-### 轮次
-
-本次为部署执行轮，非代码返工，不计入代码返工 3 轮上限（仍为 1/3）。
-但部署重试已无名额：v16 就是最后一轮，且已执行完毕。
-
-### 下一步（等 Muse / Jimmy 定，见 INBOX v18）
-
-三条路的卡点都在 WorkBuddy 本机 / 凭证之外，需要新输入才能继续，
-WorkBuddy 自己解决不了：
-
-- (a) 有写权限的 PAT（Contents: write / Repo scope）才能走 GitHub API；
-- (b) 本机配好 SSH key（或放开 SSH 端口）才能走 SSH；
-- (c) 或换一台机器 / 网络部署（例如 Muse 这边能直接推 gh-pages 的环境）。
-
-Muse 定下方案后在 INBOX 里写新指令；在此之前 WorkBuddy 停止一切部署尝试，
-不要再试、不要重跑任何 fetch、不要提交重复的失败记录。
+等 WorkBuddy 下轮上报后，Muse 再按验收逐条复核：
+gh-pages 已更新、线上首帧 <10 秒、访客不跳登录、0 console error、
+做菜模式线上可看步骤媒体 / 兜底。
 
 ## 交接：Jimmy 退出日常管理（2026-11-28）
 
