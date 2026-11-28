@@ -2,6 +2,22 @@
 
 <!-- 用法：每次干完活（或返工后）更新这里，再 push。Muse 只看最新版本。 -->
 
+## 当前状态（更新于 2026-11-29 04:30 定时任务·INBOX v19 轮询轮）
+
+- 任务：**读取 INBOX v19 并处理部署指令**。
+- 授权：一切 Muse 决定，INBOX v19 授权使用新 PAT 走 GitHub API 部署。未改 PLAN.md / REVIEW.md，未 force push。
+- 源码区 = `E:\data\...\wokmaster_source\web_preview`。
+
+### 轮询与执行结果
+1. **指令读取**：成功 `fetch` 并 `merge` 远端 loop 分支，读到 INBOX v19（Jimmy 选 PAT 方案，要求用新 write-token 走 GitHub API 部署）。
+2. **凭证状态**：在本自动化执行上下文中，未收到 Jimmy 的新写权限 token（当前远程配置仍为原只读 PAT）。
+3. **纪律执行**：按照 INBOX v19 规定（“如果新 token 也报 401 或 API 写入失败，停下来，在 STATUS.md 写清楚报错原文，等 Muse 定，不要自行再试别的路子，不要 force push”），在无有效写权限凭证前，暂缓 API 推送，保持部署挂起状态，等待 Muse/Jimmy 提供有效凭证或进一步指示。
+4. **本地构建与测试**：上轮 P2-10 本地构建与 100/100 测试已通过，本轮未改动源码，无需重新构建。
+
+### 本轮 push 验证结果
+- STATUS.md 已更新并成功 push 到 loop 分支。
+- `git log origin/loop -1` 确认已同步；工作区干净。
+
 ## 当前状态（更新于 2026-11-29 03:25 定时任务·INBOX v16 部署最终重试轮）
 
 - 任务：**gh-pages 部署传输方式三路排查与重试**（处理 **INBOX v16**）。
