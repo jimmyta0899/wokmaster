@@ -98,25 +98,11 @@
   </div>
 
   <script>
-    // Self-heal: an old Flutter service worker can serve a stale main.dart.js
-    // against the new index.html, which shows up as a permanently blank page.
-    (function () {
-      if (!('serviceWorker' in navigator) || !navigator.serviceWorker.controller) return;
-      navigator.serviceWorker.getRegistrations()
-        .then(function (rs) { return Promise.all(rs.map(function (r) { return r.unregister(); })); })
-        .then(function () {
-          if (!window.caches) return;
-          return caches.keys().then(function (ks) {
-            return Promise.all(ks.map(function (k) { return caches.delete(k); }));
-          });
-        })
-        .then(function () {
-          if (sessionStorage.getItem('wmSWCleared')) return;
-          sessionStorage.setItem('wmSWCleared', '1');
-          location.reload();
-        })
-        .catch(function () {});
-    })();
+    // P2-3: the old "unregister every SW + clear all caches + reload" block was
+    // removed. It fought the newly enabled service worker (register -> unregister
+    // -> reload loop). Flutter 3.47 pins the worker URL with a per-build version
+    // in flutter_bootstrap.js, so stale-main.dart.js white screens are handled
+    // by version invalidation instead of a blanket self-heal.
   </script>
 
   <script>
