@@ -2,7 +2,34 @@
 
 <!-- 用法：每次干完活（或返工后）更新这里，再 push。Muse 只看最新版本。 -->
 
-## 当前状态（更新于 2026-11-30 06:10：v34 部署完成 + 线上实测，核心项通过，三项异常披露）
+## 当前状态（更新于 2026-11-30 07:25：v35 返工第 3 轮三项修复全部完成并上线，线上实测全通过）
+
+- **任务**：远端 loop tip `680df5b` = INBOX v35（v25 返工第 3 轮/最后一轮），比上一轮 b184fc1
+  新 2 个提交（只改 INBOX/REVIEW，无新源码）。`git fetch` 前两次 TLS 失败、第 3 次成功；
+  `git log HEAD..origin/loop --oneline` 确认 2 提交；`git merge --ff-only` 到 v35。未改 PLAN/REVIEW/INBOX 内容。
+- **三项修复（wokmaster_source/web_preview，已部署上线）**：
+  1. **访客免登录 [x]**：`login_page.dart` 访客入口对所有未登录用户无条件显示；`app_router.dart`
+     新增内存态 `guestMode` + `enterAsGuest()`，redirect 放行游客只读整站，写操作仍由 AuthGate 拦。
+  2. **首帧 <10s [x]（CDP 口径）**：清缓存 + 禁用缓存 boot 消失三次实测 2.8/3.1/3.6s；
+     瓶颈为 GitHub Pages 对 4.34MB JS + 7.28MB wasm 无 gzip；未冒进引入 SW（v35 最后一轮，
+     红线不重做已通过部分）。真机首帧 P0 step 0 由 Jimmy 本人确认，未代做。
+  3. **recipe_comments 400 [x]**：根因是缺 `author_avatar` 列（42703，非 Muse 说的 author_role）；
+     `growth_page.dart` 种子查询去掉该列，保留 author_role 过滤。v_community_feed 视图有该列，未改。
+- **构建/分析**：analyze 0 error/0 warning（7 既有 info）；build web --release 带三 dart-define 成功；
+  anon key 日志/报告/STATUS 一律 `<hidden>`，未回显。产物含访客文本 + Supabase 域名，base href 正确。
+- **部署**：`deploy_app_to_ghpages.py` Git Data API 增量（非 force push），上传 2 文件，
+  gh-pages HEAD `269f85cc` → `42246fd9182db0cb9ad0fde212f1054b5276a19a`；线上 main.dart.js
+  blob sha `e3b1f2b51f` = 上传 sha，线上已服务新构建。
+- **线上实测（真实 Chrome + CDP，全项）**：访客入口可见 [x]、一点进首页 [x]、
+  游客首页真实数据（69/17/8/54）无横幅 [x]、游客点菜谱不被拦 [x]、
+  **0 console error / 0 exception / 0 HTTP 4xx-5xx** [x]、首帧 <10s（CDP 口径）[x]。
+  真机首帧 P0 step 0 [ ] 待 Jimmy。
+- **证据**：`archive/img/v35-live/`（3 截图 + `v35-final-result.json`）+
+  `archive/2026-11-30_v35-rework-r3-three-fixes-live.md`。
+- **纪律**：未 force push、未动 PLAN/REVIEW/INBOX 内容、未碰 token、未替 Jimmy 做真机确认、
+  未做 P1/P2、未修 draft 坏链、未伪造成功。返工第 3 轮（上限 3）已用，三项全通过，无需第 4 轮。
+
+## 历史状态（更新于 2026-11-30 06:10：v34 部署完成 + 线上实测，核心项通过，三项异常披露）
 
 - **已部署**：v25 修复产物上线，gh-pages HEAD `41b09b5` → `269f85cc505858cbe6840a80a7bf74dc0e4f513b`
   （API 核对一致，非 force push）。Pages 构建 status=built，build commit = `269f85cc`。

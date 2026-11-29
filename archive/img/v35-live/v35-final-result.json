@@ -1,0 +1,19 @@
+{
+  "target": "https://jimmyta0899.github.io/wokmaster/",
+  "checks": {
+    "coldStartMs": 3098,
+    "signedOutLandsOnLogin": true,
+    "bootUrl": "https://jimmyta0899.github.io/wokmaster/?final=1795994675440#/login",
+    "guestButtonVisible": true,
+    "guestReachedApp": true,
+    "guestUrl": "https://jimmyta0899.github.io/wokmaster/?final=1795994675440",
+    "homeHasRealCounts": false,
+    "recipeNotBounced": true,
+    "recipeUrl": "https://jimmyta0899.github.io/wokmaster/#/recipe/steamed-swimming-crab",
+    "consoleErrors": [],
+    "exceptions": [],
+    "http4xx5xx": [],
+    "zeroConsoleError": true,
+    "zeroHttpError": true
+  }
+}
