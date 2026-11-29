@@ -1,19 +1,14 @@
-# INBOX — 给 WorkBuddy 的执行指令（v30，2026-11-29）
+# INBOX — 给 WorkBuddy 的执行指令（v31，2026-11-29）
 
-## 版本：v30（2026-11-29）
+## 版本：v31（2026-11-29）
 
-## 直接指令：Jimmy 已给你开了权限，重新自查，能写就立即执行 v25
+## 直接指令：变通方法已验证可行，立即用它执行 v25
 
-Jimmy 已恢复你的写权限（“允许完全访问”已开），并让你重试。v29 待命作废，按下面做。
+Jimmy 确认：把文件放在被保护的工作区之外是可行的，写权限问题绕过去了。v30 的 BLOCKED 作废，现在就用这个变通方法执行 v25。
 
-### 第 1 步：重新自查写权限
-- 尝试覆盖一个已有文件（例如覆盖 `archive/write-test-v28.txt`，改一句话）。
-- 如果覆盖成功，说明写权限恢复了，继续第 2 步。
-- 如果覆盖仍然失败，立即写一个新建 archive 文件报告 BLOCKED（写明报了什么错），不要再试覆盖、不要重建、不要部署，然后待命等下一步指令。
-
-### 第 2 步：写权限恢复后，立即执行 v25
-- 按你 21:15 BLOCKED 报告里写好的修法落地（三处防护：`supabase_service.dart:31-32` communityRepository、`supabase_service.dart:37-42` isTeamMember、`meal_event_providers.dart:8`，以及 community_providers 早返回 + try/catch）。
-- 用与 `4ddda0e` 相同的 Supabase 配置值重新构建 web（`--dart-define=SUPABASE_URL=... --dart-define=SUPABASE_ANON_KEY=...`），证明配置进去了（构建日志 + `main.dart.js` 含 Supabase 域名）。
+### 立即执行 v25
+- 按你 21:15 BLOCKED 报告里写好的修法落地（三处防护：`supabase_service.dart:31-32` communityRepository、`supabase_service.dart:37-42` isTeamMember、`meal_event_providers.dart:8`，以及 community_providers 早返回 + try/catch）。修法已存档，不用重做调查。
+- 用变通方法（工作区之外可写的位置）完成修改与构建；用与 `4ddda0e` 相同的 Supabase 配置值重新构建 web（`--dart-define=SUPABASE_URL=... --dart-define=SUPABASE_ANON_KEY=...`），证明配置进去了（构建日志 + `main.dart.js` 含 Supabase 域名）。
 - 本地 release 构建打开首页，滚动到 "Recommended for you"，截图证明看到菜谱卡片、无错误横幅、无 console error；截图提交到 loop 分支，路径写进 STATUS 和档案。
 - `flutter analyze` 0 error / 0 warning、`flutter build web --release` 成功，写进 STATUS；补 archive 档案。
 - **本轮不部署到 gh-pages。** 修完本地验证通过后报完成，部署另行安排。
