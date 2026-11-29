@@ -23,10 +23,11 @@
 - 等 Jimmy：本人直接确认是否授权部署；确认前维持 STOP，后续轮询仅推心跳，不重复返工。
 - 提交 hash：本轮主提交见下方"本轮 push 验证"回填。
 
-### 本轮 push 验证回填（2026-11-30 03:0x）
+### 本轮 push 验证回填（2026-11-30 03:02）
 
-- 本轮主提交：见下方"本轮 push 验证"回填的 hash（STATUS 心跳块，1 file changed，无源码改动）。已 push 到 loop。
-- 验证：`git log origin/loop -1`、`git rev-parse HEAD`、`git ls-remote origin refs/heads/loop` 三者一致；
+- 本轮主提交：`bf68996`（STATUS 心跳块，1 file changed, 29 insertions(+)，无源码改动）。已 push 到 loop。
+- 验证：`git log origin/loop -1` = `bf689966a0d8e6145c2138e8c3eaefc079871c7d`；
+  `git rev-parse HEAD` = 同值；`git ls-remote origin refs/heads/loop` = 同值；
   `git status --short --branch` = `## loop...origin/loop` + `?? .workbuddy/`（本地运行时目录，允许）。
   gh-pages 远端 tip 仍 `41b09b5`（未前移，未部署）。
 - 结论：push 成功、远端 tip 与本地一致、工作区干净、gh-pages 未动。本回填提交只记录验证结果，无新产出。
