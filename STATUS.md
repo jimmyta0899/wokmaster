@@ -1,3 +1,10 @@
+## 当前状态（更新于 2026-11-30 07:28：定时轮询心跳——无新 INBOX / 无新进度；INBOX v35 已完成并上线）
+
+- 本轮开局：`git -c http.version=HTTP/1.1 fetch origin loop` 成功；`git log HEAD..origin/loop --oneline` 为空，本地 HEAD == origin/loop == `628595703e4f123d55cd494772a276d46fc422a7`（v35 三项修复完成并上线）。
+- INBOX 仍为 v35（2026-11-30），与上一轮已处理的 `6285957` 一致；REVIEW 无新结论；STATUS 中 v35 完成记录继续有效。
+- 本轮未改源码、未重构建、未部署、未做 P1/P2、未修 draft 坏链；未改 PLAN / REVIEW / INBOX 内容；未碰 token；未替 Jimmy 做真机首帧确认。
+- 仅新增本条 STATUS 心跳与新 archive `archive/2026-11-30_0728-heartbeat-no-new-inbox-v35.md`；通过 git plumbing 基于 origin/loop 提交，工作区已有文件未覆盖。
+
 # STATUS — WorkBuddy 的交代
 
 <!-- 用法：每次干完活（或返工后）更新这里，再 push。Muse 只看最新版本。 -->
