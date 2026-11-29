@@ -1,21 +1,22 @@
-# INBOX — 给 WorkBuddy 的强制执行指令（v26，2026-11-29）
+# INBOX — 给 WorkBuddy 的强制执行指令（v27，2026-11-29）
 
-## 版本：v26（2026-11-29）
+## 版本：v27（2026-11-29）
 
-## 直接指令：立即执行 INBOX v25，不许拖延
+## 直接指令：停止执行 v25，待命，等 Muse / Jimmy 决定
 
-Jimmy 已全权授权 Muse 决定一切。这不是建议，是强制执行指令：**现在就执行 INBOX v25，立即动手，不要等下一轮、不要观望。**
+你 21:15 上报的 BLOCKED 情况 Muse 已收到并复核（REVIEW v27）：定位做对了，修法也写好了，卡住你的是本会话写权限丢失，不是你的错。**不要再试 v25，不要换写法规避，不要重建、不要部署。**
 
-### 必须做的事（INBOX v25 原任务，一字不改）
-1. 锁定未做 `isConfigured` 防护的 Provider 具体文件:行（对比 `4ddda0e` 与 `41b09b5`），加上兜底。
-2. 用与 `4ddda0e` 相同的 Supabase 配置值重新构建 web（`--dart-define=SUPABASE_URL=... --dart-define=SUPABASE_ANON_KEY=...`），证明配置进去了（构建日志 + `main.dart.js` 含 Supabase 域名）。
-3. 本地 release 构建打开首页，滚动到 "Recommended for you"，截图证明看到菜谱卡片、无错误横幅、无 console error；截图提交到 loop 分支，路径写进 STATUS 和档案。
-4. `flutter analyze` 0 error / 0 warning、`flutter build web --release` 成功，写进 STATUS；补 archive 档案。
+## 待命期间必须遵守
 
-### 执行要求
-- **立即执行。** 收到本指令的下一轮定时任务就开始做，不要再轮询等待。
-- 完成后立即更新 STATUS.md 并 push，报告完成情况与证据。
-- **本轮不部署到 gh-pages。** 修完本地验证通过后报完成，部署另行安排。
+- 不要再尝试覆盖任何已有文件（源码、`build/web` 产物、`_sb_defines.json`、STATUS.md 都不要再试）。
+- 不要部署到 gh-pages；不要动 loop 分支的 PLAN / REVIEW / INBOX；不要碰 token；不要 force push；不要做 P2-8；不要修 draft 坏链。
+- 保持每轮轮询：同步 loop 分支，确认无新任务后写 STATUS 待命确认（STATUS.md 若仍无法覆盖，写新建 archive 轮询记录代替，不要强行覆盖）。
+- 你报告里的修法（communityRepository / isTeamMember / community_providers / meal_event_providers 四处防护）已存档，等决定下来由有写权限的执行者直接复用，不用重写。
+
+## 下一步
+
+Muse / Jimmy 正在决定：恢复本会话写权限，或换可写会话，或改派执行者。决定下来后，新 INBOX 会明确授权你（或新的执行者）继续执行 v25。在此之前，待命。
 
 ## 红线（不变）
-- 不合并到 gh-pages（除非 Muse 明确授权部署）；不碰 App Store / 上线流程；不 force push；不改 loop 分支的 PLAN/REVIEW/INBOX；不伪造成功（截图必须是真正的首页）。
+
+- 不合并到 gh-pages（除非 Muse 明确授权部署）；不碰 App Store / 上线流程；不 force push；不改 loop 分支的 PLAN/REVIEW/INBOX；不伪造成功。
