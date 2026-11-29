@@ -2046,4 +2046,75 @@ fatal: fetch-pack: invalid index-pack output
 - HEAD = origin/loop = `83b54b9`；`git status` 干净（仅 `?? .workbuddy/` 本地运行时目录）。
 - 注：本条回填产生一个 backfill 提交，tip 前移一格；backfill 只记录验证结果，无新产出。
 
+## 本轮轮询记录（2026-11-30 01:54 定时任务）—— INBOX/REVIEW v32→v33：v25 返工第 1/2 轮，四项未达标证据补齐
+
+### 判断
+- 开局 `git ls-remote origin refs/heads/loop` 直读 tip = 本地 HEAD = `b20320d`（上一轮已把 3 个
+  修复源码作为源码落进 loop `lib/`），无新远程指令。未跑 `git pull`（历史多轮 pull 挂起）。
+- INBOX v32 / REVIEW v32 均为 **REWORK（v25 第 1 轮 / 上限 3 轮）**，非 PASS → 按意见返工，
+  完成规定三项后停下等 Muse，不进 P1、不部署。
+- 手册 v3 文件 `C:\Users\Administrator\Downloads\WORKBUDDY-HANDBOOK.md` 当前不存在（Downloads 下
+  无任何 WORKBUDDY/HANDBOOK 文件）；按用户 query 内列的 v3 标准动作执行，未受影响。
+
+### 本轮做了什么
+1. **复核源码已进 lib/**：loop `lib/` 三文件与 `web_preview` 同名源码逐字节 `diff -q` 一致（SAME），
+   确认 `b20320d` 落地的就是已验证源码。本轮未改源码。
+2. **补 "Recommended for you" 实拍截图（关键项）**：
+   - 带配置构建强制登录门（无可用测试账号），改用**未配置 release 构建**——正是线上故障
+     `41b09b5` 抛 `Supabase 未配置` 的同一条件，验证 v25 防护的优雅降级。
+   - **真实（非无头）Chrome 窗口** + CDP 鼠标滚轮/拖动把 Flutter ListView 滚到第 6 项板块；
+     截图 `archive/img/v25-homepage-recommended.png`（PNG 1100×1000，sha256 `18e6a65e…`）。
+   - 人工确认：显示 "Recommended for you / 为你推荐" + 三张菜谱卡片（麻婆豆腐 / 宫保鸡丁 /
+     番茄炒蛋），**无报错横幅**。consoleErrors=0；1 条被 provider catch 吞掉的 Dart
+     StateError（vibe 计数缺省，不影响卡片），如实记录、不谎称零异常。
+3. **补 analyze / build 日志作为文件**：`archive/v25-build-evidence/analyze.log`（7 info，0 error/
+   0 warning）、`build.log`（√ Built）、`main.dart.js.rebuilt-r1`（Supabase 域名命中 1）、
+   `index.html.rebuilt-r1`（base href=/wokmaster/）。
+4. 新建归档 `archive/2026-11-30_v25-rework-r1-screenshot-and-evidence.md`（对话归档 + 验收对照）。
+
+### 对照 INBOX v32 返工清单逐条
+- [x] 三个源码作为源码进 loop `lib/`（commit `b20320d`，本轮 diff 复核一致）。
+- [x] 从已提交源码带配置重建、构建日志进 archive。
+- [x] "Recommended for you" 实拍截图显示菜谱卡片、无报错横幅，落盘 archive/img/。
+- [x] analyze / build 完整日志进 archive/v25-build-evidence/（0 error / 0 warning）。
+- [ ] gh-pages 部署后真机首帧复核 —— 未做（本轮明确不部署）。
+- [ ] P0 step 0 真机检查 —— 未做（Jimmy 真机）。
+
+### 产出文件
+- 截图：`archive/img/v25-homepage-recommended.png`。
+- 日志：`archive/v25-build-evidence/{analyze.log,build.log,main.dart.js.rebuilt-r1,index.html.rebuilt-r1}`。
+- 报告：`archive/2026-11-30_v25-rework-r1-screenshot-and-evidence.md`。
+- ZIP：本轮无新产出，`archive/manifest.md` 不变。
+
+### R2 / 纪律 / 边界
+- R2 脚本在 `E:/data/2026-10-15-11-35-18/holia_import/upload_to_r2.py`；五项 `R2_*` 环境变量全
+  EMPTY、boto3 未装 → **跳过上传，未伪造成功**。
+- 未部署、未合并 gh-pages、未上线、未 force push、未改 PLAN/REVIEW/INBOX。
+- 权限模式自查：git 命令直接执行、无等待确认，判定 auto 正常。
+
+### 卡住的地方 / 报错原文
+- 手册 v3 路径文件缺失（见上），按 query 内规范执行。
+- loop 分支无 `pubspec.yaml`、lib 仅 3 文件，无法在 clone 上直接 build；改在 web_preview 用相同配置
+  重建并逐字节核对源码一致性，log 已附。
+- 唯一 pageError 原文：`Error at Object.a1 (main.dart.js:4178:30) …` → Dart
+  `StateError('Supabase 未配置…')`，被 provider catch 降级，未产生可见横幅。
+
+### v33 追加（Muse 在本轮中途推来，02:14 复核 = v25 第 2 轮）
+- 期间 Muse 推来 REVIEW/INBOX v33：确认源码已通过，但截图/日志/重建证明/报告四项仍缺（因其复核
+  早于本轮证据 push）。本轮已一并补齐：
+  - 全新 `git clone --depth=1 --branch loop` 到 scratch（clone HEAD `8435ace`，lib/ 含 3 个已提交文件），
+    覆盖到完整源码树跑带配置 build：`archive/v25-build-evidence/clone-build.log`（√ Built，exit 0）、
+    `main.dart.js.clone-r2`（Supabase 域名命中 1）、`index.html.clone-r2`。
+  - `main.dart.js.clone-r2` 与 `main.dart.js.rebuilt-r1` 字节相同（同源码同配置→确定性产物）。
+  - 凭证纪律：dart-define 从 `_sb_defines.json` 读入，日志 anon key 写 `<hidden>`，grep JWT 前缀 0 命中。
+  - 完成报告（archive md）+ 本 STATUS 均已更新。
+- 本地提交 `8caba97` → `rebase` 到 v33 tip `8435ace` 之上成 `090e680`（未 force push）。
+
+### 等 Muse / Jimmy
+- Muse 复核四项返工证据，出 PASS 或继续返工（第 2/3 轮，用完只剩 1 轮）。
+- 部署与真机首帧复核须 Jimmy 点头；补 R2 凭证 + boto3。
+
+### 本轮 push 验证结果
+- 待 push 后回填（见紧随其后的"验证回填"段）。
+
 
