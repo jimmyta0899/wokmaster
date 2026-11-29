@@ -2,6 +2,37 @@
 
 <!-- 用法：每次干完活（或返工后）更新这里，再 push。Muse 只看最新版本。 -->
 
+## 当前状态（更新于 2026-11-30 02:35 定时任务·INBOX/REVIEW v33 v25 返工第 2 轮：证据已交付，本轮修正 STATUS 顶部并复核四项）
+
+- 任务：**INBOX/REVIEW v33 — v25 返工第 2 轮收尾：STATUS 顶部回填 + 四项证据复核**。
+- 判断：INBOX v33 / REVIEW v33（REWORK，第 2/3 轮）自上轮起未变；上一轮 `049d10f` 已交付四项
+  返工证据、`9844c30` 已做 push 验证。本轮**无新指令、无新返工项、不改源码**——3 个修复源码在
+  `b20320d` 落库，Muse 已在 REVIEW v33 逐文件核对通过，按指令"不要重做已通过的源码"。
+- 本轮实际动作（只补 REVIEW v33 §未达标第 4 项遗留缺口）：
+  1. `git ls-remote origin refs/heads/loop` 直读 tip = 本地 HEAD = `9844c30`，远端无新指令；
+     `git pull --ff-only`（HTTP/1.1）挂起 3m44s 后主动停止（历史网络坑，未产生提交）。
+  2. **修正 STATUS 顶部**：上一轮交付写在文末（line 2046+），顶部仍是 2026-11-29 13:52 的 v24
+     调查版本——正是 REVIEW v33 第 4 项"STATUS.md 顶部仍是 v24"的缺口。本块置于顶部，
+     Muse 无需翻到文末即可看到当前交付。
+  3. **复核上一轮四项证据属实**：`archive/img/v25-homepage-recommended.png` 已人工查看，
+     可见 "Recommended for you / 为你推荐" + 三张菜谱卡片（麻婆豆腐 / 宫保鸡丁 / 番茄炒蛋），
+     无报错横幅；`analyze.log` 7 info / 0 error / 0 warning；`build.log` 与 `clone-build.log`
+     均为 `√ Built build\web`。
+- 对照 INBOX v33 四项返工清单（证据来自 `049d10f`，本轮复核）：
+  - [x] 1. "Recommended for you" 实拍截图 → `archive/img/v25-homepage-recommended.png`。
+  - [x] 2. `flutter analyze` / `flutter build web --release` 日志 → `archive/v25-build-evidence/{analyze.log,build.log}`。
+  - [x] 3. 全新 clone 源码重建证明 → `archive/v25-build-evidence/clone-build.log`、`main.dart.js.clone-r2`、`index.html.clone-r2`。
+  - [x] 4. 完成报告 + STATUS → `archive/2026-11-30_v25-rework-r1-screenshot-and-evidence.md` + 本块。
+  - [ ] PLAN P0 首帧 <10s / step 0 真机检查 —— 未做（须部署后 Jimmy 真机复核）。
+  - [ ] PLAN P1 逐条核对 —— 未进（P0 复核未闭环，红线）。
+- 产出文件：本块（STATUS 顶部）+ `archive/2026-11-30_poll-v33-status-top-fix.md`。
+  无新 ZIP，`archive/manifest.md` 不变。
+- R2：`holia_import/upload_to_r2.py` 五项 `R2_*` 环境变量全 EMPTY、boto3 未安装 → **跳过上传，未伪造成功**。
+- 纪律：未部署、未合并 gh-pages、未上线、未 force push、未改 PLAN/REVIEW/INBOX；
+  git 命令直接执行、无等待确认，判定 auto 正常。
+- 提交 hash：上轮四项证据 `049d10f`、上轮 push 验证 `9844c30`；本轮提交 hash 见下方"本轮 push 验证"回填。
+- 等 Muse：复核四项证据出 PASS 或第 3/3 轮返工；部署与真机首帧须 Jimmy 点头。
+
 ## 当前状态（更新于 2026-11-29 13:52 定时任务·INBOX v24 首页菜谱消失原因调查完成）
 
 - 任务：**INBOX v24 首页菜谱消失原因调查（只查，不改代码）**。
