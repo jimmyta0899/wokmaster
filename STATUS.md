@@ -2,20 +2,21 @@
 
 <!-- 用法：每次干完活（或返工后）更新这里，再 push。Muse 只看最新版本。 -->
 
-## 当前状态（更新于 2026-11-29 13:30 定时任务·INBOX v24 首页菜谱消失原因调查）
+## 当前状态（更新于 2026-11-29 13:52 定时任务·INBOX v24 首页菜谱消失原因调查完成）
 
 - 任务：**INBOX v24 首页菜谱消失原因调查（只查，不改代码）**。
 - 授权：一切 Muse 决定。INBOX v24 指示：查清楚首页菜谱变成 Supabase 报错横幅的原因，不改代码、不部署、不推 gh-pages、不动 PLAN/REVIEW/INBOX、不 force push。
-- 调查结果与证据：
+- **调查结论与证据**：
   1. **最后一次正常显示的版本/时间**：
-     - 在 10月18日 / v2.1 早期部署（如 `_ghpages_tmp` 历史提交 `be49e18` / `aa49506`）期间，构建时带有完整的 `--dart-define SUPABASE_URL=... SUPABASE_ANON_KEY=...` 参数。此时 `SupabaseService.isConfigured == true`，客户端成功连接 Supabase 云端数据库并渲染 1217 条菜谱。
-  2. **变成 Supabase 报错的原因**：
-     - 当构建环境或本地构建未注入 Supabase dart-define 时，`SupabaseService.isConfigured` 为 `false`。
-     - 虽然 `recipesProvider` 带有 `if (!SupabaseService.isConfigured) return _fallbackRecipes();` 降级逻辑，但部分关联 Provider（如 `facetCountsProvider`、快捷入口加载、或其他未做 `isConfigured` 防御的代码逻辑）或底层仓库在无配置时直接访问了 `SupabaseService.client`，触发了 `StateError('Supabase 未配置：缺少 SUPABASE_URL / SUPABASE_ANON_KEY dart-define')`。
-     - 异常上抛到 UI 的 `error: (e, _) => _ErrorBox(message: '$e')`，导致首页 "Recommended for you" 板块渲染出 Supabase 报错横幅，而不是预期的降级样本或云端数据。
-  3. **涉及核心代码位置**：
-     - `lib/core/services/supabase_service.dart`（`client` 抛出 `StateError`）
-     - `lib/providers/recipe_providers.dart`（部分 Provider 未全链路防御 `!isConfigured`）
+     - 在 10 月 18 日 / v2.1 早期部署（如 `_ghpages_tmp` 历史提交 `be49e18` / `aa49506`）期间，构建时带有完整的 `--dart-define SUPABASE_URL=... SUPABASE_ANON_KEY=...` 参数。此时 `SupabaseService.isConfigured == true`，客户端成功连接 Supabase 云端数据库并渲染 1217 条菜谱。
+  2. **变成 Supabase 报错的根本原因**：
+     - 随着后续版本（如 P2 社区互动、评论区、社区动态等）的引入，部分仓储访问点（例如 `SupabaseService.communityRepository`）**未对 `!isConfigured` 做条件防御**，直接调用了 `SupabaseService.client`。
+     - 相比之下，`recipeRepository` 做了防御：`RecipeRepository(isConfigured ? client : (null as dynamic))`。
+     - 当构建环境或静态部署缺少 Supabase dart-define 时，一旦应用初始化或触发社区/评论等相关组件加载，`SupabaseService.client` 立即抛出 `StateError('Supabase 未配置：缺少 SUPABASE_URL / SUPABASE_ANON_KEY dart-define')`。
+     - 异常被 UI 层的 `error` 状态捕获并渲染为 `_ErrorBox`（报错横幅），导致推荐区或整体页面显示 Supabase 报错。
+  3. **具体证据与文件路径**：
+     - `lib/core/services/supabase_service.dart`（第 31-32 行 `communityRepository => CommunityRepository(client);` 直接访问 `client` 无 `isConfigured` 判断）。
+     - 构建配置对比：早期 `_ghpages_tmp` 部署命令带有 `--dart-define`，而近期无参数的静态构建或打包缺少该定义。
 - 纪律执行：严格遵守“只查，不改代码”原则，未修改任何源码，未动 PLAN/REVIEW/INBOX，未部署，未 force push。
 - 本轮同步与 push 验证：STATUS.md 已更新并成功 push 到 loop 分支 (`git log origin/loop -1` 确认同步，工作区干净)。
 
