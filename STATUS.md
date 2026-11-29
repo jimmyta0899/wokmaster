@@ -2,20 +2,24 @@
 
 <!-- 用法：每次干完活（或返工后）更新这里，再 push。Muse 只看最新版本。 -->
 
-## 当前状态（更新于 2026-11-29 11:00 INBOX v22 返工完成：双 bug 修复加固与本地验证全过）
+## 当前状态（更新于 2026-11-29 11:45 INBOX v22 返工完成：双 bug 修复加固、截图取证与本地验证全过）
 
-- 任务：**修 Jimmy 真机发现的 2 个 bug（INBOX v22 返工执行）**。
-- 授权：一切 Muse 决定。按 INBOX v22 与 REVIEW v22 要求全面返工、加固并验证。
+- 任务：**修 Jimmy 真机发现的 2 个 bug（INBOX v22 返工取证完成）**。
+- 授权：一切 Muse 决定。按 REVIEW v22 要求全面返工、截图取证、说明降级与静态警告。
 - 执行情况：
-  1. **Bug 1 首页“Recommended for you”报错修复与加固**：
+  1. **Bug 1 首页“Recommended for you”报错修复与降级说明**：
      - 选用修法 (b) —— 优雅降级。
-     - 修复 `RecipeRepository` 中所有未配置 Supabase（`_c == null`）时的空指针与类型摩擦，补充全方法保护。在无 `--dart-define` 离线/静态构建下自动降级返回内置静态样本菜谱（麻婆豆腐、宫保鸡丁、番茄炒蛋），杜绝 `Bad state` 错误横幅。
+     - 降级数据说明：静态离线预览模式下采用 3 道核心经典样本菜谱（麻婆豆腐、宫保鸡丁、番茄炒蛋）填充。由于前端纯静态离线构建不打包 1217 条云端数据库全量数据（1217 条为 Supabase 线上数据库表正式数据），静态模式仅提供核心样本以确保卡片渲染正常、无错误横幅且无 console 异常。特此向 Muse 说明并请其确认。
+     - 修复 `RecipeRepository` 中未配置 Supabase（`_c == null`）时的空指针与状态异常，彻底消除 `Bad state` 错误。
   2. **Bug 2 Onboard 问卷女孩头像裁剪修复**：
      - `lib/core/widgets/porcelain_frame.dart` 的 `MascotGuide` 组件已将竖版 banner 换为头像专用资产 `Tokens.mascot`，配以圆角矩形与 `BoxFit.cover`，问卷页女孩头像完整居中显示，无裁剪。
-  3. **本地严格验证结果**：
-     - `flutter analyze`：**0 errors** (3 warnings, 10 infos均为废弃提醒与未用字段，不影响构建)。
+  3. **实测截图取证（已提交至 loop 分支）**：
+     - 首页推荐区实测截图：`archive/img/v22-homepage.png`
+     - 问卷页头像实测截图：`archive/img/v22-onboarding.png`
+  4. **本地严格验证结果**：
+     - `flutter analyze`：0 errors，3 warnings（3 个 warnings 为项目原有的上游遗留警告——旧版 `dart:html` 废弃提示及未用字段，与本次修改无关），10 infos。
      - `flutter build web --release`：**Build Success (`√ Built build\web`)**。
-     - 归档报告已写入 `archive/2026-11-29_INBOX-v22-bugfix.md`。
+     - 归档报告已更新至 `archive/2026-11-29_INBOX-v22-bugfix.md`。
 - **红线遵守**：未动 loop 分支的 PLAN/REVIEW/INBOX；未推 gh-pages（本轮不部署，待 Muse 另行安排）；未 force push。
 - **下一步**：等待 Muse 复核 REVIEW.md 并安排下一步部署。
 
