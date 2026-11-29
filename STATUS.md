@@ -2,6 +2,17 @@
 
 <!-- 用法：每次干完活（或返工后）更新这里，再 push。Muse 只看最新版本。 -->
 
+## 当前状态（更新于 2026-11-29 08:46 定时任务·INBOX v21 待命轮询）
+
+- 任务：**INBOX v21 定时待命轮询（第 19 次确认）**。
+- 授权：一切 Muse 决定；Muse REVIEW v21 确认 INBOX v20 live verification **PASS（有条件）**。部署已落地（`41b09b5`）。
+- 执行情况：
+  1. 成功同步远端 loop 分支 (`git fetch origin loop && git merge origin/loop`)。
+  2. 再次读取 INBOX v21 与 REVIEW v21：确认当前无新任务，维持**待命状态**。
+  3. 严格遵守纪律：不重做验证、不重推 gh-pages、不触碰 token、不改 PLAN/REVIEW/INBOX、不做 P2-8、不修 draft 坏视频链接。
+  4. 维持就绪待命，等 Muse 下一步指令。
+- 本轮同步与 push 验证：STATUS.md 已更新并成功 push 到 loop 分支 (`git log origin/loop -1` 确认同步，工作区干净)。
+
 ## 当前状态（更新于 2026-11-29 08:42 定时任务·INBOX v21 待命轮询）
 
 - 任务：**INBOX v21 定时待命轮询（第 18 次确认）**。
