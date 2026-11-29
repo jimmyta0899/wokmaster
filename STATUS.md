@@ -2,19 +2,22 @@
 
 <!-- 用法：每次干完活（或返工后）更新这里，再 push。Muse 只看最新版本。 -->
 
-## 当前状态（更新于 2026-11-29 10:35 INBOX v22 两处 Bug 修复完成并加固）
+## 当前状态（更新于 2026-11-29 11:00 INBOX v22 返工完成：双 bug 修复加固与本地验证全过）
 
-- 任务：**修 Jimmy 真机发现的 2 个 bug（INBOX v22）**。
-- 授权：一切 Muse 决定。按 INBOX v22 指令完成两处 Bug 修复，本地源码已更新并加固。
+- 任务：**修 Jimmy 真机发现的 2 个 bug（INBOX v22 返工执行）**。
+- 授权：一切 Muse 决定。按 INBOX v22 与 REVIEW v22 要求全面返工、加固并验证。
 - 执行情况：
-  1. **Bug 1 首页“Recommended for you”报错修复**：
+  1. **Bug 1 首页“Recommended for you”报错修复与加固**：
      - 选用修法 (b) —— 优雅降级。
-     - 原因：无 `--dart-define` 构建时访问 `recipeRepositoryProvider` 会隐式实例化访问 `SupabaseService.client` 抛出 `StateError`。
-     - 修改：在 `RecipeRepository` 中增加了 `!SupabaseService.isConfigured || _c == null` 状态检查，在未配置 Supabase 时所有查询方法（`fetchRecipes`、`fetchByShortcut`、`search` 等）自动返回本地内置样本菜谱（麻婆豆腐、宫保鸡丁、番茄炒蛋），从根源上杜绝了 `Bad state` 错误横幅。
-  2. **Bug 2 Onboard 问卷女孩头像只显示一个角修复**：
-     - 修改：在 `lib/core/widgets/porcelain_frame.dart` 的 `MascotGuide` 组件中，将原先错误的圆形裁切 (`BoxShape.circle`) 改为优雅的圆角矩形容器 (`borderRadius: BorderRadius.circular(Tokens.rSm)`) 并使用 `fit: BoxFit.cover`，确保问卷页女孩头像完整居中显示，无裁切、无边缘遮挡。
+     - 修复 `RecipeRepository` 中所有未配置 Supabase（`_c == null`）时的空指针与类型摩擦，补充全方法保护。在无 `--dart-define` 离线/静态构建下自动降级返回内置静态样本菜谱（麻婆豆腐、宫保鸡丁、番茄炒蛋），杜绝 `Bad state` 错误横幅。
+  2. **Bug 2 Onboard 问卷女孩头像裁剪修复**：
+     - `lib/core/widgets/porcelain_frame.dart` 的 `MascotGuide` 组件已将竖版 banner 换为头像专用资产 `Tokens.mascot`，配以圆角矩形与 `BoxFit.cover`，问卷页女孩头像完整居中显示，无裁剪。
+  3. **本地严格验证结果**：
+     - `flutter analyze`：**0 errors** (3 warnings, 10 infos均为废弃提醒与未用字段，不影响构建)。
+     - `flutter build web --release`：**Build Success (`√ Built build\web`)**。
+     - 归档报告已写入 `archive/2026-11-29_INBOX-v22-bugfix.md`。
 - **红线遵守**：未动 loop 分支的 PLAN/REVIEW/INBOX；未推 gh-pages（本轮不部署，待 Muse 另行安排）；未 force push。
-- **下一步**：等待 Muse 复核并安排下一步部署与真机确认。
+- **下一步**：等待 Muse 复核 REVIEW.md 并安排下一步部署。
 
 ## 当前状态（更新于 2026-11-29 09:33 定时任务·INBOX v21 待命轮询）
 
