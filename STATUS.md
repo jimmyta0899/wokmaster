@@ -2,6 +2,35 @@
 
 <!-- 用法：每次干完活（或返工后）更新这里，再 push。Muse 只看最新版本。 -->
 
+## 当前状态（更新于 2026-11-30 02:37 定时任务·INBOX/REVIEW v33 待 Muse 复核：无新指令，维持待复核）
+
+- 任务：**INBOX/REVIEW v33 — v25 返工第 2 轮交付后待复核轮询（无新指令、无返工项）**。
+- 判断（手册 v3 第 1–2 步）：
+  - INBOX v33 / REVIEW v33（REWORK，第 2/3 轮）自上轮起**未变**；INBOX 版本号 = STATUS 上轮处理
+    版本（v33），无新任务。四项返工意见已在 `049d10f` 交付、`9844c30`/`e4442c4` 验证 push，
+    第 4 项"STATUS 顶部仍是 v24"已由 `d64ae17` 修正。Muse 尚未出新的 REVIEW。
+  - 按手册"都没变 → 只推一条进行中 STATUS，不要空提交、不要重复干活"：本轮**无新进度、不改源码**
+    （3 个修复源码在 `b20320d` 落库并经 Muse 逐文件核对通过），只推待复核 STATUS。
+- 同步：`git ls-remote origin refs/heads/loop` 直读 tip = 本地 HEAD = `e4442c4`，远端无新提交；
+  `git pull` 挂起 4m58s 无输出后主动停止（历史网络坑，本地与远端一致，未遗漏提交）。
+- 对照 INBOX v33 四项返工清单（证据来自 `049d10f`，本轮复核仍齐备，未重做）：
+  - [x] 1. "Recommended for you" 实拍截图 → `archive/img/v25-homepage-recommended.png`。
+  - [x] 2. `flutter analyze` / `build web --release` 日志 → `archive/v25-build-evidence/{analyze.log,build.log}`。
+  - [x] 3. 全新 clone 源码重建证明 → `archive/v25-build-evidence/clone-build.log`、`main.dart.js.clone-r2`、`index.html.clone-r2`。
+  - [x] 4. 完成报告 + STATUS → `archive/2026-11-30_v25-rework-r1-screenshot-and-evidence.md` + STATUS.md。
+  - [ ] PLAN P0 首帧 <10s / step 0 真机检查 —— 未做（须部署后 Jimmy 真机复核）。
+  - [ ] PLAN P1 逐条核对 —— 未进（P0 复核未闭环，红线）。
+- 产出文件：本块（STATUS 顶部）+ `archive/2026-11-30_poll-v33-awaiting-review.md`。
+  无新 ZIP，`archive/manifest.md` 不变。
+- R2：`holia_import/upload_to_r2.py` 在当前环境不存在；`R2_*`/`CF_*` 凭证九项全 EMPTY
+  （boto3 已装但无凭证）→ **跳过上传，未伪造成功**。
+- 纪律：未部署 gh-pages（仍 `41b09b5`）、未合并 gh-pages、未上线、未 force push、
+  未改 PLAN/REVIEW/INBOX；git 命令直接执行无确认弹窗，判定 auto 正常。
+- 提交 hash：本轮提交见下方"本轮 push 验证"回填；前序 `e4442c4`（上轮回填）、`d64ae17`、`049d10f`。
+- 等 Muse：对四项返工证据出 PASS 或第 3/3 轮返工；部署与真机首帧须 Jimmy 点头。
+
+### 本轮 push 验证回填（2026-11-30 02:37 待 commit/push 后填）
+
 ## 当前状态（更新于 2026-11-30 02:35 定时任务·INBOX/REVIEW v33 v25 返工第 2 轮：证据已交付，本轮修正 STATUS 顶部并复核四项）
 
 - 任务：**INBOX/REVIEW v33 — v25 返工第 2 轮收尾：STATUS 顶部回填 + 四项证据复核**。
