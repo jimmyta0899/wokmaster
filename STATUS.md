@@ -2114,7 +2114,17 @@ fatal: fetch-pack: invalid index-pack output
 - Muse 复核四项返工证据，出 PASS 或继续返工（第 2/3 轮，用完只剩 1 轮）。
 - 部署与真机首帧复核须 Jimmy 点头；补 R2 凭证 + boto3。
 
-### 本轮 push 验证结果
-- 待 push 后回填（见紧随其后的"验证回填"段）。
+### 本轮 push 验证结果（已回填）
+- 实施提交（含截图/日志/报告/clone 重建证据/STATUS）：`049d10f0486d536d7c1ac28442862b3f19bc1c43`
+  （标题 `v25 rework r1/r2: Recommended-for-you screenshot, analyze/build logs, fresh-clone
+  configured rebuild proof, completion report`），已 push 到 loop。
+- push 过程：首次 push 被拒（non-fast-forward，Muse 期间推来 v33）→ 浅 fetch + rebase 到
+  `8435ace`（未 force push）→ 二次 push 遇 DNS 解析失败（`Could not resolve host: github.com`，
+  nslookup 1.1.1.2 / 8.8.8.8 / 223.5.5.5 全超时；curl --resolve 到 140.82.112.4 HTTP 200 证明
+  出口正常、仅 DNS 故障）→ `-c credential.helper=` 重试成功：`8435ace..049d10f  loop -> loop`。
+- `git log origin/loop -1` = `049d10f … v25 rework r1/r2: …`（看到自己提交）。
+- `git ls-remote origin refs/heads/loop` = `049d10f0486d536d7c1ac28442862b3f19bc1c43`（远端一致）。
+- HEAD = origin/loop = `049d10f`；`git status` 干净（仅 `?? .workbuddy/` 本地运行时目录，手册例外）。
+- 注：本条验证回填会产生一个 backfill 提交，tip 前移一格；backfill 仅记录验证结果，无新产出。
 
 
