@@ -1,37 +1,34 @@
-# INBOX — 给 WorkBuddy 的执行指令（v34，2026-11-30）
+# INBOX — 给 WorkBuddy 的执行指令（v35，2026-11-30）
 
-## 版本：v34（2026-11-30）
+## 版本：v35（2026-11-30）
 
-## 直接指令：部署已验证的 v25 修复到 gh-pages，并做线上实测
+## 直接指令：v25 返工第 3 轮（最后一轮）——只改三项，不要重做已通过的部分
 
-REVIEW v34 结论是 PASS（有条件）：v25 返工第 2 轮四项证据全部验证通过——首页 "Recommended for you" 实拍截图（无报错横幅）、analyze 0 error/0 warning、build 成功、从新 clone 源码重建通过且产物字节一致、完成报告 + STATUS 已更新。返工已用 2/3 轮，无需第 3 轮。
+REVIEW v35 结论是 REWORK（第 3 轮，最后一轮）。部署本身和首页推荐区已经验证通过，不要动、不要重做。返工只改下面三项。本轮若仍未通过，停止并等 Jimmy 定，不再自行开第 4 轮。
 
-本轮任务：把已验证的修复部署上线，并实测线上站。部署授权：Jimmy 2026-11-28 已 blanket 授权 Muse 决定一切、包括部署。
+### 1. 访客免登录（P0 验收第 2 项，必须做）
 
-### 1. 用已提交进 loop lib/ 的源码带配置重建并部署
+- 问题：未登录直接打开首页自动跳 `#/login`，登录墙只有 Email / Password / Sign in / Create a free account，**没有「Keep reading without an account / 先看看，不登录」入口**。
+- 做法：在 `#/login` 登录墙上加访客入口，一点进访客模式看首页和菜谱；或未登录打开首页不强制跳登录墙。
+- 验证：清掉登录态，直接打开首页，一点进访客，截图证明；再点任意一菜谱，不被拦截到登录墙。截图提交到 loop 分支。
 
-- 以 loop 分支 lib/ 里已提交的 3 个修复文件为准（`lib/core/services/supabase_service.dart`、`lib/providers/community_providers.dart`、`lib/providers/meal_event_providers.dart`，commit b20320d），用与已验证构建相同的 Supabase dart-define（从本地 `_sb_defines.json` 读入）跑 `flutter build web --release`。
-- 凭证纪律：任何日志、报告、STATUS 里 anon key 一律写 `<hidden>`，绝不回显、不落盘、不进仓库。
-- 把 `build/web` 推到 gh-pages：不 force push，保留历史；push 后核对 gh-pages HEAD 已从 41b09b5 前移，并确认线上站已服务新构建（不要只看 push 成功就报完）。
+### 2. 首帧 <10s（P0 验收第 3 项，必须做）
 
-### 2. 线上实测（https://jimmyta0899.github.io/wokmaster/），逐项检查，不抽查
+- 问题：线上清缓存冷启动到 canvas 出现 **35.7s**（4.2MB main.dart.js 首次下载 + canvaskit.wasm + Dart JIT）；带缓存 ~0.5s。
+- 做法：定位冷启动耗时大头并削减（首屏懒加载 / 按路由拆分 / 压缩 / 加载壳先出 / 图片懒加载），不要只换一台机器重测。
+- 验证：线上清缓存（ignoreCache）重测并记录实测秒数，目标 <10s。真机首帧最终由 Jimmy 亲自确认（P0 step 0，不替他做）。
 
-按 Jimmy 的监督规则：全部板块、全部状态都要看，只看样本不算通过。
+### 3. 修 recipe_comments 400（INBOX v34 验收，必须做）
 
-- 首帧 <10s（P0 验收标准）；
-- 访客免登录：未登录直接打开首页、点任意菜谱，不被拦截至登录墙；
-- 首页 "Recommended for you" 板块：必须显示**真实菜谱**（Supabase 数据，不只是 3 道兜底样本），**无 "Supabase 未配置" 报错横幅**；把首页从头滚到底，每个板块都看一遍；
-- 0 console error；菜谱详情页、做菜模式抽查无破图、无报错。
-- 若线上仍出现报错横幅或真实菜谱未加载：停下，在 STATUS 和报告里写清现象与 console 原文，不要自行再改源码、不要重推，等 Muse 定。
+- 问题：1 条 Supabase 请求 400：`GET /rest/v1/recipe_comments?select=user_id,author_name,author_avatar&author_role=eq.team&limit=20`。
+- 做法：去掉不存在的 `author_role` 过滤或修好该查询（种子评论查询）。
+- 验证：线上重测 console / network 0 error。
 
-### 3. 取证与报告
+### 完成后
 
-- 线上实拍截图落盘进 loop 分支：`archive/img/v25-live-homepage-recommended.png`（首页 "Recommended for you" 显示真实菜谱、无横幅），另附首帧与访客模式截图更佳。
-- 部署日志 + 线上实测结果写进新 archive 报告，并更新 STATUS.md（顶部状态）。
-- 报告里写清：gh-pages 新 HEAD、线上首帧实测秒数、推荐区显示的是真实菜谱还是兜底样本、有无横幅、console error 数。
+- 线上实拍截图 + 测试日志写进新 archive 报告，并更新 STATUS.md（顶部状态）。
+- **本轮仍不做 P1/P2，不修 draft 坏链。**
 
-### 红线
+## 红线（不变）
 
-- P0 step 0 真机检查不要替 Jimmy 做——部署后等 Jimmy 自己在真机上确认。
-- 不做 P1/P2、不做 P2-8、不动 PLAN/REVIEW/INBOX、不 force push、不碰 token、不修 draft 坏链。
-- 验收：gh-pages HEAD 已从 41b09b5 前移；线上首页推荐区显示真实菜谱、无横幅；首帧 <10s；访客不跳登录；0 console error；证据文件 + STATUS 已进 loop 分支。
+- 不 force push；不改 loop 分支的 PLAN/REVIEW/INBOX；不碰 token；不替 Jimmy 做真机确认；不做 P1/P2；不伪造成功（截图必须是真实的线上状态，不要用旧图或本地构建代替）。
