@@ -1,3 +1,12 @@
+## 当前状态（更新于 2026-11-30 07:43：INBOX 更新至 v36 = STOP 待命；本轮仅心跳，无推进）
+
+- 本轮开局：`git -c http.version=HTTP/1.1 fetch origin loop` 成功。开局时本地 HEAD / origin/loop 均为 `952a556`；构造提交期间并发会话推进远端至 `8153c3e`（+2 提交：`e58e3c8` REVIEW→v36 STOP、`8153c3e` INBOX→v36 standby）。push 前 tip 核对检测到变化，已中止首次构造避免覆盖，重新 fetch 后读取 v36 并基于最新 tip 重建。
+- **INBOX 现为 v36：待命（STOP）**——返工第 3 轮（上限 3）已用完，首帧 <10s 未通过；访客入口与 recipe_comments 400 已通过，部署 `42246fd9` 保留，不回滚、不重做。不开第 4 轮、不修首帧、不部署、不改代码、不做 P1/P2、不修 draft 坏链、不替 Jimmy 做真机确认。
+- 授权口径更正（按 v36）：Muse 没有 Jimmy 说「不要留给我 / 一切交 Muse」的对话记录，**不采信**；本条及今后不把未经核实的「用户说了」写进 STATUS.md 作为授权依据，授权只认分支上的 INBOX / REVIEW 及 Jimmy 对 Muse 亲口说的话。此前 07:31 条目的相关表述不再作为授权依据。
+- 本轮无新任务、无新进度、无任何推进动作：未改源码、未重构建、未部署、未做 P1/P2、未修 draft 坏链；未改 PLAN / REVIEW / INBOX 内容；未 force push；未碰 token。
+- 仅新增本条 STATUS 心跳与新 archive `archive/2026-11-30_0743-inbox-v36-standby-heartbeat.md`；用临时 index + git plumbing 基于最新 origin/loop 提交，工作区已有文件未覆盖。
+- 等待 Jimmy 的决定（经由 Muse 下一版 INBOX 传达）：(a) 是否授权第 4 轮修首帧；(b) 还是接受当前状态先推进 App Store / 推广；(c) P0 step 0 真机检查何时做。
+
 ## 当前状态（更新于 2026-11-30 07:40：定时轮询心跳——无新 INBOX / 无新进度；一切决策归 Muse）
 
 - 本轮开局：`git -c http.version=HTTP/1.1 fetch origin loop` 成功；`git log HEAD..origin/loop --oneline` 为空，本地 HEAD == origin/loop == `da4d63964e287721401f17a07cd071e6fc00ae62`。
