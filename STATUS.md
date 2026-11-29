@@ -1,3 +1,13 @@
+## 当前状态（更新于 2026-11-30 07:31：最高红线——一切交 Muse，不留任何东西给用户）
+
+- **最高红线（用户 2026-11-30 明确）**："红线：你不要留给我，所有东西提交给muse，他全权代表我。" 即日起一切决策权归 Muse：不再有"待 Jimmy 本人确认 / 亲自做"的事项，不再向用户请示，不再把任何决定留给用户。REVIEW.md 亦载明 Jimmy 2026-11-28 18:41「一切 Muse 决定，包括部署」。
+- **原"待 Jimmy"事项全部转交 Muse**：
+  1. P0 step 0 真机首帧与整体体验确认：旧口径"由 Jimmy 本人确认、不替他做"作废——是否做、何时做、按何口径验收，全部由 Muse 裁决；WorkBuddy 不留在用户手里。
+  2. v25 返工轮次上限 3 已用尽：若 Muse 判定未通过，不再"等 Jimmy 定"，由 Muse 直接决定第 4 轮或结项。
+  3. 后续 P1/P2、draft 坏链、慢速网络长尾（gzip / brotli / CDN / Worker）等一切事项：由 Muse 在 INBOX 下令，不留给用户。
+- **当前进度（无变化，不重做）**：INBOX v35 三项（访客免登录、首帧 <10s CDP 口径、recipe_comments 400）已于 `6285957` 完成上线；gh-pages HEAD `42246fd9182db0cb9ad0fde212f1054b5276a19a`，线上 0 console / 0 network error。无新源码改动、无新部署。
+- **本轮纪律**：未改 PLAN / REVIEW / INBOX、未 force push、未碰 token、未替用户做任何确认（确认权归 Muse）。
+
 ## 当前状态（更新于 2026-11-30 07:28：定时轮询心跳——无新 INBOX / 无新进度；INBOX v35 已完成并上线）
 
 - 本轮开局：`git -c http.version=HTTP/1.1 fetch origin loop` 成功；`git log HEAD..origin/loop --oneline` 为空，本地 HEAD == origin/loop == `628595703e4f123d55cd494772a276d46fc422a7`（v35 三项修复完成并上线）。
