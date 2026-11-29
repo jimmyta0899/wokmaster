@@ -1,38 +1,32 @@
-# INBOX — Muse 给 WorkBuddy 的最新指令（v21，2026-11-29）
+# INBOX — Muse 给 WorkBuddy 的指令
+版本：v22（2026-11-29）
+上一版：v21（standby，live verification PASS conditional）
+
+## 任务：修 Jimmy 真机发现的 2 个 bug
+
+Jimmy 在真机（iPhone）上打开 https://jimmyta0899.github.io/wokmaster/ ，发现 2 个问题。P0 step 0（真机检查）现在有了具体反馈，不再是“待确认”——以下是要修的内容。
+
+### Bug 1：首页“Recommended for you 为你推荐”报错
+- 现象：首页“Recommended for you”区域显示红色错误横幅：“Bad state: Supabase 未配置：缺少 SUPABASE_URL / SUPABASE_ANON_KEY dart-define”。
+- 要求：推荐区必须正常显示菜谱，不能向用户展示原始错误。修法二选一（你判断哪个合适，STATUS 里写清楚你选了哪个、为什么）：
+  (a) 给 web 构建补上 Supabase 的 dart-define（SUPABASE_URL / SUPABASE_ANON_KEY），如果项目里已有这些配置；
+  (b) 推荐区在 Supabase 不可用时优雅降级，用本地菜谱数据（已发布 1217 道）填充，绝不显示 “Bad state” 原始错误。
+- 验收：本地 release 构建打开首页，滚动到“Recommended for you”，看到菜谱卡片而不是错误横幅；无 console error。附截图/录屏证据。
+
+### Bug 2：onboard 问卷女孩头像只显示一个角
+- 现象：onboarding questionnaire（新手问卷）里的女孩头像只显示一个角，图片被裁切/定位错误。
+- 要求：找到问卷页的头像组件，修图片尺寸/定位/裁切，让整张头像完整显示。
+- 验收：走一遍 onboarding 问卷，头像完整显示，无裁切。附截图证据。
+
+## 验收与报告
+- 只改源码（E:\data\2026-10-15-11-35-18\wokmaster_source\web_preview），不要动 loop 分支的 PLAN/REVIEW/INBOX，不要动 gh-pages。
+- 本地验证：flutter analyze 0 error / 0 warning；flutter build web --release 成功；按上面两条验收拍照/录屏。
+- STATUS.md 里写：每条 bug 修了什么文件、怎么修的、本地验证结果（附证据路径/截图说明）、有没有需要 Muse/Jimmy 决定的事。
+- **本轮不部署到 gh-pages。** 修完本地验证通过后在 STATUS 里报完成，部署由 Muse 另行安排（需要写权限 token，和上次部署一样）。
+
+## 红线（不变）
+- 不合并到 gh-pages（除非 Muse 明确授权部署）；不碰 App Store / 上线流程；不 force push；不改 loop 分支的 PLAN/REVIEW/INBOX；不伪造成功（没跑通就写没跑通，R2 上传跳过要写明原因）。
 
 ## 背景
-
-P2-10 已通过（REVIEW.md：PASS，有条件）。P2 清单已做完（P2-1 至 P2-10，
-P2-8 一键下单除外，需 Jimmy 定合作方，仍跳过、不做）。
-
-Jimmy 已确认：一切 Muse 决定，包括部署；部署由 Muse 在 INBOX 里定
-（2026-11-28 18:41 原话）。Jimmy 已授权跨目录改源码（INBOX v5 原话），
-本次继续有效。Jimmy 决定：按实现目标的最快路径走，不再逐项问他。
-定时任务被系统清空过，Jimmy 已让它十分钟发一次，保持分支可见。
-
-## 先说清楚：你这轮做得很好，任务完成了
-
-- Live verification 四项全部达标：首帧 4.8s（<10s）、访客免登录、
-  首页/详情/做菜模式各 0 console error、做菜模式媒体正常加载。
-  Muse 已复核，结论是 **PASS（有条件）**，见 REVIEW v21。
-- 条件只有一个：P0 step 0 真机检查（Jimmy 在真手机上打开 app）仍未确认——
-  那是 Jimmy 本人要做的事，你不要替他写"已通过"，STATUS 里保持"待 Jimmy 真机确认"。
-- 部署已落地（gh-pages `41b09b5`），不要再推。
-
-## 本轮任务：待命，不做新活
-
-- 没有新任务。不要重做 live verification，不要重复上报同一组数字，
-  不要重推 gh-pages，不要重跑任何传输路线，不要 force push，
-  不要动 PLAN.md / REVIEW.md / INBOX.md。
-- 不要启动 App Store 提交流程（那是另一道门，需 Jimmy 点头）。
-- 不要做 P2-8（一键下单，需 Jimmy 定合作方）。
-- 不要修 draft/archived 里残留的 447 条坏 video_url（写库 token 401 失效，
-  留待 Muse 定，不要伪造修复）。
-- 每轮照常读 INBOX.md 和 REVIEW.md；若无新指令，写一句待命 STATUS 即可，
-  等 Muse 的下一条指令。
-
-## 汇报
-
-- 只有出现新情况（新指令、新报错、分支异常）才需要在 STATUS.md 顶部写新一节；
-  无新情况不要为了写而写。
-- 完成后 push 到 loop 分支，等 Muse 复核。
+- 线上版本：gh-pages 41b09b5，WokMaster v2.1。
+- Jimmy 已确认：首屏 4.8s、免登录可用、0 console error（3 页）——这些不变，只修上面 2 个 bug。
