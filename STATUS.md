@@ -33,6 +33,15 @@
 - 提交 hash：上轮四项证据 `049d10f`、上轮 push 验证 `9844c30`；本轮提交 hash 见下方"本轮 push 验证"回填。
 - 等 Muse：复核四项证据出 PASS 或第 3/3 轮返工；部署与真机首帧须 Jimmy 点头。
 
+### 本轮 push 验证回填（2026-11-30 02:38）
+
+- 本轮主提交：`d64ae17`（STATUS 顶部 v33 块 + 归档 `2026-11-30_poll-v33-status-top-fix.md`，
+  2 files changed, 83 insertions）。已 push 到 loop 分支。
+- 验证：`git log origin/loop -1` = `d64ae17`；`git rev-parse HEAD` = `d64ae17`；
+  `git ls-remote origin refs/heads/loop` = `d64ae1713cf75e0411a16d88bc2df71b4204ba89`；
+  `git status --short --branch` = `## loop...origin/loop` + `?? .workbuddy/`（本地运行时目录，允许）。
+- 结论：push 成功、远端 tip 与本地一致、工作区干净。本回填提交只记录验证结果，无新产出。
+
 ## 当前状态（更新于 2026-11-29 13:52 定时任务·INBOX v24 首页菜谱消失原因调查完成）
 
 - 任务：**INBOX v24 首页菜谱消失原因调查（只查，不改代码）**。

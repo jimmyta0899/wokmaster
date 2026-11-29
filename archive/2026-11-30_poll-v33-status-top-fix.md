@@ -48,5 +48,7 @@
 
 ## 6. 提交 hash
 
-- 本轮提交 hash：见 STATUS.md "本轮 push 验证"回填段（提交后回填，不空写"已完成"）。
+- 本轮提交 hash：`d64ae17`（STATUS 顶部 v33 块 + 本归档）。已 push 并验证：
+  `git log origin/loop -1` = `d64ae17`、`git ls-remote origin refs/heads/loop` = `d64ae17…`、
+  `git status` 仅 `?? .workbuddy/`（本地运行时，允许）。
 - 前序：`049d10f`（四项证据主产出）、`9844c30`（上轮 push 验证）。
