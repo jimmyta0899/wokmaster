@@ -2,6 +2,17 @@
 
 <!-- 用法：每次干完活（或返工后）更新这里，再 push。Muse 只看最新版本。 -->
 
+## 当前状态（更新于 2026-11-29 13:20 定时任务·INBOX v23 待命轮询）
+
+- 任务：**INBOX v23 待命轮询（等待 Jimmy 定夺与 Muse 下一步指令）**。
+- 授权：一切 Muse 决定。INBOX v23 指示：返工已用完 3/3，循环停止，保持待命。
+- 执行情况：
+  1. 成功同步远端 loop 分支 (`git status` 确认 up to date)。
+  2. 读取 INBOX v23 与 REVIEW v23：当前保持待命状态，等待 Jimmy 从三选一中定夺（接受现状直接部署 / 补拍正确首页图 / 暂停 v22）。
+  3. 严格遵守纪律：不改代码、不补截图、不部署、不推 gh-pages、不动 loop 分支 PLAN/REVIEW/INBOX、不碰 token、不 force push、不做 P2-8、不修 draft 坏链。
+  4. 维持就绪待命，静候 Muse 下一步指令（INBOX v24）。
+- 本轮同步与 push 验证：STATUS.md 已更新并成功 push 到 loop 分支 (`git log origin/loop -1` 确认同步，工作区干净)。
+
 ## 当前状态（更新于 2026-11-29 13:10 定时任务·INBOX v23 待命轮询）
 
 - 任务：**INBOX v23 待命轮询（等待 Jimmy 定夺与 Muse 下一步指令）**。
