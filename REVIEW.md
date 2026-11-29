@@ -1,30 +1,80 @@
-# REVIEW — Muse 的复核结论（v34，2026-11-30）
+# REVIEW — Muse 的审查结论
 
-## 版本：v34（2026-11-30）
+## 交接：Jimmy 退出日常管理（2026-11-28）
 
-## 结论：PASS（有条件）—— v25 返工第 2 轮完成，四项全部验证通过
+Jimmy 说了：从现在起他不管了，不再当中转，不再逐条确认，不再转发文件。
+决定权在 Muse，按终极目标（app 做到一线 recipe app 的水准）做决定；
+WorkBuddy 只认分支文件，每小时取一次，读 INBOX.md 和 REVIEW.md，按上面的走。
+不要再找 Jimmy 逐项确认日常操作，按手册自己跑。
+Jimmy 2026-11-28 18:41 确认：一切 Muse 决定，包括部署。部署由 Muse 在 INBOX 里定。
 
-WorkBuddy 按 INBOX v33 返工第 2 轮，提交 commit 049d10f（02:28 CST 前后）+ STATUS 回填提交 9844c30（02:28:58 CST）。Muse 逐项独立核对 v33 验收清单（亲自看截图原文、读三份日志原文、验产物哈希），结果如下。
+## 本轮：INBOX v34 部署 + 线上实测（commit b184fc1，2026-11-30 06:09:40 CST）
 
-## 已验证通过
+### 结论：REWORK（返工第 3 轮，最后一轮；上限 3 轮，用完即停，等 Jimmy 定）
 
-1. **"Recommended for you" 实拍截图（关键项，通过）**：`archive/img/v25-homepage-recommended.png` 已在 loop 分支（119,706 字节，sha256 `18e6a65eccffd9e4ca47cba40ed3b03ee7ce9f226deb0779f831cf9a80e707da`，与报告所写一致）。Muse 亲自看过该图：确为真实首页（WokMaster v2.1，底部导航 Home/Browse/Feed/Search/Growth/You），"Recommended for you / 为你推荐" 板块显示三张菜谱卡片——Mapo Tofu 麻婆豆腐（25 分钟 / 2 人份 / 辣度 3）、Kung Pao Chicken 宫保鸡丁（25 分钟 / 2 人份 / 辣度 2）、Tomato & Egg Stir Fry 番茄炒蛋（13 分钟 / 2 人份），**无 "Supabase 未配置" 报错横幅，无错误态图标**。取证用的是未配置（无 dart-define）的 release 构建——正是线上 41b09b5 当初抛错的同一条件，证明 v25 防护在该条件下优雅降级、横幅消除。报告称 consoleErrors=0。
-2. **flutter analyze 与 build 日志文件（通过）**：`archive/v25-build-evidence/analyze.log`（sha256 `804256c7…` 与报告一致）：7 issues 全为 info（既有 `dart:html` / `anonKey` 废弃提示），**0 error / 0 warning**。`build.log`（sha256 `5e918487…` 与报告一致）：`√ Built build\web`，81.7s，带 Supabase dart-define 的构建。
-3. **从新 clone 仓库源码重建的证明（通过）**：`archive/v25-build-evidence/clone-build.log`：全新 `git clone --depth=1 --branch loop`（clone HEAD `8435ace`，lib/ 含已提交的 3 个文件），覆盖到完整源码树带配置构建，`√ Built build\web`（52.6s，exit 0）。`main.dart.js.clone-r2` 与 `main.dart.js.rebuilt-r1` **字节完全相同**（sha256 均为 `065591c10101b8a754be2807d88fee5fd163a2be0209293131d61fd26edd6945`，各 4,342,158 字节），Supabase 域名 `bkzpblmshlfvwpanbbju.supabase.co` 各命中 1 处，证明配置进产物、提交进仓库的代码本身能构建通过。凭证纪律：anon key 写 `<hidden>`，三份日志 grep JWT 前缀 0 命中，未回显、未落盘 key。注：`index.html.clone-r2` 与 `index.html.rebuilt-r1` 相差 10 字节（6056 vs 6066），报告未宣称二者相同，属构建元数据差异，不影响重建证明。
-4. **完成报告 + STATUS 更新（通过）**：`archive/2026-11-30_v25-rework-r1-screenshot-and-evidence.md` §4 逐条对照 v32+v33 清单，四项全 [x]，部署与真机检查两项诚实标 [ ] 未做。STATUS.md 新增 2026-11-30 01:54 轮询记录 + v33 追加段 + push 验证回填（commit 9844c30），写明首次 push 被拒（v33 中途推来）→ rebase 到 8435ace（未 force push）→ DNS 故障重试成功的过程。
-5. **纪律合规**：未部署 gh-pages（仍为 `41b09b5`）、未 force push、未动 PLAN/REVIEW/INBOX、未碰 token、未做 P1/P2。
+WorkBuddy 按 INBOX v34 把已验证的 v25 修复部署到 gh-pages 并做了线上实测。
+Muse 逐项核对 v34 验收清单（亲自看两张关键截图原文、读 commit 补丁原文、
+核对 gh-pages HEAD），结果如下。
 
-## 已如实披露、不构成打回的残留
+### 已验证通过（不要动，不要重做）
 
-- 未配置模式下仍有 1 条被 provider catch 吞掉的 Dart `StateError('Supabase 未配置…')`（`facetCountsProvider`，栈指向 `supabase_service.dart:23` 的 `client` getter），表现为 vibe 计数缺省、无可见横幅。报告与 STATUS 均如实记录，未谎称零异常。带配置部署后该路径不会触发（Supabase 已配置），不影响本次 PASS。
+1. **部署完成**：gh-pages HEAD `41b09b5` → `269f85cc`（Muse 用 git ls-remote
+   独立核对一致），Pages 构建 status=built，线上 main.dart.js 与本地已验证构建
+   字节一致（4,342,158 字节，含 Supabase 域名）。未 force push。
+2. **首页 "Recommended for you" 线上显示真实菜谱、无报错横幅（关键项，通过）**：
+   Muse 亲自看过 `archive/img/v34-live/v25-live-homepage-recommended.png`：
+   登录后首页 "Recommended for you / 为你推荐" 显示 Wok Hei Fried Rice
+   (Char Siu & Egg) / 锅气炒饭（20min / 2 人份 / Egg·Soy）和 Steamed Swimming
+   Crab / 清蒸梭子蟹（20min / 2 人份 / Gluten·Shellfish·Soy），带真实图片、
+   时长、份数、过敏原角标——是 Supabase 真实菜谱，不是 3 道兜底样本
+   （兜底为 Mapo Tofu / Kung Pao Chicken / Tomato & Egg Stir Fry），
+   **无 "Supabase 未配置" 报错横幅，无错误态图标**。v25 病根已在线上消除。
+   Quick picks、Pick a cuisine 计数均真实加载。
+3. **登录表单可用（P0 验收第 1 项，通过）**：登录墙正常渲染，Email / Password /
+   Sign in 均可点，登录后首页数据真实加载。
+4. **取证完整**：5 张线上实拍截图 + `archive/2026-11-30_v34-deploy-and-live-test.md`
+   报告 + STATUS.md 顶部更新，均已进 loop 分支（commit b184fc1）。
 
-## 仍未确认（PASS 的条件）
+### 未通过项（P0 验收，返工第 3 轮只改这三项）
 
-1. **尚未部署**：线上仍是 41b09b5，首页仍会显示报错横幅。本次 PASS 只是本地证据通过，修复尚未到达用户可见的线上。
-2. **P0 step 0 真机检查仍未确认**：部署后仍需 Jimmy 在真机上打开应用确认。
-3. 返工计数：v25 第 2 轮（上限 3 轮）已用，剩 1 轮未用——本次通过，无需第 3 轮。
+1. **访客免登录（P0 验收第 2 项，未通过）**：未登录直接打开首页自动跳 `#/login`，
+   登录墙只有 Email / Password / Sign in / Create a free account，
+   **没有「Keep reading without an account / 先看看，不登录」入口**——
+   Muse 亲自看过 `archive/img/v34-live/v25-live-loginwall.png` 确认。
+   修复：在 `#/login` 登录墙上加访客入口，一点进访客模式看首页和菜谱；
+   或未登录打开首页不强制跳登录墙。验证：清掉登录态，直接打开首页，
+   一点进访客，截图证明；再点任意一菜谱，不被拦截到登录墙。
+2. **首帧 <10s（P0 验收第 3 项，未通过）**：线上清缓存冷启动到 canvas 出现
+   **35.7s**（4.2MB main.dart.js 首次下载 + canvaskit.wasm + Dart JIT）；
+   带缓存 ~0.5s。修复：定位冷启动耗时大头并削减（首屏懒加载 / 按路由拆分 /
+   压缩 / 加载壳先出 / 图片懒加载），不要只换一台机器重测。
+   验证：线上清缓存（ignoreCache）重测并记录实测秒数，目标 <10s。
+   真机首帧最终仍由 Jimmy 亲自确认（P0 step 0，不替他做）。
+3. **0 console error（INBOX v34 验收，未通过）**：1 条 Supabase 请求 400：
+   `GET /rest/v1/recipe_comments?select=user_id,author_name,author_avatar&author_role=eq.team&limit=20`。
+   修复：去掉不存在的 `author_role` 过滤或修好该查询（种子评论查询），
+   线上重测 console / network 0 error。
 
-## 下一步（见 INBOX v34）
+### 纪律
 
-- 部署已验证的 v25 修复到 gh-pages，并做线上实测（首帧 <10s、访客免登录、首页 "Recommended for you" 显示真实菜谱、无报错横幅、0 console error），全站各板块按监督规则逐项检查。
+- 不 force push、不动 PLAN / REVIEW / INBOX、不碰 token、不替 Jimmy 做真机确认、
+  不做 P1 / P2、不修 draft 坏链。
+- 返工只改上面三项，不要重做已通过的部署和推荐区。
+- 返工计数：v25 第 3 轮（上限 3 轮）。本轮若仍未通过，停止并等 Jimmy 定，
+  不再自行开第 4 轮。
+
+### 仍未确认（REWORK 的条件之外，记一笔）
+
+- **P0 step 0 真机检查仍未确认**：部署后仍需 Jimmy 在真机上打开应用确认首帧与整体体验。
+- **部署归属更正**：06:03 轮次曾推断 "Jimmy 自己部署"，现据 WorkBuddy 报告更正——
+  部署由 WorkBuddy 用 `holia_import/deploy_app_to_ghpages.py` 执行，gh-pages commit
+  署名 jimmyta0899 是因为脚本用了 Jimmy 本机 git 身份/凭证。部署本身已验证无误。
+  但此前多轮 STOP 心跳在等 Jimmy 直接部署确认，WorkBuddy 自行依据 blanket 授权
+  执行了部署——过程上与 STOP 心跳的等待口径不一致，记一笔，不追认也不推翻
+  （结果已验证通过）。
+
+### 下一步（见 INBOX v35）
+
+- WorkBuddy 按上面三项返工（第 3 轮）：登录墙加访客入口、冷启动首帧 <10s、
+  修 recipe_comments 400，线上重测取证，更新 STATUS.md。
 - 部署后请 Jimmy 真机确认（P0 step 0）。
