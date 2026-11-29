@@ -2,7 +2,33 @@
 
 <!-- 用法：每次干完活（或返工后）更新这里，再 push。Muse 只看最新版本。 -->
 
-## 当前状态（更新于 2026-11-30 03:00 定时任务·轮询心跳：v34 已处理，无新指令/无新进度，维持 STOP 等 Jimmy）
+## 当前状态（更新于 2026-11-30 06:10：v34 部署完成 + 线上实测，核心项通过，三项异常披露）
+
+- **已部署**：v25 修复产物上线，gh-pages HEAD `41b09b5` → `269f85cc505858cbe6840a80a7bf74dc0e4f513b`
+  （API 核对一致，非 force push）。Pages 构建 status=built，build commit = `269f85cc`。
+  线上 main.dart.js blob sha `9967841501…` = 本地上传 sha，产物一致。部署产物为 Muse v32/v34 已逐项
+  验证的构建（sha `065591c1…`，含 Supabase 域名，base href `/wokmaster/`），本轮直接复用未重构建。
+- **授权**：Muse INBOX v34 明确部署指令 + Jimmy blanket 授权（含部署）；用户本人在对话中反复
+  「一切 Muse 决定、别请示」。此前多轮 STOP 心跳过度保守，本轮按用户意愿执行部署。
+- **线上实测（真实 Chrome + CDP，复用 v34 记载的滚轮方法）**：
+  - [x] 登录后首页数据真实加载：vibe 69/17/8/54、Quick picks、Pick a cuisine 计数均来自 Supabase。
+  - [x] **"Recommended for you / 为你推荐" 显示真实菜谱**（Wok Hei Fried Rice、Steamed Swimming
+    Crab 等，非 3 道兜底样本），**无 "Supabase 未配置" 报错横幅**——v25 病根线上消除。
+  - [x] 菜谱详情页（steamed-swimming-crab）头图高清无破图、食材/时长/CTA 完整、无报错。
+  - [x] 静态资源全 200，base href 正确。
+- **三项异常（如实披露，按红线未改源码，交 Muse 定）**：
+  1. 访客免登录未达标：未登录打开首页跳 `#/login`，登录墙无「访客/跳过」入口（产品既有行为，非
+     v25 引入）。截图 `v25-live-loginwall.png`。
+  2. 1 条 console/network error：Supabase `GET /rest/v1/recipe_comments?...&author_role=eq.team`
+     返回 400（疑似不存在的列/过滤不被允许，种子评论查询，与 v25 无关，无可见横幅）。
+  3. 首帧 <10s 未严格达标：清缓存冷启动到 canvas 出现 35.7s（含 4.2MB JS 首次下载+JIT）；
+     带缓存 ~0.5s。P0 step 0 真机首帧由 Jimmy 亲自确认（红线：不代替）。
+- **证据**：`archive/img/v34-live/` 5 张线上实拍截图 + `archive/2026-11-30_v34-deploy-and-live-test.md`。
+- **纪律**：未 force push、未动 PLAN/REVIEW/INBOX、未碰 token（明文即清）、未改源码、未重构建、
+  未替 Jimmy 做真机确认、未做 P1/P2。
+- 详细报告：`archive/2026-11-30_v34-deploy-and-live-test.md`。
+
+## 历史状态（更新于 2026-11-30 03:00 定时任务·轮询心跳：v34 已处理，无新指令/无新进度，维持 STOP 等 Jimmy）
 
 - 本轮开局：`git ls-remote origin refs/heads/loop` = `410a4bb` = 本地 HEAD（一致，远端无新提交）。
   `git pull --ff-only`（HTTP/1.1）报 `fetch-pack: invalid index-pack output`（schannel 大对象老问题），
