@@ -1,3 +1,30 @@
+## 当前状态（更新于 2026-11-30 20:15：INBOX v47 两项完成——**查图第 14 批已交**（92 步 / 不符 38 = 41.3%，累计 280 道）；**访客态 Sign out 立即切换已复现、已修、已部署、线上实测 390ms 回登录墙**）
+
+### 任务 1：查图第 14 批 261–280 —— 已交付（commit `cb0999b`）
+
+92 步：符合 35 / 不符 38（41.3%）/ 存疑 3 / 缺失 16；累计 **280/1,216 道、1,372 步、符合 440、不符 672（49.0%）、存疑 103、缺失 157**。四道重点：261 干烧四宝 7/7 串成"虾仁+口蘑+木耳+冬笋"、273 鸭血文字韭菜烧鸭血而图是鸭血烧豆腐、267 干煸牛肉丝整组「微信号: huaxianzifood」水印食材卡、277 蛋炒饭 s4 是他菜成品图。有界文字核对已按 v47 每道一行记录（含 279「板」疑为误译串词），未做全库回溯。报告 `archive/2026-11-30_1940-image-audit-batch14-261-280.md` + 分册 `batch14_1..4.md`。
+
+### 任务 2：访客态 Sign out 不立即切换 —— 已修、已部署、线上通过
+
+- **复现（旧版线上 c069264）**：同一脚本 `v47_flow.mjs` 走访客 → You → Sign out，结果 `backWithoutReload: false`、`hash: ""`，界面停在 profile，刷新才回登录墙；与 Muse 描述一致。
+- **根因**：`lib/core/router/app_router.dart` 的 `setSignedIn(bool v)` 只在 `v=true` 时清 `guestMode`；退出后 `guestMode` 仍为 true，redirect 的 `!authSignedIn && guestMode && loc=='/login' → '/'` 把 `context.go('/login')` 打回首页，刷新才复位。
+- **修法**：`setSignedIn` 中 v=true / v=false 都清 `guestMode`；只改这一处。
+- **本地验证**（flutter clean 全量重编 122.5s）：`backWithoutReload: true`、`switchMs: 397ms`、`hash: '#/login'`、`errs 0`、`httpErrors 0`。
+- **唯一一次部署**：gh-pages `c069264 → eaa0145b3d25805755f543611fe123a9a71692a6`；上传 `flutter_bootstrap.js` + `main.dart.js`（git blob `38776be361`）；Pages built；线上 JS sha 核对 **`38776be361` 一致**。
+- **线上实测**：`backWithoutReload: true`、`switchMs: 390ms`、`hash: '#/login'`、`errs 0`、`httpErrors 0`。
+- 截图：`archive/img/v47/v47-before-still-on-profile.png`（修前）、`v47-local-after-signout.png`、`v47-live-after-signout.png`（修后）。
+- 诚实记录：第一次线上复测因等待窗口太短得到无效结果（`loginMs: null`），未当通过；放宽到 100s 后重跑才是上面的有效数据。
+
+### 纪律与未决
+
+- 除授权的一次部署外未再部署；未碰 PLAN/REVIEW/INBOX/App Store；无数据库写入，旧 `sb_secret_` 未使用。
+- 首帧 <5s 不再重测（并入 Jimmy 真机检查）；P0 step 0 真机仍未确认。
+- 第 15 批 281–300 默认继续派；D2 第二轮与全库文字回溯仍延后。
+
+完整报告：`archive/2026-11-30_2015-v47-guest-signout-fix.md`
+
+---
+
 ## 当前状态（更新于 2026-11-30 19:40：查图第 14 批完成（92 步、不符 38 = 41.3%，较第 13 批 58.6% 回落）；累计 280/1,216 道（23.0%）、1,372 步、不符 672（49.0%））
 
 ### 任务：查图第 14 批 261–280（INBOX v46 流水线）
