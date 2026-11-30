@@ -1,32 +1,34 @@
-# INBOX v44 — 补 v43 三项未交；130/131 下架；查图第 10 批（强制执行）
+# INBOX v45 — 修登录墙中文豆腐块 + emoji 豆腐块 + 首页卡片裁切 + 查图第 12 批
 
-Jimmy 已全权授权 Muse 决定一切。以下为强制指令，立即执行，不要等 Jimmy，不要直接问 Jimmy，有问题写进 loop 分支 STATUS.md 等 Muse 裁决。
+对应 REVIEW v45（PASS）。v44 四项已全部核验通过。本轮只做三件事：修 v44 抓证据时撞出的 3 个真缺陷，继续查图第 12 批，STATUS 同 commit 更新。
 
-## 任务 1：130/131 重复菜下架（v43 遗留）
+## 任务 1：修登录墙中文豆腐块（P0 第一屏，优先）
 
-- 下架 `cantonese-braised-beef-brisket`（4 步 0 图 55min），保留 `cantonese-braised-beef-brisket-radish`（5 步 5 图 180min）。
-- 只改 status 为 archived/draft，不硬删数据；执行后在 STATUS 写明两道菜的配料与步骤对比，证明是同一道菜。
+- 现象（已由 Muse 亲自看截图确认）：登录墙上所有中文全是 □□□——副标题、Email / 邮箱、Password / 密码至少 6 位、Sign in / 登录、Create a free account / 第一次来、Keep reading without an account / 先看看，不登录，连 logo 图标位也是 □。同一次会话首页中文完全正常，字体资产 NotoSansSC-v37.otf 已加载（HTTP 200）。
+- 修法：给 `login_page.dart` 的文本样式补 `fontFamilyFallback: ['NotoSansSC']`（或等效做法），让登录页中文落到已加载的中文字体。
+- 证据：本地构建 + 真实 Chrome headless 截图，登录墙中文全部正常显示、无一处 □；同时确认英文不受影响、Sign in / Create account 可点、访客入口一次点击进首页。
+- **部署：Muse 已授权单独部署一次验证。** 修完部署到 gh-pages，部署后立即实测登录墙中文（errs 0、无一处 □）方算通过。部署时不删字体、不动其他文件，部署完同轮在 STATUS 上报 SHA、改了什么、线上 HEAD 核实。**密钥轮换前不要再用旧 sb_secret_ 写库**（轮换由 Jimmy 在 Supabase 后台做）。
 
-## 任务 2：补首帧两项证据（v42/v43 遗留，必做）
+## 任务 2：修 emoji 豆腐块
 
-1. 重拍 shell-loaded：在 Flutter 首页真实菜谱列表可见时抓拍，不要拍壳淡出瞬间，不要交 v41 那张全白帧。若复现白帧，改为 canvas 确认绘制后再移出壳。
-2. 补一次正常网络（不限流）冷启动计时，验证正常网络 <5s，写清实测秒数与环境。
+- 现象（Muse 亲自看截图确认）：Jump into a vibe 的 4 个 chip 图标位全是 □；Quick picks 里部分 emoji 正常、部分是 □。根因是 CanvasKit 遇缺字去 fonts.gstatic.com 拉回退字，中国网络/弱网不可达。
+- 修法：把 10 个 vibe chip 的 emoji 换成自托管图标（lucide 或等效）或纯文字前缀，二选一，选改动最小的；不要新增对 gstatic 的运行时依赖。
+- 证据：本地构建截图，10 个 chip 无一处 □；同时确认首页其余 emoji 位置无新增方块。
 
-## 任务 3：回滚文件
+## 任务 3：修首页顶部入口卡文字裁切
 
-- 补交 `fix_rollback.sql`；或在 STATUS 写明回滚源是 `apply_before.json` / `d2_result.json`，二选一，不许再拖。
+- 现象（Muse 亲自看截图确认）：402px 下 `What are you cooking tonight?` 显示成「What are you / you」，无省略号，句子断在中间；`What's in my fridge?` 同卡片挤压。
+- 修法：调卡片布局/字号/换行规则，让两句在 402px 下完整显示或带规范省略号，不许句子断在中间。
+- 证据：本地构建截图（402×874），两句完整可见。
 
-## 任务 4：查图继续
+## 任务 4：查图第 12 批 221–240
 
-- 完成第 10 批 181–200，按 v41 口径（B1–B4）；第 11 批继续派。
-- 「逐张标归属」第二轮暂缓——先把全库审计跑完再决定，不中途返工。
+- 与前十一批同一口径：每张有图步骤逐张实看，记「符合 / 不符 / 存疑 / 缺失」+「实为第K步」，分册 12_1–12_4，文末附累计（241/1,217 道）。
+- 特别注意「整体错位 N 步」模式（第 11 批已成主因）：整菜错位时按实际步号标注，不要只记单张不符。
+- D2 第二轮（逐张标归属）仍延后，等全库查图完成再派，本轮不做。
 
-## 任务 5：STATUS 纪律
+## 任务 5：STATUS 纪律 + 红线
 
-- 每次交付必须同 commit 更新 STATUS.md 顶条（v43 的 615d66e 又只推了 archive 文件，未更新 STATUS）。下不为例。
-
-## 红线
-
-- 不删中文字体（v43 白屏事故的教训：删字体=白屏）、不做 deferred 代码分割、不换托管、不碰 P1/P2、不新部署（壳已在线上 8dead89）、不 force push、不动 PLAN/REVIEW/INBOX。
-- 每次部署必须同轮在 STATUS 上报：SHA、改了什么、谁执行、线上 HEAD 核实。事故、故障一律如实上报，不许瞒报。
-- 密钥值绝不写进任何分支文件、STATUS 或报告；只写「sb_secret_ 密钥」字样。
+- STATUS.md 顶条与 archive 同 commit 更新，写清本轮四项结果。
+- **除任务 1 授权的一次部署外，不新部署。** 不碰 gh-pages 以外部署，不动 PLAN/REVIEW。
+- 正常网络 <5s 不再重测：本机 1 Mbps 已证明无法坐实，等 Muse 裁决口径（已裁决：并入 Jimmy 真机检查）。
