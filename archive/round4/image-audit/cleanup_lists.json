@@ -1,0 +1,1267 @@
+{
+  "generated": "2026-11-30",
+  "published": 1217,
+  "steps": 5970,
+  "same_url": [
+    {
+      "slug": "ants-climbing-tree",
+      "zh": "蚂蚁上树",
+      "en": "Ants Climbing a Tree (Glass Noodles with Ground Pork)",
+      "steps": 4,
+      "url": "https://images.unsplash.com/photo-1585032226651-759b368d7246?w=1200&q=80&auto=format&fit=crop",
+      "stock": true
+    },
+    {
+      "slug": "beef-noodle-soup",
+      "zh": "牛肉面",
+      "en": "Braised Beef Noodle Soup",
+      "steps": 3,
+      "url": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=1200&q=80&auto=format&fit=crop",
+      "stock": true
+    },
+    {
+      "slug": "boiled-cabbage-broth",
+      "zh": "开水白菜",
+      "en": "Kai Shui Bai Cai (Napa Cabbage in Clear Broth)",
+      "steps": 4,
+      "url": "https://www.themealdb.com/images/media/meals/9nh4dl1766435484.jpg",
+      "stock": true
+    },
+    {
+      "slug": "braised-tofu",
+      "zh": "红烧豆腐",
+      "en": "Red-Braised Tofu",
+      "steps": 4,
+      "url": "https://images.pexels.com/photos/20943936/pexels-photo-20943936.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "stock": true
+    },
+    {
+      "slug": "cabbage-tofu-stew",
+      "zh": "白菜炖豆腐",
+      "en": "Cabbage Tofu Stew",
+      "steps": 3,
+      "url": "https://www.themealdb.com/images/media/meals/9nh4dl1766435484.jpg",
+      "stock": true
+    },
+    {
+      "slug": "chili-oil-mushroom-noodles",
+      "zh": "辣油香菇拌面",
+      "en": "Mushroom Noodles in Chili Oil",
+      "steps": 4,
+      "url": "https://images.unsplash.com/photo-1585032226651-759b368d7246?w=1200&q=80&auto=format&fit=crop",
+      "stock": true
+    },
+    {
+      "slug": "chop-suey",
+      "zh": "炒杂碎",
+      "en": "Chicken Chop Suey",
+      "steps": 4,
+      "url": "https://images.unsplash.com/photo-1512058564366-18510be2db19?w=1200&q=80&auto=format&fit=crop",
+      "stock": true
+    },
+    {
+      "slug": "cold-cucumber-quick",
+      "zh": "凉拌黄瓜",
+      "en": "Cucumber Salad with Garlic",
+      "steps": 3,
+      "url": "https://www.themealdb.com/images/media/meals/93iok31766436070.jpg",
+      "stock": true
+    },
+    {
+      "slug": "dry-fried-long-beans",
+      "zh": "干煸豆角",
+      "en": "Dry-Fried Long Beans",
+      "steps": 3,
+      "url": "https://www.themealdb.com/images/media/meals/i0610h1765659464.jpg",
+      "stock": true
+    },
+    {
+      "slug": "dumplings",
+      "zh": "饺子",
+      "en": "Pork & Cabbage Dumplings (Jiao Zi)",
+      "steps": 5,
+      "url": "https://images.unsplash.com/photo-1496116218417-1a781b1c416c?w=1200&q=80&auto=format&fit=crop",
+      "stock": true
+    },
+    {
+      "slug": "egg-foo-young",
+      "zh": "芙蓉蛋",
+      "en": "Egg Foo Young",
+      "steps": 4,
+      "url": "https://www.themealdb.com/images/media/meals/47y6ii1765658818.jpg",
+      "stock": true
+    },
+    {
+      "slug": "eight-treasure-rice",
+      "zh": "八宝饭",
+      "en": "Eight Treasure Rice",
+      "steps": 4,
+      "url": "https://images.unsplash.com/photo-1516684732162-798a0062be99?w=1200&q=80&auto=format&fit=crop",
+      "stock": true
+    },
+    {
+      "slug": "fried-shrimp-balls",
+      "zh": "炸虾球",
+      "en": "Fried Shrimp Balls",
+      "steps": 4,
+      "url": "https://www.themealdb.com/images/media/meals/fpl3mv1766433431.jpg",
+      "stock": true
+    },
+    {
+      "slug": "fried-wontons",
+      "zh": "炸云吞",
+      "en": "Fried Wontons",
+      "steps": 4,
+      "url": "https://www.themealdb.com/images/media/meals/1525876468.jpg",
+      "stock": true
+    },
+    {
+      "slug": "garlic-eggplant",
+      "zh": "蒜泥茄子",
+      "en": "Eggplant with Garlic Sauce",
+      "steps": 4,
+      "url": "https://www.themealdb.com/images/media/meals/1oz4nb1765687990.jpg",
+      "stock": true
+    },
+    {
+      "slug": "garlic-spinach",
+      "zh": "蒜蓉菠菜",
+      "en": "Garlic Spinach",
+      "steps": 3,
+      "url": "https://images.unsplash.com/photo-1576045057995-568f588f82fb?w=1200&q=80&auto=format&fit=crop",
+      "stock": true
+    },
+    {
+      "slug": "garlic-steamed-eggplant",
+      "zh": "蒜蓉蒸茄子",
+      "en": "Garlic Steamed Eggplant",
+      "steps": 3,
+      "url": "https://images.unsplash.com/photo-1482049016688-2d3e1b311543?w=1200&q=80&auto=format&fit=crop",
+      "stock": true
+    },
+    {
+      "slug": "general-tso-chicken",
+      "zh": "左宗棠鸡",
+      "en": "General Tso's Chicken",
+      "steps": 5,
+      "url": "https://www.themealdb.com/images/media/meals/1529444113.jpg",
+      "stock": true
+    },
+    {
+      "slug": "hand-pulled-noodles",
+      "zh": "手擀面",
+      "en": "Hand-Rolled Noodles",
+      "steps": 3,
+      "url": "https://images.unsplash.com/photo-1585032226651-759b368d7246?w=1200&q=80&auto=format&fit=crop",
+      "stock": true
+    },
+    {
+      "slug": "hoisin-ribs",
+      "zh": "香酥排骨",
+      "en": "Crispy Spare Ribs with Hoisin Glaze",
+      "steps": 4,
+      "url": "https://images.unsplash.com/photo-1544025162-d76694265947?w=1200&q=80&auto=format&fit=crop",
+      "stock": true
+    },
+    {
+      "slug": "lao-gan-ma-braised-fish",
+      "zh": "老干妈烧鲫鱼",
+      "en": "Whole Braised Fish with Lao Gan Ma",
+      "steps": 4,
+      "url": "https://images.unsplash.com/photo-1525755662778-989d0524087e?w=1200&q=80&auto=format&fit=crop",
+      "stock": true
+    },
+    {
+      "slug": "lao-gan-ma-crispy-ribs",
+      "zh": "老干妈香酥骨",
+      "en": "Crispy Ribs with Lao Gan Ma",
+      "steps": 4,
+      "url": "https://images.unsplash.com/photo-1525755662778-989d0524087e?w=1200&q=80&auto=format&fit=crop",
+      "stock": true
+    },
+    {
+      "slug": "lao-gan-ma-eggplant",
+      "zh": "老干妈烧茄子",
+      "en": "Braised Eggplant with Lao Gan Ma",
+      "steps": 4,
+      "url": "https://images.unsplash.com/photo-1525755662778-989d0524087e?w=1200&q=80&auto=format&fit=crop",
+      "stock": true
+    },
+    {
+      "slug": "lao-gan-ma-fried-egg",
+      "zh": "老干妈煎蛋",
+      "en": "Fried Eggs with Lao Gan Ma Chili Crisp",
+      "steps": 3,
+      "url": "https://images.unsplash.com/photo-1525755662778-989d0524087e?w=1200&q=80&auto=format&fit=crop",
+      "stock": true
+    },
+    {
+      "slug": "lao-gan-ma-fried-rice",
+      "zh": "老干妈炒饭",
+      "en": "Fried Rice with Lao Gan Ma",
+      "steps": 4,
+      "url": "https://www.themealdb.com/images/media/meals/wuyd2h1765655837.jpg",
+      "stock": true
+    },
+    {
+      "slug": "lao-gan-ma-green-beans",
+      "zh": "老干妈干煸四季豆",
+      "en": "Dry-Fried Green Beans with Lao Gan Ma",
+      "steps": 4,
+      "url": "https://www.themealdb.com/images/media/meals/i0610h1765659464.jpg",
+      "stock": true
+    },
+    {
+      "slug": "lao-gan-ma-long-beans",
+      "zh": "老干妈烧豆角",
+      "en": "Braised Long Beans with Lao Gan Ma",
+      "steps": 4,
+      "url": "https://www.themealdb.com/images/media/meals/i0610h1765659464.jpg",
+      "stock": true
+    },
+    {
+      "slug": "lao-gan-ma-spicy-ribs",
+      "zh": "老干妈辣酱排骨",
+      "en": "Spicy Braised Ribs with Lao Gan Ma",
+      "steps": 5,
+      "url": "https://images.unsplash.com/photo-1525755662778-989d0524087e?w=1200&q=80&auto=format&fit=crop",
+      "stock": true
+    },
+    {
+      "slug": "lao-gan-ma-twice-cooked-pork",
+      "zh": "老干妈回锅肉",
+      "en": "Twice-Cooked Pork with Lao Gan Ma",
+      "steps": 5,
+      "url": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=1200&q=80&auto=format&fit=crop",
+      "stock": true
+    },
+    {
+      "slug": "lazy-egg-drop-soup",
+      "zh": "懒人蛋花汤",
+      "en": "Lazy Egg Drop Soup",
+      "steps": 3,
+      "url": "https://www.themealdb.com/images/media/meals/1529446137.jpg",
+      "stock": true
+    },
+    {
+      "slug": "liangpi",
+      "zh": "凉皮",
+      "en": "Liangpi (Cold Skin Noodles)",
+      "steps": 4,
+      "url": "https://images.unsplash.com/photo-1563245372-f21724e3856d?w=1200&q=80&auto=format&fit=crop",
+      "stock": true
+    },
+    {
+      "slug": "lo-mein",
+      "zh": "捞面",
+      "en": "Lo Mein",
+      "steps": 4,
+      "url": "https://www.themealdb.com/images/media/meals/1529444830.jpg",
+      "stock": true
+    },
+    {
+      "slug": "microwave-steamed-egg",
+      "zh": "微波炉蒸蛋",
+      "en": "Microwave Steamed Egg",
+      "steps": 4,
+      "url": "https://images.unsplash.com/photo-1482049016688-2d3e1b311543?w=1200&q=80&auto=format&fit=crop",
+      "stock": true
+    },
+    {
+      "slug": "millet-congee",
+      "zh": "小米粥",
+      "en": "Millet Congee",
+      "steps": 3,
+      "url": "https://www.themealdb.com/images/media/meals/1529446352.jpg",
+      "stock": true
+    },
+    {
+      "slug": "money-bags",
+      "zh": "金钱袋",
+      "en": "Money Bags (Fried Wonton Purses)",
+      "steps": 3,
+      "url": "https://images.unsplash.com/photo-1496116218417-1a781b1c416c?w=1200&q=80&auto=format&fit=crop",
+      "stock": true
+    },
+    {
+      "slug": "mushroom-bok-choy",
+      "zh": "香菇青菜",
+      "en": "Stir-Fried Bok Choy with Shiitake",
+      "steps": 4,
+      "url": "https://images.pexels.com/photos/1543796/pexels-photo-1543796.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "stock": true
+    },
+    {
+      "slug": "mushroom-tofu-soup",
+      "zh": "菌菇豆腐汤",
+      "en": "Mushroom Tofu Soup",
+      "steps": 3,
+      "url": "https://www.themealdb.com/images/media/meals/j9nray1765657692.jpg",
+      "stock": true
+    },
+    {
+      "slug": "orange-chicken",
+      "zh": "陈皮鸡",
+      "en": "Tangerine Peel Chicken",
+      "steps": 4,
+      "url": "https://www.themealdb.com/images/media/meals/s73ytv1765567838.jpg",
+      "stock": true
+    },
+    {
+      "slug": "pan-fried-buns",
+      "zh": "生煎",
+      "en": "Sheng Jian Bao (Pan-Fried Pork Buns)",
+      "steps": 4,
+      "url": "https://images.unsplash.com/photo-1563245372-f21724e3856d?w=1200&q=80&auto=format&fit=crop",
+      "stock": true
+    },
+    {
+      "slug": "pan-fried-frozen-dumplings",
+      "zh": "煎冷冻饺子",
+      "en": "Pan-Fried Frozen Dumplings",
+      "steps": 4,
+      "url": "https://images.unsplash.com/photo-1496116218417-1a781b1c416c?w=1200&q=80&auto=format&fit=crop",
+      "stock": true
+    },
+    {
+      "slug": "red-oil-wontons",
+      "zh": "红油抄手",
+      "en": "Red Oil Wontons",
+      "steps": 4,
+      "url": "https://www.themealdb.com/images/media/meals/1525876468.jpg",
+      "stock": true
+    },
+    {
+      "slug": "roast-duck",
+      "zh": "烧鸭",
+      "en": "Cantonese Roast Duck",
+      "steps": 4,
+      "url": "https://images.unsplash.com/photo-1518492104633-130d0cc84637?w=1200&q=80&auto=format&fit=crop",
+      "stock": true
+    },
+    {
+      "slug": "seafood-noodle-soup",
+      "zh": "小海鲜煮面",
+      "en": "Seafood Noodle Soup",
+      "steps": 4,
+      "url": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=1200&q=80&auto=format&fit=crop",
+      "stock": true
+    },
+    {
+      "slug": "sesame-flatbread",
+      "zh": "烧饼",
+      "en": "Sesame Flatbread (Shao Bing)",
+      "steps": 4,
+      "url": "https://images.pexels.com/photos/13887556/pexels-photo-13887556.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "stock": true
+    },
+    {
+      "slug": "sesame-prawn-toast",
+      "zh": "芝麻虾多士",
+      "en": "Sesame Shrimp Toast",
+      "steps": 4,
+      "url": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=1200&q=80&auto=format&fit=crop",
+      "stock": true
+    },
+    {
+      "slug": "sesame-shrimp-wide-noodles",
+      "zh": "麻酱虾滑宽粉",
+      "en": "Wide Sweet Potato Noodles with Sesame Shrimp",
+      "steps": 4,
+      "url": "https://www.themealdb.com/images/media/meals/f3cxnc1765656994.jpg",
+      "stock": true
+    },
+    {
+      "slug": "shanghai-bok-choy",
+      "zh": "上海青",
+      "en": "Shanghai Bok Choy",
+      "steps": 4,
+      "url": "https://images.pexels.com/photos/1543796/pexels-photo-1543796.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "stock": true
+    },
+    {
+      "slug": "shanghainese-red-braised-pork",
+      "zh": "本帮红烧肉",
+      "en": "Shanghainese Red-Braised Pork",
+      "steps": 4,
+      "url": "https://images.unsplash.com/photo-1529042410759-befb1204b468?w=1200&q=80&auto=format&fit=crop",
+      "stock": true
+    },
+    {
+      "slug": "shredded-potato",
+      "zh": "土豆丝",
+      "en": "Shredded Potato Stir-Fry",
+      "steps": 4,
+      "url": "https://images.unsplash.com/photo-1518977676601-b53f82aba655?w=1200&q=80&auto=format&fit=crop",
+      "stock": true
+    },
+    {
+      "slug": "shrimp-lobster-sauce",
+      "zh": "虾龙糊",
+      "en": "Shrimp in Lobster Sauce",
+      "steps": 4,
+      "url": "https://www.themealdb.com/images/media/meals/fpl3mv1766433431.jpg",
+      "stock": true
+    },
+    {
+      "slug": "siu-mai",
+      "zh": "烧卖",
+      "en": "Siu Mai (Pork & Shrimp Dumplings)",
+      "steps": 4,
+      "url": "https://images.unsplash.com/photo-1496116218417-1a781b1c416c?w=1200&q=80&auto=format&fit=crop",
+      "stock": true
+    },
+    {
+      "slug": "spring-rolls",
+      "zh": "春卷",
+      "en": "Spring Rolls",
+      "steps": 4,
+      "url": "https://www.themealdb.com/images/media/meals/grhn401765687086.jpg",
+      "stock": true
+    },
+    {
+      "slug": "steamed-buns",
+      "zh": "包子",
+      "en": "Steamed Pork Buns (Bao Zi)",
+      "steps": 4,
+      "url": "https://images.unsplash.com/photo-1563245372-f21724e3856d?w=1200&q=80&auto=format&fit=crop",
+      "stock": true
+    },
+    {
+      "slug": "steamed-tofu",
+      "zh": "清蒸豆腐",
+      "en": "Steamed Tofu",
+      "steps": 3,
+      "url": "https://www.themealdb.com/images/media/meals/j9nray1765657692.jpg",
+      "stock": true
+    },
+    {
+      "slug": "steamed-vegetables",
+      "zh": "清蒸蔬菜",
+      "en": "Steamed Seasonal Vegetables",
+      "steps": 3,
+      "url": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=1200&q=80&auto=format&fit=crop",
+      "stock": true
+    },
+    {
+      "slug": "sweet-chili-shrimp-fried-noodles",
+      "zh": "甜辣虾仁炒面",
+      "en": "Sweet Chili Shrimp Fried Noodles",
+      "steps": 3,
+      "url": "https://www.themealdb.com/images/media/meals/f3cxnc1765656994.jpg",
+      "stock": true
+    },
+    {
+      "slug": "sweet-sour-chicken",
+      "zh": "甜酸鸡",
+      "en": "Sweet and Sour Chicken",
+      "steps": 4,
+      "url": "https://www.themealdb.com/images/media/meals/1529442316.jpg",
+      "stock": true
+    },
+    {
+      "slug": "tea-rice",
+      "zh": "茶泡饭",
+      "en": "Ochazuke (Tea Rice)",
+      "steps": 3,
+      "url": "https://images.unsplash.com/photo-1512058564366-18510be2db19?w=1200&q=80&auto=format&fit=crop",
+      "stock": true
+    },
+    {
+      "slug": "tofu-soup",
+      "zh": "豆腐羹",
+      "en": "Silken Tofu Soup",
+      "steps": 3,
+      "url": "https://www.themealdb.com/images/media/meals/j9nray1765657692.jpg",
+      "stock": true
+    },
+    {
+      "slug": "winter-melon-soup",
+      "zh": "冬瓜汤",
+      "en": "Winter Melon Broth",
+      "steps": 3,
+      "url": "https://images.unsplash.com/photo-1547592166-23ac45744acd?w=1200&q=80&auto=format&fit=crop",
+      "stock": true
+    },
+    {
+      "slug": "wonton-noodles",
+      "zh": "云吞面",
+      "en": "Wonton Noodles",
+      "steps": 4,
+      "url": "https://images.unsplash.com/photo-1585032226651-759b368d7246?w=1200&q=80&auto=format&fit=crop",
+      "stock": true
+    }
+  ],
+  "no_image": [
+    {
+      "slug": "baby-bok-choy-in-broth",
+      "zh": "上汤娃娃菜",
+      "en": "Baby Bok Choy in Broth",
+      "steps": 3
+    },
+    {
+      "slug": "baijiu-sour",
+      "zh": "白酒酸酒",
+      "en": "Baijiu Sour",
+      "steps": 4
+    },
+    {
+      "slug": "boiled-edamame",
+      "zh": "盐水毛豆",
+      "en": "Boiled Edamame",
+      "steps": 3
+    },
+    {
+      "slug": "braised-beef-ramen",
+      "zh": "卤牛腱拉面",
+      "en": "Braised Beef Shank Ramen",
+      "steps": 4
+    },
+    {
+      "slug": "braised-lamb-tripe",
+      "zh": "烧烩羊肚",
+      "en": "Braised Lamb Tripe",
+      "steps": 5
+    },
+    {
+      "slug": "braised-pork-dried-oysters",
+      "zh": "蚝豉焖五花肉",
+      "en": "Braised Pork Belly with Dried Oysters",
+      "steps": 4
+    },
+    {
+      "slug": "braised-pork-dried-razor-clams",
+      "zh": "蛏干烧肉",
+      "en": "Braised Pork with Dried Razor Clams",
+      "steps": 4
+    },
+    {
+      "slug": "brown-rice",
+      "zh": "糙米饭",
+      "en": "Brown Rice",
+      "steps": 4
+    },
+    {
+      "slug": "cantonese-braised-beef-brisket",
+      "zh": "萝卜炖牛腩",
+      "en": "Cantonese Braised Beef Brisket with Daikon",
+      "steps": 4
+    },
+    {
+      "slug": "china-martini",
+      "zh": "中国马天尼",
+      "en": "China Martini",
+      "steps": 4
+    },
+    {
+      "slug": "chrysanthemum-chuhai",
+      "zh": "菊花酸酒",
+      "en": "Chrysanthemum Chuhai (Shochu Sour)",
+      "steps": 4
+    },
+    {
+      "slug": "ciba-fish-fried-fish-glutinous-rice-cake",
+      "zh": "糍粑鱼",
+      "en": "Ciba Fish (Fried Fish with Glutinous Rice Cake)",
+      "steps": 6
+    },
+    {
+      "slug": "clay-pot-fish-head-tofu-stew",
+      "zh": "砂锅鱼头豆腐",
+      "en": "Clay Pot Fish Head & Tofu Stew",
+      "steps": 5
+    },
+    {
+      "slug": "cold-cut-platter",
+      "zh": "冷盘拼盘",
+      "en": "Chinese Cold Cut Platter",
+      "steps": 4
+    },
+    {
+      "slug": "dim-sum-party-platter",
+      "zh": "点心拼盘",
+      "en": "Cantonese Dim Sum Platter",
+      "steps": 4
+    },
+    {
+      "slug": "ezhou-glutinous-rice-cakes",
+      "zh": "鄂州糍粑",
+      "en": "Ezhou Glutinous Rice Cakes",
+      "steps": 5
+    },
+    {
+      "slug": "fish-ball-rice-noodle-soup",
+      "zh": "鱼蛋粉",
+      "en": "Fish Ball Rice Noodle Soup",
+      "steps": 4
+    },
+    {
+      "slug": "five-spice-old-fashioned",
+      "zh": "五香古典鸡尾酒",
+      "en": "Five-Spice Old Fashioned",
+      "steps": 4
+    },
+    {
+      "slug": "fuzhou-tai-ping-yan-wontons",
+      "zh": "太平燕",
+      "en": "Fuzhou Tai Ping Yan Wontons",
+      "steps": 4
+    },
+    {
+      "slug": "ginger-lychee-mule",
+      "zh": "姜味荔枝骡子",
+      "en": "Ginger-Lychee Mule",
+      "steps": 4
+    },
+    {
+      "slug": "green-peel-tenderloin",
+      "zh": "翠皮里脊",
+      "en": "Green-Peel Tenderloin",
+      "steps": 6
+    },
+    {
+      "slug": "grilled-leeks-house-style",
+      "zh": "烤韭菜(家常版)",
+      "en": "Grilled Leeks (House Style)",
+      "steps": 4
+    },
+    {
+      "slug": "hakka-salt-baked-chicken",
+      "zh": "客家咸鸡",
+      "en": "Hakka Salt-Baked Chicken",
+      "steps": 5
+    },
+    {
+      "slug": "hawthorn-fizz",
+      "zh": "山楂菲士",
+      "en": "Hawthorn Fizz",
+      "steps": 4
+    },
+    {
+      "slug": "home-style-braised-fish",
+      "zh": "家常红烧鱼",
+      "en": "Home-Style Braised Fish",
+      "steps": 5
+    },
+    {
+      "slug": "huaiyang-shredded-eel-stir-fry",
+      "zh": "生敲鳝丝",
+      "en": "Huaiyang Shredded Eel Stir-Fry",
+      "steps": 4
+    },
+    {
+      "slug": "huaiyang-vinegar-glazed-fish",
+      "zh": "醋溜桂鱼",
+      "en": "Huaiyang-Style Vinegar-Glazed Mandarin Fish",
+      "steps": 6
+    },
+    {
+      "slug": "huizhou-corn-floss",
+      "zh": "苞芦松",
+      "en": "Huizhou-Style Corn Floss",
+      "steps": 4
+    },
+    {
+      "slug": "huizhou-steamed-dumplings",
+      "zh": "徽州蒸饺",
+      "en": "Huizhou Steamed Dumplings",
+      "steps": 3
+    },
+    {
+      "slug": "jade-tea-punch",
+      "zh": "翡翠绿茶宾治",
+      "en": "Jade Tea Punch",
+      "steps": 4
+    },
+    {
+      "slug": "jiangsi-paicha-ginger-shredded-crisp",
+      "zh": "姜丝排叉",
+      "en": "Jiangsi Paicha (Ginger Shredded Crisp)",
+      "steps": 5
+    },
+    {
+      "slug": "jiangxi-clay-pot-chicken-soup",
+      "zh": "瓦罐鸡汤",
+      "en": "Jiangxi Clay Pot Chicken Soup",
+      "steps": 6
+    },
+    {
+      "slug": "jianshui-grilled-tofu",
+      "zh": "建水烧豆腐",
+      "en": "Jianshui Grilled Tofu",
+      "steps": 4
+    },
+    {
+      "slug": "jiemei-tuanzi-sister-dumplings",
+      "zh": "姊妹团子",
+      "en": "Jiemei Tuanzi (Sister Dumplings)",
+      "steps": 5
+    },
+    {
+      "slug": "jiu-wan-san-hang-zi",
+      "zh": "九碗三行子",
+      "en": "Jiu Wan San Hang Zi (Traditional Hui Banquet)",
+      "steps": 4
+    },
+    {
+      "slug": "longjing-cooler",
+      "zh": "龙井酷乐",
+      "en": "Longjing Cooler",
+      "steps": 4
+    },
+    {
+      "slug": "lychee-pork",
+      "zh": "荔枝肉",
+      "en": "Lychee Pork",
+      "steps": 4
+    },
+    {
+      "slug": "ningbo-fenghua-hard-shelled-clams",
+      "zh": "奉化摇蚶",
+      "en": "Ningbo Fenghua Hard-Shelled Clams",
+      "steps": 6
+    },
+    {
+      "slug": "osmanthus-highball",
+      "zh": "桂花高球",
+      "en": "Osmanthus Highball",
+      "steps": 4
+    },
+    {
+      "slug": "peanut-tangyuan",
+      "zh": "汤圆(花生)",
+      "en": "Peanut Tangyuan",
+      "steps": 6
+    },
+    {
+      "slug": "red-date-milk-punch",
+      "zh": "红枣奶宾治",
+      "en": "Red Date Milk Punch",
+      "steps": 4
+    },
+    {
+      "slug": "scallops-served-for-court",
+      "zh": "带子上朝",
+      "en": "Scallops Served for Court",
+      "steps": 5
+    },
+    {
+      "slug": "shaanxi-big-bowl-fish",
+      "zh": "陕西大碗鱼",
+      "en": "Shaanxi Big Bowl Fish",
+      "steps": 5
+    },
+    {
+      "slug": "shexian-silken-tofu",
+      "zh": "歙县豆腐脑髓",
+      "en": "Shexian Silken Tofu",
+      "steps": 5
+    },
+    {
+      "slug": "shunde-crispy-fish-skin",
+      "zh": "顺德鱼皮",
+      "en": "Shunde-Style Crispy Fish Skin",
+      "steps": 4
+    },
+    {
+      "slug": "sichuan-pepper-bloody-mary",
+      "zh": "花椒血腥玛丽",
+      "en": "Sichuan Pepper Bloody Mary",
+      "steps": 4
+    },
+    {
+      "slug": "sichuan-pork-intestine-rice-noodles",
+      "zh": "肥肠粉",
+      "en": "Sichuan Pork Intestine Rice Noodle Soup",
+      "steps": 3
+    },
+    {
+      "slug": "sichuan-snack-platter",
+      "zh": "川味小吃拼盘",
+      "en": "Sichuan Street Snack Platter",
+      "steps": 4
+    },
+    {
+      "slug": "smashed-cucumber-mp",
+      "zh": "拍黄瓜",
+      "en": "Smashed Cucumber",
+      "steps": 6
+    },
+    {
+      "slug": "smoked-fire-dried-fish",
+      "zh": "火焙鱼",
+      "en": "Smoked Fire-Dried Fish",
+      "steps": 5
+    },
+    {
+      "slug": "spicy-tantan-ramen",
+      "zh": "辣担担拉面",
+      "en": "Spicy Tantan Ramen",
+      "steps": 4
+    },
+    {
+      "slug": "steamed-egg-clams",
+      "zh": "蛤蜊蒸蛋",
+      "en": "Steamed Egg with Clams",
+      "steps": 5
+    },
+    {
+      "slug": "stir-fried-crab-ginger-scallion",
+      "zh": "姜葱炒花蟹",
+      "en": "Stir-Fried Crab with Ginger and Scallion",
+      "steps": 5
+    },
+    {
+      "slug": "stir-fried-tri-order",
+      "zh": "爆三样",
+      "en": "Stir-Fried Tri-Order (Halal)",
+      "steps": 6
+    },
+    {
+      "slug": "stir-fried-water-bamboo",
+      "zh": "清炒茭白",
+      "en": "Stir-Fried Water Bamboo",
+      "steps": 4
+    },
+    {
+      "slug": "suzhou-boat-braised-duck",
+      "zh": "母油船鸭",
+      "en": "Suzhou Boat-Braised Duck in Dark Sauce",
+      "steps": 5
+    },
+    {
+      "slug": "suzhou-squirrel-mandarin-fish",
+      "zh": "苏式松鼠挂鱼",
+      "en": "Suzhou-Style Squirrel Mandarin Fish",
+      "steps": 6
+    },
+    {
+      "slug": "velveted-chicken-balls",
+      "zh": "清汤滑鸡球",
+      "en": "Velveted Chicken Balls in Clear Broth",
+      "steps": 4
+    },
+    {
+      "slug": "wok-hei-fried-rice",
+      "zh": "镬气炒饭",
+      "en": "Wok Hei Fried Rice (Char Siu & Egg)",
+      "steps": 4
+    },
+    {
+      "slug": "wuwei-smoked-duck",
+      "zh": "无为熏鸭",
+      "en": "Wuwei Smoked Duck",
+      "steps": 5
+    },
+    {
+      "slug": "xiangxi-fern-root-cake",
+      "zh": "湘西蕨粑",
+      "en": "Xiangxi Fern Root Cake",
+      "steps": 4
+    },
+    {
+      "slug": "xihuan-tuo-sweet-lotus",
+      "zh": "欢喜砣",
+      "en": "Xihuan Tuo (Sweet Lotus Root Balls)",
+      "steps": 3
+    },
+    {
+      "slug": "xinjiang-camel-milk",
+      "zh": "新疆骆驼奶",
+      "en": "Xinjiang Camel Milk",
+      "steps": 3
+    },
+    {
+      "slug": "yellow-croaker-soup-preserved-greens",
+      "zh": "雪菜黄鱼汤",
+      "en": "Yellow Croaker Soup with Preserved Greens",
+      "steps": 7
+    },
+    {
+      "slug": "yichang-fat-fish-soup",
+      "zh": "宜昌肥鱼汤",
+      "en": "Yichang Fat Fish Soup",
+      "steps": 4
+    },
+    {
+      "slug": "yong-tau-foo-braised-pork",
+      "zh": "兰花干烧肉",
+      "en": "Yong Tau Foo Braised Pork",
+      "steps": 5
+    }
+  ],
+  "contains_stock": [
+    {
+      "slug": "ants-climbing-tree",
+      "zh": "蚂蚁上树",
+      "steps": 4,
+      "stock_steps": 4
+    },
+    {
+      "slug": "beef-noodle-soup",
+      "zh": "牛肉面",
+      "steps": 3,
+      "stock_steps": 3
+    },
+    {
+      "slug": "boiled-cabbage-broth",
+      "zh": "开水白菜",
+      "steps": 4,
+      "stock_steps": 4
+    },
+    {
+      "slug": "braised-tofu",
+      "zh": "红烧豆腐",
+      "steps": 4,
+      "stock_steps": 4
+    },
+    {
+      "slug": "cabbage-tofu-stew",
+      "zh": "白菜炖豆腐",
+      "steps": 3,
+      "stock_steps": 3
+    },
+    {
+      "slug": "chili-oil-mushroom-noodles",
+      "zh": "辣油香菇拌面",
+      "steps": 4,
+      "stock_steps": 4
+    },
+    {
+      "slug": "chop-suey",
+      "zh": "炒杂碎",
+      "steps": 4,
+      "stock_steps": 4
+    },
+    {
+      "slug": "cold-cucumber-quick",
+      "zh": "凉拌黄瓜",
+      "steps": 3,
+      "stock_steps": 3
+    },
+    {
+      "slug": "dry-fried-long-beans",
+      "zh": "干煸豆角",
+      "steps": 3,
+      "stock_steps": 3
+    },
+    {
+      "slug": "dumplings",
+      "zh": "饺子",
+      "steps": 5,
+      "stock_steps": 5
+    },
+    {
+      "slug": "egg-foo-young",
+      "zh": "芙蓉蛋",
+      "steps": 4,
+      "stock_steps": 4
+    },
+    {
+      "slug": "egg-fried-rice",
+      "zh": "蛋炒饭",
+      "steps": 4,
+      "stock_steps": 1
+    },
+    {
+      "slug": "eight-treasure-rice",
+      "zh": "八宝饭",
+      "steps": 4,
+      "stock_steps": 4
+    },
+    {
+      "slug": "fried-shrimp-balls",
+      "zh": "炸虾球",
+      "steps": 4,
+      "stock_steps": 4
+    },
+    {
+      "slug": "fried-wontons",
+      "zh": "炸云吞",
+      "steps": 4,
+      "stock_steps": 4
+    },
+    {
+      "slug": "garlic-eggplant",
+      "zh": "蒜泥茄子",
+      "steps": 4,
+      "stock_steps": 4
+    },
+    {
+      "slug": "garlic-spinach",
+      "zh": "蒜蓉菠菜",
+      "steps": 3,
+      "stock_steps": 3
+    },
+    {
+      "slug": "garlic-steamed-eggplant",
+      "zh": "蒜蓉蒸茄子",
+      "steps": 3,
+      "stock_steps": 3
+    },
+    {
+      "slug": "general-tso-chicken",
+      "zh": "左宗棠鸡",
+      "steps": 5,
+      "stock_steps": 5
+    },
+    {
+      "slug": "hand-pulled-noodles",
+      "zh": "手擀面",
+      "steps": 3,
+      "stock_steps": 3
+    },
+    {
+      "slug": "hoisin-ribs",
+      "zh": "香酥排骨",
+      "steps": 4,
+      "stock_steps": 4
+    },
+    {
+      "slug": "lao-gan-ma-braised-fish",
+      "zh": "老干妈烧鲫鱼",
+      "steps": 4,
+      "stock_steps": 4
+    },
+    {
+      "slug": "lao-gan-ma-crispy-ribs",
+      "zh": "老干妈香酥骨",
+      "steps": 4,
+      "stock_steps": 4
+    },
+    {
+      "slug": "lao-gan-ma-eggplant",
+      "zh": "老干妈烧茄子",
+      "steps": 4,
+      "stock_steps": 4
+    },
+    {
+      "slug": "lao-gan-ma-fried-egg",
+      "zh": "老干妈煎蛋",
+      "steps": 3,
+      "stock_steps": 3
+    },
+    {
+      "slug": "lao-gan-ma-fried-rice",
+      "zh": "老干妈炒饭",
+      "steps": 4,
+      "stock_steps": 4
+    },
+    {
+      "slug": "lao-gan-ma-green-beans",
+      "zh": "老干妈干煸四季豆",
+      "steps": 4,
+      "stock_steps": 4
+    },
+    {
+      "slug": "lao-gan-ma-long-beans",
+      "zh": "老干妈烧豆角",
+      "steps": 4,
+      "stock_steps": 4
+    },
+    {
+      "slug": "lao-gan-ma-spicy-ribs",
+      "zh": "老干妈辣酱排骨",
+      "steps": 5,
+      "stock_steps": 5
+    },
+    {
+      "slug": "lao-gan-ma-twice-cooked-pork",
+      "zh": "老干妈回锅肉",
+      "steps": 5,
+      "stock_steps": 5
+    },
+    {
+      "slug": "lazy-egg-drop-soup",
+      "zh": "懒人蛋花汤",
+      "steps": 3,
+      "stock_steps": 3
+    },
+    {
+      "slug": "liangpi",
+      "zh": "凉皮",
+      "steps": 4,
+      "stock_steps": 4
+    },
+    {
+      "slug": "lo-mein",
+      "zh": "捞面",
+      "steps": 4,
+      "stock_steps": 4
+    },
+    {
+      "slug": "microwave-steamed-egg",
+      "zh": "微波炉蒸蛋",
+      "steps": 4,
+      "stock_steps": 4
+    },
+    {
+      "slug": "millet-congee",
+      "zh": "小米粥",
+      "steps": 3,
+      "stock_steps": 3
+    },
+    {
+      "slug": "money-bags",
+      "zh": "金钱袋",
+      "steps": 3,
+      "stock_steps": 3
+    },
+    {
+      "slug": "mushroom-bok-choy",
+      "zh": "香菇青菜",
+      "steps": 4,
+      "stock_steps": 4
+    },
+    {
+      "slug": "mushroom-tofu-soup",
+      "zh": "菌菇豆腐汤",
+      "steps": 3,
+      "stock_steps": 3
+    },
+    {
+      "slug": "orange-chicken",
+      "zh": "陈皮鸡",
+      "steps": 4,
+      "stock_steps": 4
+    },
+    {
+      "slug": "pan-fried-buns",
+      "zh": "生煎",
+      "steps": 4,
+      "stock_steps": 4
+    },
+    {
+      "slug": "pan-fried-frozen-dumplings",
+      "zh": "煎冷冻饺子",
+      "steps": 4,
+      "stock_steps": 4
+    },
+    {
+      "slug": "red-oil-wontons",
+      "zh": "红油抄手",
+      "steps": 4,
+      "stock_steps": 4
+    },
+    {
+      "slug": "roast-duck",
+      "zh": "烧鸭",
+      "steps": 4,
+      "stock_steps": 4
+    },
+    {
+      "slug": "seafood-noodle-soup",
+      "zh": "小海鲜煮面",
+      "steps": 4,
+      "stock_steps": 4
+    },
+    {
+      "slug": "sesame-flatbread",
+      "zh": "烧饼",
+      "steps": 4,
+      "stock_steps": 4
+    },
+    {
+      "slug": "sesame-prawn-toast",
+      "zh": "芝麻虾多士",
+      "steps": 4,
+      "stock_steps": 4
+    },
+    {
+      "slug": "sesame-shrimp-wide-noodles",
+      "zh": "麻酱虾滑宽粉",
+      "steps": 4,
+      "stock_steps": 4
+    },
+    {
+      "slug": "shanghai-bok-choy",
+      "zh": "上海青",
+      "steps": 4,
+      "stock_steps": 4
+    },
+    {
+      "slug": "shanghainese-red-braised-pork",
+      "zh": "本帮红烧肉",
+      "steps": 4,
+      "stock_steps": 4
+    },
+    {
+      "slug": "shredded-potato",
+      "zh": "土豆丝",
+      "steps": 4,
+      "stock_steps": 4
+    },
+    {
+      "slug": "shrimp-lobster-sauce",
+      "zh": "虾龙糊",
+      "steps": 4,
+      "stock_steps": 4
+    },
+    {
+      "slug": "siu-mai",
+      "zh": "烧卖",
+      "steps": 4,
+      "stock_steps": 4
+    },
+    {
+      "slug": "spring-rolls",
+      "zh": "春卷",
+      "steps": 4,
+      "stock_steps": 4
+    },
+    {
+      "slug": "steamed-buns",
+      "zh": "包子",
+      "steps": 4,
+      "stock_steps": 4
+    },
+    {
+      "slug": "steamed-tofu",
+      "zh": "清蒸豆腐",
+      "steps": 3,
+      "stock_steps": 3
+    },
+    {
+      "slug": "steamed-vegetables",
+      "zh": "清蒸蔬菜",
+      "steps": 3,
+      "stock_steps": 3
+    },
+    {
+      "slug": "sweet-chili-shrimp-fried-noodles",
+      "zh": "甜辣虾仁炒面",
+      "steps": 3,
+      "stock_steps": 3
+    },
+    {
+      "slug": "sweet-sour-chicken",
+      "zh": "甜酸鸡",
+      "steps": 4,
+      "stock_steps": 4
+    },
+    {
+      "slug": "tea-rice",
+      "zh": "茶泡饭",
+      "steps": 3,
+      "stock_steps": 3
+    },
+    {
+      "slug": "tofu-soup",
+      "zh": "豆腐羹",
+      "steps": 3,
+      "stock_steps": 3
+    },
+    {
+      "slug": "winter-melon-soup",
+      "zh": "冬瓜汤",
+      "steps": 3,
+      "stock_steps": 3
+    },
+    {
+      "slug": "wonton-noodles",
+      "zh": "云吞面",
+      "steps": 4,
+      "stock_steps": 4
+    }
+  ]
+}
