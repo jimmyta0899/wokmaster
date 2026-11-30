@@ -29,6 +29,11 @@
   <title>WokMaster — Chinese cooking that works in your kitchen</title>
   <link rel="manifest" href="manifest.json">
 
+  <!-- 首帧关键路径预取：CanvasKit 的 wasm 占首帧体积一半，与 main.dart.js 并行下载，
+       避免"先下 JS、再下 wasm"的串行等待。同源静态托管，crossorigin 用 anonymous。 -->
+  <link rel="preload" href="canvaskit/chromium/canvaskit.wasm" as="fetch" type="application/wasm" crossorigin="anonymous">
+  <link rel="preload" href="main.dart.js" as="script" crossorigin="anonymous">
+
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
