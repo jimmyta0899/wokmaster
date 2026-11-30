@@ -1,0 +1,149 @@
+[
+  {
+    "dish": "鲍鱼捞饭",
+    "step": 1,
+    "mine": "存疑",
+    "theirs": "符合",
+    "theirs_dish": "Abalone Rice"
+  },
+  {
+    "dish": "鲍鱼捞饭",
+    "step": 3,
+    "mine": "存疑",
+    "theirs": "符合",
+    "theirs_dish": "Abalone Rice"
+  },
+  {
+    "dish": "艾窝窝",
+    "step": 1,
+    "mine": "存疑",
+    "theirs": "符合",
+    "theirs_dish": "Ai Wo Wo (Steamed Glutinous Rice Ball)"
+  },
+  {
+    "dish": "艾窝窝",
+    "step": 3,
+    "mine": "存疑",
+    "theirs": "不符合",
+    "theirs_dish": "Ai Wo Wo (Steamed Glutinous Rice Ball)"
+  },
+  {
+    "dish": "艾窝窝",
+    "step": 5,
+    "mine": "存疑",
+    "theirs": "符合",
+    "theirs_dish": "Ai Wo Wo (Steamed Glutinous Rice Ball)"
+  },
+  {
+    "dish": "艾窝窝",
+    "step": 6,
+    "mine": "不符合",
+    "theirs": "符合",
+    "theirs_dish": "Ai Wo Wo (Steamed Glutinous Rice Ball)"
+  },
+  {
+    "dish": "空气炸锅五花肉",
+    "step": 1,
+    "mine": "存疑",
+    "theirs": "符合",
+    "theirs_dish": "Air-Fried Pork Belly"
+  },
+  {
+    "dish": "空气炸锅五花肉",
+    "step": 3,
+    "mine": "存疑",
+    "theirs": "符合",
+    "theirs_dish": "Air-Fried Pork Belly"
+  },
+  {
+    "dish": "空气炸锅辣子鸡",
+    "step": 3,
+    "mine": "存疑",
+    "theirs": "符合",
+    "theirs_dish": "Air Fryer Chongqing Chili Chicken"
+  },
+  {
+    "dish": "空气炸锅烤鸡翅",
+    "step": 4,
+    "mine": "存疑",
+    "theirs": "符合",
+    "theirs_dish": "Air Fryer Roasted Chicken Wings"
+  },
+  {
+    "dish": "空气炸锅烤红薯",
+    "step": 3,
+    "mine": "存疑",
+    "theirs": "不符合",
+    "theirs_dish": "Air Fryer Roasted Sweet Potato"
+  },
+  {
+    "dish": "空气炸锅春卷",
+    "step": 1,
+    "mine": "存疑",
+    "theirs": "符合",
+    "theirs_dish": "Air Fryer Spring Rolls"
+  },
+  {
+    "dish": "空气炸锅春卷",
+    "step": 2,
+    "mine": "存疑",
+    "theirs": "不符合",
+    "theirs_dish": "Air Fryer Spring Rolls"
+  },
+  {
+    "dish": "空气炸锅糖醋里脊",
+    "step": 3,
+    "mine": "存疑",
+    "theirs": "符合",
+    "theirs_dish": "Air Fryer Sweet & Sour Pork Tenderloin"
+  },
+  {
+    "dish": "杏仁糊",
+    "step": 3,
+    "mine": "存疑",
+    "theirs": "不符合",
+    "theirs_dish": "Almond Paste"
+  },
+  {
+    "dish": "石耳炖鸡",
+    "step": 1,
+    "mine": "存疑",
+    "theirs": "符合",
+    "theirs_dish": "Anhui Rock Fern & Chicken Stew"
+  },
+  {
+    "dish": "石耳炖鸡",
+    "step": 2,
+    "mine": "符合",
+    "theirs": "不符合",
+    "theirs_dish": "Anhui Rock Fern & Chicken Stew"
+  },
+  {
+    "dish": "石耳炖鸡",
+    "step": 3,
+    "mine": "存疑",
+    "theirs": "符合",
+    "theirs_dish": "Anhui Rock Fern & Chicken Stew"
+  },
+  {
+    "dish": "石耳炖鸡",
+    "step": 4,
+    "mine": "存疑",
+    "theirs": "符合",
+    "theirs_dish": "Anhui Rock Fern & Chicken Stew"
+  },
+  {
+    "dish": "鸭脚包",
+    "step": 1,
+    "mine": "存疑",
+    "theirs": "不符合",
+    "theirs_dish": "Anhui-Style Stuffed Duck Feet"
+  },
+  {
+    "dish": "鸭脚包",
+    "step": 4,
+    "mine": "存疑",
+    "theirs": "符合",
+    "theirs_dish": "Anhui-Style Stuffed Duck Feet"
+  }
+]
