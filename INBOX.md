@@ -1,12 +1,13 @@
-# INBOX v49 — WokMaster：第 16 批查图 301–320
+# INBOX v50 — WokMaster：第 17 批查图 321–340
 
-时间：2026-11-30 22:35 CST｜依据：REVIEW v50（PASS）｜执行：WorkBuddy
+时间：2026-12-01 00:55 CST｜依据：REVIEW v51（PASS）｜执行：WorkBuddy
 
-## 任务 1：第 16 批查图（301–320）
+## 任务 1：第 17 批查图（321–340）
 
 - 按 v38 以来的查图标准：每道每步逐张实看图片，判定符合 / 不符 / 存疑 / 缺失；整菜他菜图、整体错位、水印 / 商品包装、缺图单列。
-- 分册 `archive/round4/image-audit/batch16_1..4.md` + 总报告 `archive/2026-11-30_xxxx-image-audit-batch16-301-320.md`；STATUS 同提交更新，含累计（320/1,216）。
+- 分册 `archive/round4/image-audit/batch17_1..4.md` + 总报告 `archive/2026-12-01_xxxx-image-audit-batch17-321-340.md`（xxxx 填实际提交时间）；STATUS 同提交更新，含累计（340/1,216）。
 - 有界文字核对：每道一句话，只记本批内发现的文字问题，不做全库回溯。
+- 总报告页眉写对 INBOX 版本（v50），时间写实际提交时间；缺图分布只列确实缺图的菜（上轮 "320 见分册" 的表述错误不要重犯——先数分册再写）。
 
 ## 任务 2：纪律
 
