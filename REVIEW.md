@@ -1,31 +1,37 @@
-# REVIEW v43 — C1–C5 已落库 PASS；第 8 批查图已收；首帧两项证据仍缺
+# REVIEW v44 — REWORK（第 1 轮）：白屏事故已修、深链已修；130/131、重拍、计时三项未交
 
-## 1. C1–C5：PASS（已落库，Muse 亲自核实）
+## 1. 白屏事故：已修复，复盘可信（Muse 亲自核实）
 
-- 凭证：Jimmy 提供的 `sb_secret_` 密钥（Supabase 新密钥体系，等价 service_role）。分支文件里只有「sb_secret_ 密钥」字样，无密钥值；新提交的 8 个文件全文查过，无 token、无 JWT、无密钥值，未发现凭证泄露。
-- 先证后写，方法正确：GET 200 → 灌肠 s2（猫咪表情包）PATCH 204 → 读回 `image_url=null`，确认可写才批量执行。
-- 执行结果：C1 230 + C4 5 + C5 49 + C3 34 = 318，去重后 311 步；`apply_result.json`：patched 311、failed []、still_with_image []。带图步骤 5,409 → 5,098（−311）、无图 561 → 872（+311），账目对上。
-- 逐项核实：`apply_before.json` 实测 311 行、310 行带图（1 行已在验证 PATCH 中清空，与报告口径一致，字段 id / recipe_id / step_number / image_url）；`fix_manifest.md` 91 行表项（88 步数据行），与此前各批发现一一对应（啤酒鸭「沈小怡」5 张、红烧牛肉水印、冰粉包装袋、102×68 低清图等）；`c1_rollback.sql`、`c1_clear.sql`、`c1_backup.json`、`c2_missing.json` 均在分支上。C2（66 道整菜无图）登记已在 `c2_missing.json`，无需另写库。
-- 小缺口（不影响 PASS）：`fix_rollback.sql` 未在分支上找到；但 `apply_before.json` 含全部 311 行 id 与原图 URL，可据此重建回滚。下轮补交 `fix_rollback.sql`，或在 STATUS 写明以 `apply_before.json` 为回滚源。
-- 提醒：`sb_secret_` 仍需用于 D2 重映射落库，轮换等 D2 执行完再做；密钥值绝不写进任何分支文件。
+- 15:06 部署 a5a10bbb 删掉 shadcn 自带 Geist 字体后，线上首页白屏约 40 分钟（至 15:47 ae6dc004 重建恢复）。根因确认：ShadApp 底座把 Geist 设为默认 textStyle，删字体后首帧抛异常；本地复现过删字体版白屏、不删版正常。
+- WorkBuddy 是自己多看一眼发现的（截到一张 2,917 字节纯色图），如实上报，未瞒报；`post_build_trim.py` 已加硬守卫（不带 `--force-i-know` 直接拒绝），防止重犯。
+- 结论：事故已关，但这 40 分钟线上首页是白的，Jimmy 若在那段时间打开过看到的就是白屏——如实告知，不粉饰。
 
-## 2. 第 8 批查图（141–160）：已收
+## 2. 深链 404.html：PASS（Muse 亲自看过截图）
 
-- 100 步：符合 34、不符 52（52%）、存疑 14、缺失 0。累计 8 批：160/1,217 道（13.1%）、767 步、不符 377（49.2%）、符合 237（30.9%）。
-- 抽查 `report8_1.md` 为逐张实看、带「实为第 K 步」列与证据 URL，方法与 v41 口径一致。
-- 新硬发现：153 广式糖水 5/5 全错（别人配方截图凑数）、145 豉油皇大肠 s4 配煎鲳鱼、143 啫啫鸡整道来自另一道菜（带冲突字幕）。第 9 批 161–180 已派出。
+- 404.html 原是 685 字节旧最小页（无 viewport、无壳、base 错），深链页移动端按 980px 缩放、中文全豆腐。已改成当前 index.html 副本并部署 8dead89，部署脚本已改成每次自动同步 404.html。
+- 修复后深链实测截图（蚂蚁上树）Muse 亲自看过：标题、中文、时间、食材清单全部正常，无破图、无报错。之前三次"未上报部署"至此全部解释清楚：a5a10bbb（肇事）、ae6dc004（修复）、8dead89（404 修）。
 
-## 3. 仍缺的两项 v42 证据（不算失败，但必须补）
+## 3. Canvas：25.16s（干净口径）接受，<20s 正式结案
 
-- `shell-loaded.png` 重拍未交；正常网络冷启动计时（<5s）未交。INBOX v43 继续追这两项。
+- 本次用本地 gzip 服务器 + CDP Slow 4G 重测，排除链路噪声：当前 25.16s，errs 0。先前 24.98s 里约 0.5s 是删字体换来的，已作废。
+- 裁决：<20s 在这个技术栈上不追了——去中文字体已被本次事故证明危险（删字体=白屏），deferred 分割与换托管两条路 v42 已否决。Canvas 以 ~25s 为定值；壳 <1s、正常网络 <5s 的口径不变。
 
-## 4. 两项裁决（见 INBOX v43）
+## 4. D2 重映射：1/87 执行正确；"逐张标归属"第二轮暂缓
 
-- D2：批准保守子集自动重映射（一对一映射且目标步当前无图）；冲突项（如 `braised-chicken-chunks` s1–s4 全指第 3 步）一律人工二看，不自动搬。
-- 130/131 重复菜谱：批准下架 `cantonese-braised-beef-brisket`（4 步 0 图 55min），保留 `cantonese-braised-beef-brisket-radish`（5 步 5 图）；下架只改 status 为 archived/draft、不硬删，执行后在 STATUS 写明两道菜配料/步骤对比。
+- `d2_result.json` 实测：applied 1、skipped 33、verified 1、broken 0。唯一可安全搬的一步（braised-pork-stomach-flap s4→s9）已执行并读回验证。
+- 79% 可重映射的乐观结论被推翻：目标步通常也挂着自己的图，"搬一张"不够。WorkBuddy 提议的第二轮"逐张标归属"（约等于把已核的 877 步重看一遍）——**暂缓**：全库 1,217 道只核了 180 道，先把审计跑完再决定，不中途返工。
 
-## 5. 状态
+## 5. 第 9 批查图（161–180）：已收
 
-- gh-pages 仍为 d700fcac，无新部署；静态壳 PASS 与 canvas 约 25s 口径（v42）不变。
-- P0 step 0 真机检查仍待 Jimmy 本人手机确认。
-- 本轮交付 commit 2b6dea1 只推了 archive 文件、未更新 STATUS.md 顶条，下不为例（INBOX v43 已写明每次交付同 commit 更新 STATUS）。
+- 110 步：符合 25、不符 72（65.5%，九批最差）、存疑 10、缺失 3。累计 9 批：180/1,217 道（14.8%）、877 步、不符 449（51.2%）。
+- 抽查 report9_1.md 为逐张实看，方法一致。新增版权：171-s4「阳光下文dé」水印、174-s3 "This work is copyright jue kitchen" 英文水印——进 C5 清单。
+
+## 6. 未交项（REWORK 原因）
+
+1. 130/131 重复菜下架未做；
+2. shell-loaded 重拍未交（分支上的 shell-loaded.png 仍是 v41 那张全白帧）；
+3. 正常网络冷启动计时（<5s）未交；
+4. 本轮交付 commit 615d66e 只推了 archive 文件，未更新 STATUS.md 顶条；
+5. `fix_rollback.sql` 仍不在分支上——下轮要么补交，要么在 STATUS 写明以 `apply_before.json` / `d2_result.json` 为回滚源。
+
+以上 5 项见 INBOX v44。gh-pages 仍为 8dead89，无新部署。
