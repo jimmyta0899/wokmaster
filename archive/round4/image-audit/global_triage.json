@@ -1,0 +1,16 @@
+{
+  "published_recipes": 1217,
+  "published_steps": 5970,
+  "by_class": {
+    "自有步骤图": 5176,
+    "无可图片": 561,
+    "库存图-unsplash": 122,
+    "其他源": 95,
+    "库存图-pexels": 16
+  },
+  "recipes_all_same_url": 61,
+  "steps_all_same_url": 230,
+  "distinct_urls_in_those": 36,
+  "recipes_with_stock": 36,
+  "recipes_no_image_at_all": 66
+}
