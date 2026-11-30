@@ -1,0 +1,152 @@
+{
+ "applied": [
+  {
+   "slug": "braised-pork-stomach-flap",
+   "moves": [
+    {
+     "from": 4,
+     "to": 9,
+     "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/braised-pork-stomach-flap/s4.jpg",
+     "src_id": "61db461b-4e37-47fd-bb8f-83c459f2ae92",
+     "dst_id": "24f87227-f8fa-44e9-957e-55970e5d3f71"
+    }
+   ]
+  }
+ ],
+ "skipped": [
+  {
+   "slug": "braised-chicken-and-potatoes",
+   "why": "target s3 already has an image"
+  },
+  {
+   "slug": "braised-chicken-chunks",
+   "why": "conflict: several sources -> same target step"
+  },
+  {
+   "slug": "braised-chicken-feet",
+   "why": "no-op: from == true"
+  },
+  {
+   "slug": "braised-chicken-legs",
+   "why": "target s2 already has an image"
+  },
+  {
+   "slug": "braised-chicken-wing-tips",
+   "why": "conflict: several sources -> same target step"
+  },
+  {
+   "slug": "braised-chicken-with-chestnuts",
+   "why": "target s1 already has an image"
+  },
+  {
+   "slug": "braised-chicken-with-mushrooms",
+   "why": "target s6 already has an image"
+  },
+  {
+   "slug": "braised-crucian-carp",
+   "why": "target s2 already has an image"
+  },
+  {
+   "slug": "braised-duck-head",
+   "why": "target s2 already has an image"
+  },
+  {
+   "slug": "braised-duck-wings",
+   "why": "target s3 already has an image"
+  },
+  {
+   "slug": "braised-fish-tail",
+   "why": "target s3 already has an image"
+  },
+  {
+   "slug": "braised-large-shrimp",
+   "why": "target s1 already has an image"
+  },
+  {
+   "slug": "braised-lions-head-meatballs",
+   "why": "source s2 has no image (already cleared)"
+  },
+  {
+   "slug": "braised-lotus-root-slices",
+   "why": "conflict: several sources -> same target step"
+  },
+  {
+   "slug": "braised-pork-bean-curd-sticks",
+   "why": "target s1 already has an image"
+  },
+  {
+   "slug": "braised-pork-belly-potatoes",
+   "why": "conflict: several sources -> same target step"
+  },
+  {
+   "slug": "braised-pork-belly-preserved-mustard",
+   "why": "conflict: several sources -> same target step"
+  },
+  {
+   "slug": "braised-pork-belly-tofu-knots",
+   "why": "source s4 has no image (already cleared)"
+  },
+  {
+   "slug": "braised-pork-intestine",
+   "why": "conflict: several sources -> same target step"
+  },
+  {
+   "slug": "braised-pork-intestines",
+   "why": "conflict: several sources -> same target step"
+  },
+  {
+   "slug": "braised-pork-preserved-veg",
+   "why": "conflict: several sources -> same target step"
+  },
+  {
+   "slug": "braised-pork-ribs",
+   "why": "target s4 already has an image"
+  },
+  {
+   "slug": "braised-pork-ribs-potatoes",
+   "why": "conflict: several sources -> same target step"
+  },
+  {
+   "slug": "braised-pork-rice",
+   "why": "target s3 already has an image"
+  },
+  {
+   "slug": "braised-river-eel-brown-sauce",
+   "why": "conflict: several sources -> same target step"
+  },
+  {
+   "slug": "braised-sea-cucumber-with-tendon",
+   "why": "conflict: several sources -> same target step"
+  },
+  {
+   "slug": "braised-swimming-crab",
+   "why": "target s3 already has an image"
+  },
+  {
+   "slug": "braised-tile-cut-fish",
+   "why": "target s6 already has an image"
+  },
+  {
+   "slug": "braised-tofu",
+   "why": "conflict: several sources -> same target step"
+  },
+  {
+   "slug": "braised-winter-melon",
+   "why": "source s3 has no image (already cleared)"
+  },
+  {
+   "slug": "braised-yellowfin-bream",
+   "why": "conflict: several sources -> same target step"
+  },
+  {
+   "slug": "brown-sugar-glutinous-rice-cakes",
+   "why": "conflict: several sources -> same target step"
+  },
+  {
+   "slug": "brown-sugar-steamed-buns",
+   "why": "source s1 has no image (already cleared)"
+  }
+ ],
+ "verified": 1,
+ "broken": []
+}
