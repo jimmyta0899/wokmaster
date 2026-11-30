@@ -29,10 +29,6 @@
   <title>WokMaster — Chinese cooking that works in your kitchen</title>
   <link rel="manifest" href="manifest.json">
 
-  <!-- 首帧关键路径预取：CanvasKit 的 wasm 占首帧体积一半，与 main.dart.js 并行下载，
-       避免"先下 JS、再下 wasm"的串行等待。同源静态托管，crossorigin 用 anonymous。 -->
-  <link rel="preload" href="canvaskit/chromium/canvaskit.wasm" as="fetch" type="application/wasm" crossorigin="anonymous">
-  <link rel="preload" href="main.dart.js" as="script" crossorigin="anonymous">
 
   <script type="application/ld+json">
   {
@@ -128,12 +124,12 @@
       <div class="lbl">Tonight’s picks</div>
       <div class="grid">
       <a class="card" href="./#/recipe/air-fryer-char-siu">
-        <div class="ph"><img src="shell/air-fryer-char-siu.jpg" alt="Air Fryer Char Siu (BBQ Pork)" loading="eager" decoding="async"></div>
+        <div class="ph"><img src="shell/air-fryer-char-siu.jpg" alt="Air Fryer Char Siu (BBQ Pork)" loading="eager" decoding="async" fetchpriority="high"></div>
         <div class="ct">Air Fryer Char Siu (BBQ Pork)</div>
         <div class="cm">45 min · Cantonese</div>
       </a>
       <a class="card" href="./#/recipe/biluochun-tea-infused-shrimp">
-        <div class="ph"><img src="shell/biluochun-tea-infused-shrimp.jpg" alt="Biluochun Tea-Infused Shrimp" loading="eager" decoding="async"></div>
+        <div class="ph"><img src="shell/biluochun-tea-infused-shrimp.jpg" alt="Biluochun Tea-Infused Shrimp" loading="eager" decoding="async" fetchpriority="high"></div>
         <div class="ct">Biluochun Tea-Infused Shrimp</div>
         <div class="cm">22 min · Jiangsu</div>
       </a>
