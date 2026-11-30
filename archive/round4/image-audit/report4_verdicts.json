@@ -1,0 +1,609 @@
+{
+  "total": 96,
+  "counts": {
+    "符合": 35,
+    "不符合": 44,
+    "存疑": 10,
+    "图片缺失": 7
+  },
+  "dishes": [
+    "白灼菜心",
+    "白灼花甲",
+    "白灼生菜",
+    "白灼秋葵",
+    "血粑鸭",
+    "钵钵鸡",
+    "开水白菜",
+    "韭菜鸡蛋水饺",
+    "盐水毛豆",
+    "氽白肉血肠",
+    "博山酥锅",
+    "博山豆腐箱",
+    "油焖春笋",
+    "煨牛肉",
+    "红烧牛肉",
+    "土豆牛腩",
+    "烩牛肉丸子",
+    "红烧牛肉面",
+    "卤牛腱拉面",
+    "西红柿炖牛腩"
+  ],
+  "rows": [
+    {
+      "dish": "白灼菜心",
+      "step": 1,
+      "verdict": "符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/blanched-choy-sum/s1.jpg"
+    },
+    {
+      "dish": "白灼菜心",
+      "step": 2,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/blanched-choy-sum/s2.jpg"
+    },
+    {
+      "dish": "白灼菜心",
+      "step": 3,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/blanched-choy-sum/s3.jpg"
+    },
+    {
+      "dish": "白灼菜心",
+      "step": 4,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/blanched-choy-sum/s4.jpg"
+    },
+    {
+      "dish": "白灼菜心",
+      "step": 5,
+      "verdict": "符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/blanched-choy-sum/s5.jpg"
+    },
+    {
+      "dish": "白灼菜心",
+      "step": 6,
+      "verdict": "符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/blanched-choy-sum/s6.jpg"
+    },
+    {
+      "dish": "白灼花甲",
+      "step": 1,
+      "verdict": "符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/blanched-flower-clams/s1.jpg"
+    },
+    {
+      "dish": "白灼花甲",
+      "step": 2,
+      "verdict": "存疑",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/blanched-flower-clams/s2.jpg"
+    },
+    {
+      "dish": "白灼花甲",
+      "step": 3,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/blanched-flower-clams/s3.jpg"
+    },
+    {
+      "dish": "白灼花甲",
+      "step": 4,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/blanched-flower-clams/s4.jpg"
+    },
+    {
+      "dish": "白灼花甲",
+      "step": 5,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/blanched-flower-clams/s5.jpg"
+    },
+    {
+      "dish": "白灼花甲",
+      "step": 6,
+      "verdict": "存疑",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/blanched-flower-clams/s6.jpg"
+    },
+    {
+      "dish": "白灼生菜",
+      "step": 1,
+      "verdict": "符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/blanched-lettuce/s1.jpg"
+    },
+    {
+      "dish": "白灼生菜",
+      "step": 2,
+      "verdict": "符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/blanched-lettuce/s2.jpg"
+    },
+    {
+      "dish": "白灼生菜",
+      "step": 3,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/blanched-lettuce/s3.jpg"
+    },
+    {
+      "dish": "白灼生菜",
+      "step": 4,
+      "verdict": "存疑",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/blanched-lettuce/s4.jpg"
+    },
+    {
+      "dish": "白灼秋葵",
+      "step": 1,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/blanched-okra/s1.jpg"
+    },
+    {
+      "dish": "白灼秋葵",
+      "step": 2,
+      "verdict": "符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/blanched-okra/s2.jpg"
+    },
+    {
+      "dish": "白灼秋葵",
+      "step": 3,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/blanched-okra/s3.jpg"
+    },
+    {
+      "dish": "白灼秋葵",
+      "step": 4,
+      "verdict": "符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/blanched-okra/s4.jpg"
+    },
+    {
+      "dish": "血粑鸭",
+      "step": 1,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/blood-cake-duck/s1.jpg"
+    },
+    {
+      "dish": "血粑鸭",
+      "step": 2,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/blood-cake-duck/s2.jpg"
+    },
+    {
+      "dish": "血粑鸭",
+      "step": 3,
+      "verdict": "符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/blood-cake-duck/s3.jpg"
+    },
+    {
+      "dish": "血粑鸭",
+      "step": 4,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/blood-cake-duck/s4.jpg"
+    },
+    {
+      "dish": "血粑鸭",
+      "step": 5,
+      "verdict": "符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/blood-cake-duck/s5.jpg"
+    },
+    {
+      "dish": "钵钵鸡",
+      "step": 1,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/bo-bo-chicken/s1.jpg"
+    },
+    {
+      "dish": "钵钵鸡",
+      "step": 2,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/bo-bo-chicken/s2.jpg"
+    },
+    {
+      "dish": "钵钵鸡",
+      "step": 3,
+      "verdict": "符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/bo-bo-chicken/s3.jpg"
+    },
+    {
+      "dish": "钵钵鸡",
+      "step": 4,
+      "verdict": "存疑",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/bo-bo-chicken/s4.jpg"
+    },
+    {
+      "dish": "开水白菜",
+      "step": 1,
+      "verdict": "不符合",
+      "url": "https://www.themealdb.com/images/media/meals/9nh4dl1766435484.jpg"
+    },
+    {
+      "dish": "开水白菜",
+      "step": 2,
+      "verdict": "不符合",
+      "url": "https://www.themealdb.com/images/media/meals/9nh4dl1766435484.jpg"
+    },
+    {
+      "dish": "开水白菜",
+      "step": 3,
+      "verdict": "不符合",
+      "url": "https://www.themealdb.com/images/media/meals/9nh4dl1766435484.jpg"
+    },
+    {
+      "dish": "开水白菜",
+      "step": 4,
+      "verdict": "不符合",
+      "url": "https://www.themealdb.com/images/media/meals/9nh4dl1766435484.jpg"
+    },
+    {
+      "dish": "韭菜鸡蛋水饺",
+      "step": 1,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/boiled-dumplings-chive-egg/s1.jpg"
+    },
+    {
+      "dish": "韭菜鸡蛋水饺",
+      "step": 2,
+      "verdict": "符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/boiled-dumplings-chive-egg/s2.jpg"
+    },
+    {
+      "dish": "韭菜鸡蛋水饺",
+      "step": 3,
+      "verdict": "存疑",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/boiled-dumplings-chive-egg/s3.jpg"
+    },
+    {
+      "dish": "韭菜鸡蛋水饺",
+      "step": 4,
+      "verdict": "符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/boiled-dumplings-chive-egg/s4.jpg"
+    },
+    {
+      "dish": "盐水毛豆",
+      "step": 1,
+      "verdict": "图片缺失",
+      "url": "（空）"
+    },
+    {
+      "dish": "盐水毛豆",
+      "step": 2,
+      "verdict": "图片缺失",
+      "url": "（空）"
+    },
+    {
+      "dish": "盐水毛豆",
+      "step": 3,
+      "verdict": "图片缺失",
+      "url": "（空）"
+    },
+    {
+      "dish": "氽白肉血肠",
+      "step": 1,
+      "verdict": "符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/boiled-pork-blood-sausage/s1.jpg"
+    },
+    {
+      "dish": "氽白肉血肠",
+      "step": 2,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/boiled-pork-blood-sausage/s2.jpg"
+    },
+    {
+      "dish": "氽白肉血肠",
+      "step": 3,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/boiled-pork-blood-sausage/s3.jpg"
+    },
+    {
+      "dish": "氽白肉血肠",
+      "step": 4,
+      "verdict": "存疑",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/boiled-pork-blood-sausage/s4.jpg"
+    },
+    {
+      "dish": "博山酥锅",
+      "step": 1,
+      "verdict": "存疑",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/boshan-simmered-assorted-pot/s1.jpg"
+    },
+    {
+      "dish": "博山酥锅",
+      "step": 2,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/boshan-simmered-assorted-pot/s2.jpg"
+    },
+    {
+      "dish": "博山酥锅",
+      "step": 3,
+      "verdict": "符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/boshan-simmered-assorted-pot/s3.jpg"
+    },
+    {
+      "dish": "博山酥锅",
+      "step": 4,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/boshan-simmered-assorted-pot/s4.jpg"
+    },
+    {
+      "dish": "博山酥锅",
+      "step": 5,
+      "verdict": "符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/boshan-simmered-assorted-pot/s5.jpg"
+    },
+    {
+      "dish": "博山酥锅",
+      "step": 6,
+      "verdict": "符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/boshan-simmered-assorted-pot/s6.jpg"
+    },
+    {
+      "dish": "博山豆腐箱",
+      "step": 1,
+      "verdict": "符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/boshan-tofu-box/s1.jpg"
+    },
+    {
+      "dish": "博山豆腐箱",
+      "step": 2,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/boshan-tofu-box/s2.jpg"
+    },
+    {
+      "dish": "博山豆腐箱",
+      "step": 3,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/boshan-tofu-box/s3.jpg"
+    },
+    {
+      "dish": "博山豆腐箱",
+      "step": 4,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/boshan-tofu-box/s4.jpg"
+    },
+    {
+      "dish": "博山豆腐箱",
+      "step": 5,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/boshan-tofu-box/s5.jpg"
+    },
+    {
+      "dish": "博山豆腐箱",
+      "step": 6,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/boshan-tofu-box/s6.jpg"
+    },
+    {
+      "dish": "油焖春笋",
+      "step": 1,
+      "verdict": "符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/braised-bamboo-shoots/s1.jpg"
+    },
+    {
+      "dish": "油焖春笋",
+      "step": 2,
+      "verdict": "存疑",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/braised-bamboo-shoots/s2.jpg"
+    },
+    {
+      "dish": "油焖春笋",
+      "step": 3,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/braised-bamboo-shoots/s3.jpg"
+    },
+    {
+      "dish": "油焖春笋",
+      "step": 4,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/braised-bamboo-shoots/s4.jpg"
+    },
+    {
+      "dish": "油焖春笋",
+      "step": 5,
+      "verdict": "符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/braised-bamboo-shoots/s5.jpg"
+    },
+    {
+      "dish": "煨牛肉",
+      "step": 1,
+      "verdict": "符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/braised-beef/s1.jpg"
+    },
+    {
+      "dish": "煨牛肉",
+      "step": 2,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/braised-beef/s2.jpg"
+    },
+    {
+      "dish": "煨牛肉",
+      "step": 3,
+      "verdict": "符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/braised-beef/s3.jpg"
+    },
+    {
+      "dish": "煨牛肉",
+      "step": 4,
+      "verdict": "符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/braised-beef/s4.jpg"
+    },
+    {
+      "dish": "煨牛肉",
+      "step": 5,
+      "verdict": "符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/braised-beef/s5.jpg"
+    },
+    {
+      "dish": "红烧牛肉",
+      "step": 1,
+      "verdict": "符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/braised-beef-2/s1.jpg"
+    },
+    {
+      "dish": "红烧牛肉",
+      "step": 2,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/braised-beef-2/s2.jpg"
+    },
+    {
+      "dish": "红烧牛肉",
+      "step": 3,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/braised-beef-2/s3.jpg"
+    },
+    {
+      "dish": "红烧牛肉",
+      "step": 4,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/braised-beef-2/s4.jpg"
+    },
+    {
+      "dish": "红烧牛肉",
+      "step": 5,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/braised-beef-2/s5.jpg"
+    },
+    {
+      "dish": "红烧牛肉",
+      "step": 6,
+      "verdict": "符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/braised-beef-2/s6.jpg"
+    },
+    {
+      "dish": "土豆牛腩",
+      "step": 1,
+      "verdict": "存疑",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/braised-beef-brisket-potatoes/s1.jpg"
+    },
+    {
+      "dish": "土豆牛腩",
+      "step": 2,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/braised-beef-brisket-potatoes/s2.jpg"
+    },
+    {
+      "dish": "土豆牛腩",
+      "step": 3,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/braised-beef-brisket-potatoes/s3.jpg"
+    },
+    {
+      "dish": "土豆牛腩",
+      "step": 4,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/braised-beef-brisket-potatoes/s4.jpg"
+    },
+    {
+      "dish": "土豆牛腩",
+      "step": 5,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/braised-beef-brisket-potatoes/s5.jpg"
+    },
+    {
+      "dish": "土豆牛腩",
+      "step": 6,
+      "verdict": "符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/braised-beef-brisket-potatoes/s6.jpg"
+    },
+    {
+      "dish": "烩牛肉丸子",
+      "step": 1,
+      "verdict": "符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/braised-beef-meatballs/s1.jpg"
+    },
+    {
+      "dish": "烩牛肉丸子",
+      "step": 2,
+      "verdict": "符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/braised-beef-meatballs/s2.jpg"
+    },
+    {
+      "dish": "烩牛肉丸子",
+      "step": 3,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/braised-beef-meatballs/s3.jpg"
+    },
+    {
+      "dish": "烩牛肉丸子",
+      "step": 4,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/braised-beef-meatballs/s4.jpg"
+    },
+    {
+      "dish": "烩牛肉丸子",
+      "step": 5,
+      "verdict": "符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/braised-beef-meatballs/s5.jpg"
+    },
+    {
+      "dish": "红烧牛肉面",
+      "step": 1,
+      "verdict": "符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/braised-beef-noodles/s1.jpg"
+    },
+    {
+      "dish": "红烧牛肉面",
+      "step": 2,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/braised-beef-noodles/s2.jpg"
+    },
+    {
+      "dish": "红烧牛肉面",
+      "step": 3,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/braised-beef-noodles/s3.jpg"
+    },
+    {
+      "dish": "红烧牛肉面",
+      "step": 4,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/braised-beef-noodles/s4.jpg"
+    },
+    {
+      "dish": "红烧牛肉面",
+      "step": 5,
+      "verdict": "符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/braised-beef-noodles/s5.jpg"
+    },
+    {
+      "dish": "卤牛腱拉面",
+      "step": 1,
+      "verdict": "图片缺失",
+      "url": "（无）"
+    },
+    {
+      "dish": "卤牛腱拉面",
+      "step": 2,
+      "verdict": "图片缺失",
+      "url": "（无）"
+    },
+    {
+      "dish": "卤牛腱拉面",
+      "step": 3,
+      "verdict": "图片缺失",
+      "url": "（无）"
+    },
+    {
+      "dish": "卤牛腱拉面",
+      "step": 4,
+      "verdict": "图片缺失",
+      "url": "（无）"
+    },
+    {
+      "dish": "西红柿炖牛腩",
+      "step": 1,
+      "verdict": "符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/braised-beef-tomatoes/s1.jpg"
+    },
+    {
+      "dish": "西红柿炖牛腩",
+      "step": 2,
+      "verdict": "存疑",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/braised-beef-tomatoes/s2.jpg"
+    },
+    {
+      "dish": "西红柿炖牛腩",
+      "step": 3,
+      "verdict": "符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/braised-beef-tomatoes/s3.jpg"
+    },
+    {
+      "dish": "西红柿炖牛腩",
+      "step": 4,
+      "verdict": "符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/braised-beef-tomatoes/s4.jpg"
+    }
+  ]
+}
