@@ -1,0 +1,791 @@
+{
+  "offset": 0,
+  "limit": 20,
+  "generated_at": "2026-11-30T01:20:17.268578+00:00",
+  "source": "https://bkzpblmshlfvwpanbbju.supabase.co/rest/v1/recipes",
+  "stats": {
+    "recipes": 20,
+    "steps": 73,
+    "images_ok": 73,
+    "images_unavailable": 0
+  },
+  "recipes": [
+    {
+      "slug": "abalone-rice",
+      "title": "Abalone Rice",
+      "steps": [
+        {
+          "step_number": 1,
+          "instruction": "Scrub the black membrane off the abalone skirt with a brush. Remove the abalone meat and score the surface in a cross-hatch pattern.",
+          "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/abalone-rice/s1.jpg",
+          "derived_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/abalone-rice/s1.jpg",
+          "image_local_path": "E:\\data\\2026-10-15-11-35-18\\.mobai-scratch\\audit-tool\\img\\abalone-rice__s1.jpg",
+          "image_status": "ok",
+          "download_error": ""
+        },
+        {
+          "step_number": 2,
+          "instruction": "Cook 150g of rice, transfer it to a bowl, and press it down firmly.",
+          "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/abalone-rice/s2.jpg",
+          "derived_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/abalone-rice/s2.jpg",
+          "image_local_path": "E:\\data\\2026-10-15-11-35-18\\.mobai-scratch\\audit-tool\\img\\abalone-rice__s2.jpg",
+          "image_status": "ok",
+          "download_error": ""
+        },
+        {
+          "step_number": 3,
+          "instruction": "Add 200ml of broth to a pot. Add ginger slices, 15ml oyster sauce, 5ml dark soy sauce, and 5g sugar. Bring to a boil.",
+          "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/abalone-rice/s3.jpg",
+          "derived_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/abalone-rice/s3.jpg",
+          "image_local_path": "E:\\data\\2026-10-15-11-35-18\\.mobai-scratch\\audit-tool\\img\\abalone-rice__s3.jpg",
+          "image_status": "ok",
+          "download_error": ""
+        },
+        {
+          "step_number": 4,
+          "instruction": "Add the abalone and simmer on low heat for 8 minutes. Remove and place on top of the rice.",
+          "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/abalone-rice/s4.jpg",
+          "derived_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/abalone-rice/s4.jpg",
+          "image_local_path": "E:\\data\\2026-10-15-11-35-18\\.mobai-scratch\\audit-tool\\img\\abalone-rice__s4.jpg",
+          "image_status": "ok",
+          "download_error": ""
+        },
+        {
+          "step_number": 5,
+          "instruction": "Add 10g of cornstarch mixed with water to the sauce to thicken it lightly, cooking until it coats the back of a spoon.",
+          "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/abalone-rice/s5.jpg",
+          "derived_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/abalone-rice/s5.jpg",
+          "image_local_path": "E:\\data\\2026-10-15-11-35-18\\.mobai-scratch\\audit-tool\\img\\abalone-rice__s5.jpg",
+          "image_status": "ok",
+          "download_error": ""
+        },
+        {
+          "step_number": 6,
+          "instruction": "Pour the abalone sauce over the abalone and rice. Garnish with green onions.",
+          "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/abalone-rice/s6.jpg",
+          "derived_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/abalone-rice/s6.jpg",
+          "image_local_path": "E:\\data\\2026-10-15-11-35-18\\.mobai-scratch\\audit-tool\\img\\abalone-rice__s6.jpg",
+          "image_status": "ok",
+          "download_error": ""
+        }
+      ]
+    },
+    {
+      "slug": "ai-wo-wo-rice-ball",
+      "title": "Ai Wo Wo (Steamed Glutinous Rice Ball)",
+      "steps": [
+        {
+          "step_number": 1,
+          "instruction": "Wash 200g glutinous rice and soak in water for 4 hours.",
+          "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/ai-wo-wo-rice-ball/s1.jpg",
+          "derived_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/ai-wo-wo-rice-ball/s1.jpg",
+          "image_local_path": "E:\\data\\2026-10-15-11-35-18\\.mobai-scratch\\audit-tool\\img\\ai-wo-wo-rice-ball__s1.jpg",
+          "image_status": "ok",
+          "download_error": ""
+        },
+        {
+          "step_number": 2,
+          "instruction": "Steam the soaked 200g of glutinous rice over high heat until cooked. Remove and let cool until just warm. (The glutinous rice should be cooked to a moderate consistency; too hard makes it difficult to wrap, and too soft makes it sticky.)",
+          "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/ai-wo-wo-rice-ball/s2.jpg",
+          "derived_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/ai-wo-wo-rice-ball/s2.jpg",
+          "image_local_path": "E:\\data\\2026-10-15-11-35-18\\.mobai-scratch\\audit-tool\\img\\ai-wo-wo-rice-ball__s2.jpg",
+          "image_status": "ok",
+          "download_error": ""
+        },
+        {
+          "step_number": 3,
+          "instruction": "Chop 30g walnuts finely. Toast sesame seeds until fragrant. Mix with 30g sugar and 100g red bean paste to make the filling.",
+          "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/ai-wo-wo-rice-ball/s3.jpg",
+          "derived_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/ai-wo-wo-rice-ball/s3.jpg",
+          "image_local_path": "E:\\data\\2026-10-15-11-35-18\\.mobai-scratch\\audit-tool\\img\\ai-wo-wo-rice-ball__s3.jpg",
+          "image_status": "ok",
+          "download_error": ""
+        },
+        {
+          "step_number": 4,
+          "instruction": "Spread 80g of cooked glutinous rice flour on a cutting board for coating.",
+          "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/ai-wo-wo-rice-ball/s4.jpg",
+          "derived_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/ai-wo-wo-rice-ball/s4.jpg",
+          "image_local_path": "E:\\data\\2026-10-15-11-35-18\\.mobai-scratch\\audit-tool\\img\\ai-wo-wo-rice-ball__s4.jpg",
+          "image_status": "ok",
+          "download_error": ""
+        },
+        {
+          "step_number": 5,
+          "instruction": "Take a portion of the steamed glutinous rice (from the 200g batch), roll it into a ball, flatten it, and wrap the filling inside.",
+          "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/ai-wo-wo-rice-ball/s5.jpg",
+          "derived_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/ai-wo-wo-rice-ball/s5.jpg",
+          "image_local_path": "E:\\data\\2026-10-15-11-35-18\\.mobai-scratch\\audit-tool\\img\\ai-wo-wo-rice-ball__s5.jpg",
+          "image_status": "ok",
+          "download_error": ""
+        },
+        {
+          "step_number": 6,
+          "instruction": "Pinch the opening shut, roll into a ball, and coat evenly in the 80g of cooked glutinous rice flour. Arrange on a plate and garnish with osmanthus flowers.",
+          "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/ai-wo-wo-rice-ball/s6.jpg",
+          "derived_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/ai-wo-wo-rice-ball/s6.jpg",
+          "image_local_path": "E:\\data\\2026-10-15-11-35-18\\.mobai-scratch\\audit-tool\\img\\ai-wo-wo-rice-ball__s6.jpg",
+          "image_status": "ok",
+          "download_error": ""
+        }
+      ]
+    },
+    {
+      "slug": "air-fried-pork-belly",
+      "title": "Air-Fried Pork Belly",
+      "steps": [
+        {
+          "step_number": 1,
+          "instruction": "Cut pork belly into thick slices. Add 20ml light soy sauce, 15ml cooking wine, 10g minced garlic, sugar, and salt. Mix well and marinate for 20 minutes.",
+          "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fried-pork-belly/s1.jpg",
+          "derived_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fried-pork-belly/s1.jpg",
+          "image_local_path": "E:\\data\\2026-10-15-11-35-18\\.mobai-scratch\\audit-tool\\img\\air-fried-pork-belly__s1.jpg",
+          "image_status": "ok",
+          "download_error": ""
+        },
+        {
+          "step_number": 2,
+          "instruction": "Preheat the air fryer at 180°C for 3 minutes. Lay the meat slices in the fryer basket in a single layer without overlapping.",
+          "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fried-pork-belly/s2.jpg",
+          "derived_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fried-pork-belly/s2.jpg",
+          "image_local_path": "E:\\data\\2026-10-15-11-35-18\\.mobai-scratch\\audit-tool\\img\\air-fried-pork-belly__s2.jpg",
+          "image_status": "ok",
+          "download_error": ""
+        },
+        {
+          "step_number": 3,
+          "instruction": "Roast at 180°C for 12 minutes. Flip the meat and roast for another 6 minutes to let excess fat drip to the bottom. Sprinkle with 5g cumin powder and 3g chili powder, then roast for another 2 minutes.",
+          "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fried-pork-belly/s3.jpg",
+          "derived_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fried-pork-belly/s3.jpg",
+          "image_local_path": "E:\\data\\2026-10-15-11-35-18\\.mobai-scratch\\audit-tool\\img\\air-fried-pork-belly__s3.jpg",
+          "image_status": "ok",
+          "download_error": ""
+        },
+        {
+          "step_number": 4,
+          "instruction": "Serve and eat while hot.",
+          "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fried-pork-belly/s4.jpg",
+          "derived_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fried-pork-belly/s4.jpg",
+          "image_local_path": "E:\\data\\2026-10-15-11-35-18\\.mobai-scratch\\audit-tool\\img\\air-fried-pork-belly__s4.jpg",
+          "image_status": "ok",
+          "download_error": ""
+        }
+      ]
+    },
+    {
+      "slug": "air-fryer-char-siu",
+      "title": "Air Fryer Char Siu (BBQ Pork)",
+      "steps": [
+        {
+          "step_number": 1,
+          "instruction": "Preheat air fryer to 375°F for 3 minutes. 空气炸锅预热至 375°F。",
+          "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-char-siu/s1.jpg",
+          "derived_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-char-siu/s1.jpg",
+          "image_local_path": "E:\\data\\2026-10-15-11-35-18\\.mobai-scratch\\audit-tool\\img\\air-fryer-char-siu__s1.jpg",
+          "image_status": "ok",
+          "download_error": ""
+        },
+        {
+          "step_number": 2,
+          "instruction": "Cook in the air fryer until golden. 炸至金黄。",
+          "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-char-siu/s2.jpg",
+          "derived_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-char-siu/s2.jpg",
+          "image_local_path": "E:\\data\\2026-10-15-11-35-18\\.mobai-scratch\\audit-tool\\img\\air-fryer-char-siu__s2.jpg",
+          "image_status": "ok",
+          "download_error": ""
+        },
+        {
+          "step_number": 3,
+          "instruction": "Rest 2 minutes and serve. 静置 2 分钟即可上桌。",
+          "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-char-siu/s3.jpg",
+          "derived_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-char-siu/s3.jpg",
+          "image_local_path": "E:\\data\\2026-10-15-11-35-18\\.mobai-scratch\\audit-tool\\img\\air-fryer-char-siu__s3.jpg",
+          "image_status": "ok",
+          "download_error": ""
+        }
+      ]
+    },
+    {
+      "slug": "air-fryer-chicken-wings",
+      "title": "Air Fryer Chicken Wings",
+      "steps": [
+        {
+          "step_number": 1,
+          "instruction": "Preheat air fryer to 380°F for 3 minutes. 空气炸锅预热至 380°F。",
+          "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-chicken-wings/s1.jpg",
+          "derived_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-chicken-wings/s1.jpg",
+          "image_local_path": "E:\\data\\2026-10-15-11-35-18\\.mobai-scratch\\audit-tool\\img\\air-fryer-chicken-wings__s1.jpg",
+          "image_status": "ok",
+          "download_error": ""
+        },
+        {
+          "step_number": 2,
+          "instruction": "Cook in the air fryer until golden. 炸至金黄。",
+          "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-chicken-wings/s2.jpg",
+          "derived_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-chicken-wings/s2.jpg",
+          "image_local_path": "E:\\data\\2026-10-15-11-35-18\\.mobai-scratch\\audit-tool\\img\\air-fryer-chicken-wings__s2.jpg",
+          "image_status": "ok",
+          "download_error": ""
+        },
+        {
+          "step_number": 3,
+          "instruction": "Rest 2 minutes and serve. 静置 2 分钟即可上桌。",
+          "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-chicken-wings/s3.jpg",
+          "derived_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-chicken-wings/s3.jpg",
+          "image_local_path": "E:\\data\\2026-10-15-11-35-18\\.mobai-scratch\\audit-tool\\img\\air-fryer-chicken-wings__s3.jpg",
+          "image_status": "ok",
+          "download_error": ""
+        }
+      ]
+    },
+    {
+      "slug": "air-fryer-general-tso",
+      "title": "Air Fryer General Tso's Chicken",
+      "steps": [
+        {
+          "step_number": 1,
+          "instruction": "Preheat air fryer to 400°F for 3 minutes. 空气炸锅预热至 400°F。",
+          "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-general-tso/s1.jpg",
+          "derived_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-general-tso/s1.jpg",
+          "image_local_path": "E:\\data\\2026-10-15-11-35-18\\.mobai-scratch\\audit-tool\\img\\air-fryer-general-tso__s1.jpg",
+          "image_status": "ok",
+          "download_error": ""
+        },
+        {
+          "step_number": 2,
+          "instruction": "Cook in the air fryer until golden. 炸至金黄。",
+          "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-general-tso/s2.jpg",
+          "derived_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-general-tso/s2.jpg",
+          "image_local_path": "E:\\data\\2026-10-15-11-35-18\\.mobai-scratch\\audit-tool\\img\\air-fryer-general-tso__s2.jpg",
+          "image_status": "ok",
+          "download_error": ""
+        },
+        {
+          "step_number": 3,
+          "instruction": "Rest 2 minutes and serve. 静置 2 分钟即可上桌。",
+          "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-general-tso/s3.jpg",
+          "derived_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-general-tso/s3.jpg",
+          "image_local_path": "E:\\data\\2026-10-15-11-35-18\\.mobai-scratch\\audit-tool\\img\\air-fryer-general-tso__s3.jpg",
+          "image_status": "ok",
+          "download_error": ""
+        }
+      ]
+    },
+    {
+      "slug": "air-fryer-green-beans",
+      "title": "Air Fryer Dry-Fried Green Beans",
+      "steps": [
+        {
+          "step_number": 1,
+          "instruction": "Preheat air fryer to 400°F for 3 minutes. 空气炸锅预热至 400°F。",
+          "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-green-beans/s1.jpg",
+          "derived_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-green-beans/s1.jpg",
+          "image_local_path": "E:\\data\\2026-10-15-11-35-18\\.mobai-scratch\\audit-tool\\img\\air-fryer-green-beans__s1.jpg",
+          "image_status": "ok",
+          "download_error": ""
+        },
+        {
+          "step_number": 2,
+          "instruction": "Cook in the air fryer until golden. 炸至金黄。",
+          "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-green-beans/s2.jpg",
+          "derived_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-green-beans/s2.jpg",
+          "image_local_path": "E:\\data\\2026-10-15-11-35-18\\.mobai-scratch\\audit-tool\\img\\air-fryer-green-beans__s2.jpg",
+          "image_status": "ok",
+          "download_error": ""
+        },
+        {
+          "step_number": 3,
+          "instruction": "Rest 2 minutes and serve. 静置 2 分钟即可上桌。",
+          "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-green-beans/s3.jpg",
+          "derived_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-green-beans/s3.jpg",
+          "image_local_path": "E:\\data\\2026-10-15-11-35-18\\.mobai-scratch\\audit-tool\\img\\air-fryer-green-beans__s3.jpg",
+          "image_status": "ok",
+          "download_error": ""
+        }
+      ]
+    },
+    {
+      "slug": "air-fryer-laziji",
+      "title": "Air Fryer Chongqing Chili Chicken",
+      "steps": [
+        {
+          "step_number": 1,
+          "instruction": "Preheat air fryer to 400°F for 3 minutes. 空气炸锅预热至 400°F。",
+          "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-laziji/s1.jpg",
+          "derived_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-laziji/s1.jpg",
+          "image_local_path": "E:\\data\\2026-10-15-11-35-18\\.mobai-scratch\\audit-tool\\img\\air-fryer-laziji__s1.jpg",
+          "image_status": "ok",
+          "download_error": ""
+        },
+        {
+          "step_number": 2,
+          "instruction": "Cook in the air fryer until golden. 炸至金黄。",
+          "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-laziji/s2.jpg",
+          "derived_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-laziji/s2.jpg",
+          "image_local_path": "E:\\data\\2026-10-15-11-35-18\\.mobai-scratch\\audit-tool\\img\\air-fryer-laziji__s2.jpg",
+          "image_status": "ok",
+          "download_error": ""
+        },
+        {
+          "step_number": 3,
+          "instruction": "Rest 2 minutes and serve. 静置 2 分钟即可上桌。",
+          "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-laziji/s3.jpg",
+          "derived_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-laziji/s3.jpg",
+          "image_local_path": "E:\\data\\2026-10-15-11-35-18\\.mobai-scratch\\audit-tool\\img\\air-fryer-laziji__s3.jpg",
+          "image_status": "ok",
+          "download_error": ""
+        }
+      ]
+    },
+    {
+      "slug": "air-fryer-roast-duck",
+      "title": "Air Fryer Roast Duck",
+      "steps": [
+        {
+          "step_number": 1,
+          "instruction": "Preheat air fryer to 375°F for 3 minutes. 空气炸锅预热至 375°F。",
+          "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-roast-duck/s1.jpg",
+          "derived_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-roast-duck/s1.jpg",
+          "image_local_path": "E:\\data\\2026-10-15-11-35-18\\.mobai-scratch\\audit-tool\\img\\air-fryer-roast-duck__s1.jpg",
+          "image_status": "ok",
+          "download_error": ""
+        },
+        {
+          "step_number": 2,
+          "instruction": "Cook in the air fryer until golden. 炸至金黄。",
+          "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-roast-duck/s2.jpg",
+          "derived_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-roast-duck/s2.jpg",
+          "image_local_path": "E:\\data\\2026-10-15-11-35-18\\.mobai-scratch\\audit-tool\\img\\air-fryer-roast-duck__s2.jpg",
+          "image_status": "ok",
+          "download_error": ""
+        },
+        {
+          "step_number": 3,
+          "instruction": "Rest 2 minutes and serve. 静置 2 分钟即可上桌。",
+          "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-roast-duck/s3.jpg",
+          "derived_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-roast-duck/s3.jpg",
+          "image_local_path": "E:\\data\\2026-10-15-11-35-18\\.mobai-scratch\\audit-tool\\img\\air-fryer-roast-duck__s3.jpg",
+          "image_status": "ok",
+          "download_error": ""
+        }
+      ]
+    },
+    {
+      "slug": "air-fryer-roasted-chicken-wings",
+      "title": "Air Fryer Roasted Chicken Wings",
+      "steps": [
+        {
+          "step_number": 1,
+          "instruction": "Make two cuts on both sides of 500g of chicken wings. Add minced garlic, 30ml of light soy sauce, 15g of oyster sauce, 20ml of cooking wine, and 3g of salt. Mix well and marinate for 30 minutes.",
+          "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-roasted-chicken-wings/s1.jpg",
+          "derived_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-roasted-chicken-wings/s1.jpg",
+          "image_local_path": "E:\\data\\2026-10-15-11-35-18\\.mobai-scratch\\audit-tool\\img\\air-fryer-roasted-chicken-wings__s1.jpg",
+          "image_status": "ok",
+          "download_error": ""
+        },
+        {
+          "step_number": 2,
+          "instruction": "Preheat the air fryer to 200°C for 3 minutes. Place the chicken wings skin-side up in the fryer basket and cook at 200°C for 12 minutes.",
+          "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-roasted-chicken-wings/s2.jpg",
+          "derived_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-roasted-chicken-wings/s2.jpg",
+          "image_local_path": "E:\\data\\2026-10-15-11-35-18\\.mobai-scratch\\audit-tool\\img\\air-fryer-roasted-chicken-wings__s2.jpg",
+          "image_status": "ok",
+          "download_error": ""
+        },
+        {
+          "step_number": 3,
+          "instruction": "Remove from the air fryer, flip over, and brush with 15g of honey and 10ml of cooking oil. Sprinkle with 5g of cumin powder and 5g of chili powder. Roast for another 8 minutes. For extra crispiness, increase the temperature to 210°C and roast for an additional 3 minutes.",
+          "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-roasted-chicken-wings/s3.jpg",
+          "derived_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-roasted-chicken-wings/s3.jpg",
+          "image_local_path": "E:\\data\\2026-10-15-11-35-18\\.mobai-scratch\\audit-tool\\img\\air-fryer-roasted-chicken-wings__s3.jpg",
+          "image_status": "ok",
+          "download_error": ""
+        },
+        {
+          "step_number": 4,
+          "instruction": "Let rest for 3 minutes before serving.",
+          "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-roasted-chicken-wings/s4.jpg",
+          "derived_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-roasted-chicken-wings/s4.jpg",
+          "image_local_path": "E:\\data\\2026-10-15-11-35-18\\.mobai-scratch\\audit-tool\\img\\air-fryer-roasted-chicken-wings__s4.jpg",
+          "image_status": "ok",
+          "download_error": ""
+        }
+      ]
+    },
+    {
+      "slug": "air-fryer-roasted-sweet-potato",
+      "title": "Air Fryer Roasted Sweet Potato",
+      "steps": [
+        {
+          "step_number": 1,
+          "instruction": "Wash and dry 500g sweet potatoes. Select long, thin varieties and do not peel them.",
+          "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-roasted-sweet-potato/s1.jpg",
+          "derived_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-roasted-sweet-potato/s1.jpg",
+          "image_local_path": "E:\\data\\2026-10-15-11-35-18\\.mobai-scratch\\audit-tool\\img\\air-fryer-roasted-sweet-potato__s1.jpg",
+          "image_status": "ok",
+          "download_error": ""
+        },
+        {
+          "step_number": 2,
+          "instruction": "Preheat the air fryer to 200 degrees for 3 minutes. Place the sweet potatoes in the basket and roast at 200 degrees for 25 minutes. (Choose long and thin sweet potatoes; thicker ones may not cook evenly.)",
+          "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-roasted-sweet-potato/s2.jpg",
+          "derived_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-roasted-sweet-potato/s2.jpg",
+          "image_local_path": "E:\\data\\2026-10-15-11-35-18\\.mobai-scratch\\audit-tool\\img\\air-fryer-roasted-sweet-potato__s2.jpg",
+          "image_status": "ok",
+          "download_error": ""
+        },
+        {
+          "step_number": 3,
+          "instruction": "Turn the sweet potatoes over and brush with 10ml cooking oil, then roast for another 15 minutes until a chopstick can easily pierce through. (Turning and oiling prevents the skin from drying out.) Brush with 15g honey and sprinkle with 3g white sesame seeds, then return to the oven for 3 minutes.",
+          "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-roasted-sweet-potato/s3.jpg",
+          "derived_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-roasted-sweet-potato/s3.jpg",
+          "image_local_path": "E:\\data\\2026-10-15-11-35-18\\.mobai-scratch\\audit-tool\\img\\air-fryer-roasted-sweet-potato__s3.jpg",
+          "image_status": "ok",
+          "download_error": ""
+        },
+        {
+          "step_number": 4,
+          "instruction": "Let them cool slightly before eating, as the interior temperature is very high fresh from the oven.",
+          "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-roasted-sweet-potato/s4.jpg",
+          "derived_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-roasted-sweet-potato/s4.jpg",
+          "image_local_path": "E:\\data\\2026-10-15-11-35-18\\.mobai-scratch\\audit-tool\\img\\air-fryer-roasted-sweet-potato__s4.jpg",
+          "image_status": "ok",
+          "download_error": ""
+        }
+      ]
+    },
+    {
+      "slug": "air-fryer-shrimp-balls",
+      "title": "Air Fryer Shrimp Balls",
+      "steps": [
+        {
+          "step_number": 1,
+          "instruction": "Preheat air fryer to 375°F for 3 minutes. 空气炸锅预热至 375°F。",
+          "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-shrimp-balls/s1.jpg",
+          "derived_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-shrimp-balls/s1.jpg",
+          "image_local_path": "E:\\data\\2026-10-15-11-35-18\\.mobai-scratch\\audit-tool\\img\\air-fryer-shrimp-balls__s1.jpg",
+          "image_status": "ok",
+          "download_error": ""
+        },
+        {
+          "step_number": 2,
+          "instruction": "Cook in the air fryer until golden. 炸至金黄。",
+          "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-shrimp-balls/s2.jpg",
+          "derived_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-shrimp-balls/s2.jpg",
+          "image_local_path": "E:\\data\\2026-10-15-11-35-18\\.mobai-scratch\\audit-tool\\img\\air-fryer-shrimp-balls__s2.jpg",
+          "image_status": "ok",
+          "download_error": ""
+        },
+        {
+          "step_number": 3,
+          "instruction": "Rest 2 minutes and serve. 静置 2 分钟即可上桌。",
+          "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-shrimp-balls/s3.jpg",
+          "derived_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-shrimp-balls/s3.jpg",
+          "image_local_path": "E:\\data\\2026-10-15-11-35-18\\.mobai-scratch\\audit-tool\\img\\air-fryer-shrimp-balls__s3.jpg",
+          "image_status": "ok",
+          "download_error": ""
+        }
+      ]
+    },
+    {
+      "slug": "air-fryer-shrimp-toast",
+      "title": "Air Fryer Shrimp Toast",
+      "steps": [
+        {
+          "step_number": 1,
+          "instruction": "Preheat air fryer to 375°F for 3 minutes. 空气炸锅预热至 375°F。",
+          "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-shrimp-toast/s1.jpg",
+          "derived_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-shrimp-toast/s1.jpg",
+          "image_local_path": "E:\\data\\2026-10-15-11-35-18\\.mobai-scratch\\audit-tool\\img\\air-fryer-shrimp-toast__s1.jpg",
+          "image_status": "ok",
+          "download_error": ""
+        },
+        {
+          "step_number": 2,
+          "instruction": "Cook in the air fryer until golden. 炸至金黄。",
+          "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-shrimp-toast/s2.jpg",
+          "derived_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-shrimp-toast/s2.jpg",
+          "image_local_path": "E:\\data\\2026-10-15-11-35-18\\.mobai-scratch\\audit-tool\\img\\air-fryer-shrimp-toast__s2.jpg",
+          "image_status": "ok",
+          "download_error": ""
+        },
+        {
+          "step_number": 3,
+          "instruction": "Rest 2 minutes and serve. 静置 2 分钟即可上桌。",
+          "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-shrimp-toast/s3.jpg",
+          "derived_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-shrimp-toast/s3.jpg",
+          "image_local_path": "E:\\data\\2026-10-15-11-35-18\\.mobai-scratch\\audit-tool\\img\\air-fryer-shrimp-toast__s3.jpg",
+          "image_status": "ok",
+          "download_error": ""
+        }
+      ]
+    },
+    {
+      "slug": "air-fryer-siu-yuk",
+      "title": "Air Fryer Crispy Pork Belly",
+      "steps": [
+        {
+          "step_number": 1,
+          "instruction": "Preheat air fryer to 400°F for 3 minutes. 空气炸锅预热至 400°F。",
+          "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-siu-yuk/s1.jpg",
+          "derived_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-siu-yuk/s1.jpg",
+          "image_local_path": "E:\\data\\2026-10-15-11-35-18\\.mobai-scratch\\audit-tool\\img\\air-fryer-siu-yuk__s1.jpg",
+          "image_status": "ok",
+          "download_error": ""
+        },
+        {
+          "step_number": 2,
+          "instruction": "Cook in the air fryer until golden. 炸至金黄。",
+          "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-siu-yuk/s2.jpg",
+          "derived_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-siu-yuk/s2.jpg",
+          "image_local_path": "E:\\data\\2026-10-15-11-35-18\\.mobai-scratch\\audit-tool\\img\\air-fryer-siu-yuk__s2.jpg",
+          "image_status": "ok",
+          "download_error": ""
+        },
+        {
+          "step_number": 3,
+          "instruction": "Rest 2 minutes and serve. 静置 2 分钟即可上桌。",
+          "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-siu-yuk/s3.jpg",
+          "derived_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-siu-yuk/s3.jpg",
+          "image_local_path": "E:\\data\\2026-10-15-11-35-18\\.mobai-scratch\\audit-tool\\img\\air-fryer-siu-yuk__s3.jpg",
+          "image_status": "ok",
+          "download_error": ""
+        }
+      ]
+    },
+    {
+      "slug": "air-fryer-spring-rolls",
+      "title": "Air Fryer Spring Rolls",
+      "steps": [
+        {
+          "step_number": 1,
+          "instruction": "Preheat air fryer to 400°F for 3 minutes. 空气炸锅预热至 400°F。",
+          "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-spring-rolls/s1.jpg",
+          "derived_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-spring-rolls/s1.jpg",
+          "image_local_path": "E:\\data\\2026-10-15-11-35-18\\.mobai-scratch\\audit-tool\\img\\air-fryer-spring-rolls__s1.jpg",
+          "image_status": "ok",
+          "download_error": ""
+        },
+        {
+          "step_number": 2,
+          "instruction": "Cook in the air fryer until golden. 炸至金黄。",
+          "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-spring-rolls/s2.jpg",
+          "derived_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-spring-rolls/s2.jpg",
+          "image_local_path": "E:\\data\\2026-10-15-11-35-18\\.mobai-scratch\\audit-tool\\img\\air-fryer-spring-rolls__s2.jpg",
+          "image_status": "ok",
+          "download_error": ""
+        },
+        {
+          "step_number": 3,
+          "instruction": "Rest 2 minutes and serve. 静置 2 分钟即可上桌。",
+          "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-spring-rolls/s3.jpg",
+          "derived_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-spring-rolls/s3.jpg",
+          "image_local_path": "E:\\data\\2026-10-15-11-35-18\\.mobai-scratch\\audit-tool\\img\\air-fryer-spring-rolls__s3.jpg",
+          "image_status": "ok",
+          "download_error": ""
+        }
+      ]
+    },
+    {
+      "slug": "air-fryer-tangcu-liji",
+      "title": "Air Fryer Sweet & Sour Pork Tenderloin",
+      "steps": [
+        {
+          "step_number": 1,
+          "instruction": "Preheat air fryer to 400°F for 3 minutes. 空气炸锅预热至 400°F。",
+          "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-tangcu-liji/s1.jpg",
+          "derived_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-tangcu-liji/s1.jpg",
+          "image_local_path": "E:\\data\\2026-10-15-11-35-18\\.mobai-scratch\\audit-tool\\img\\air-fryer-tangcu-liji__s1.jpg",
+          "image_status": "ok",
+          "download_error": ""
+        },
+        {
+          "step_number": 2,
+          "instruction": "Cook in the air fryer until golden. 炸至金黄。",
+          "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-tangcu-liji/s2.jpg",
+          "derived_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-tangcu-liji/s2.jpg",
+          "image_local_path": "E:\\data\\2026-10-15-11-35-18\\.mobai-scratch\\audit-tool\\img\\air-fryer-tangcu-liji__s2.jpg",
+          "image_status": "ok",
+          "download_error": ""
+        },
+        {
+          "step_number": 3,
+          "instruction": "Rest 2 minutes and serve. 静置 2 分钟即可上桌。",
+          "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-tangcu-liji/s3.jpg",
+          "derived_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-tangcu-liji/s3.jpg",
+          "image_local_path": "E:\\data\\2026-10-15-11-35-18\\.mobai-scratch\\audit-tool\\img\\air-fryer-tangcu-liji__s3.jpg",
+          "image_status": "ok",
+          "download_error": ""
+        }
+      ]
+    },
+    {
+      "slug": "air-fryer-wontons",
+      "title": "Air Fryer Crispy Wontons",
+      "steps": [
+        {
+          "step_number": 1,
+          "instruction": "Preheat air fryer to 375°F for 3 minutes. 空气炸锅预热至 375°F。",
+          "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-wontons/s1.jpg",
+          "derived_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-wontons/s1.jpg",
+          "image_local_path": "E:\\data\\2026-10-15-11-35-18\\.mobai-scratch\\audit-tool\\img\\air-fryer-wontons__s1.jpg",
+          "image_status": "ok",
+          "download_error": ""
+        },
+        {
+          "step_number": 2,
+          "instruction": "Cook in the air fryer until golden. 炸至金黄。",
+          "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-wontons/s2.jpg",
+          "derived_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-wontons/s2.jpg",
+          "image_local_path": "E:\\data\\2026-10-15-11-35-18\\.mobai-scratch\\audit-tool\\img\\air-fryer-wontons__s2.jpg",
+          "image_status": "ok",
+          "download_error": ""
+        },
+        {
+          "step_number": 3,
+          "instruction": "Rest 2 minutes and serve. 静置 2 分钟即可上桌。",
+          "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-wontons/s3.jpg",
+          "derived_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/air-fryer-wontons/s3.jpg",
+          "image_local_path": "E:\\data\\2026-10-15-11-35-18\\.mobai-scratch\\audit-tool\\img\\air-fryer-wontons__s3.jpg",
+          "image_status": "ok",
+          "download_error": ""
+        }
+      ]
+    },
+    {
+      "slug": "almond-paste",
+      "title": "Almond Paste",
+      "steps": [
+        {
+          "step_number": 1,
+          "instruction": "Soak southern almonds and rice separately for 2 hours, then blend them together into a fine slurry.",
+          "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/almond-paste/s1.jpg",
+          "derived_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/almond-paste/s1.jpg",
+          "image_local_path": "E:\\data\\2026-10-15-11-35-18\\.mobai-scratch\\audit-tool\\img\\almond-paste__s1.jpg",
+          "image_status": "ok",
+          "download_error": ""
+        },
+        {
+          "step_number": 2,
+          "instruction": "Strain the rice slurry and pour it into the pot.",
+          "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/almond-paste/s2.jpg",
+          "derived_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/almond-paste/s2.jpg",
+          "image_local_path": "E:\\data\\2026-10-15-11-35-18\\.mobai-scratch\\audit-tool\\img\\almond-paste__s2.jpg",
+          "image_status": "ok",
+          "download_error": ""
+        },
+        {
+          "step_number": 3,
+          "instruction": "Cook over low heat, stirring constantly, until thick. Add rock sugar and cook until dissolved.",
+          "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/almond-paste/s3.jpg",
+          "derived_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/almond-paste/s3.jpg",
+          "image_local_path": "E:\\data\\2026-10-15-11-35-18\\.mobai-scratch\\audit-tool\\img\\almond-paste__s3.jpg",
+          "image_status": "ok",
+          "download_error": ""
+        }
+      ]
+    },
+    {
+      "slug": "anhui-rock-fern-chicken-stew",
+      "title": "Anhui Rock Fern & Chicken Stew",
+      "steps": [
+        {
+          "step_number": 1,
+          "instruction": "Soak 30g of dried rock ear mushrooms in warm water for 2 hours, rinsing repeatedly to remove mud and sand; cut chicken into large pieces and soak in cold water for 20 minutes to remove blood water.",
+          "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/anhui-rock-fern-chicken-stew/s1.jpg",
+          "derived_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/anhui-rock-fern-chicken-stew/s1.jpg",
+          "image_local_path": "E:\\data\\2026-10-15-11-35-18\\.mobai-scratch\\audit-tool\\img\\anhui-rock-fern-chicken-stew__s1.jpg",
+          "image_status": "ok",
+          "download_error": ""
+        },
+        {
+          "step_number": 2,
+          "instruction": "Place chicken pieces in a pot of cold water, add 20ml of cooking wine and ginger slices, bring to a boil, cook for 5 minutes, skim off the foam, and remove.",
+          "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/anhui-rock-fern-chicken-stew/s2.jpg",
+          "derived_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/anhui-rock-fern-chicken-stew/s2.jpg",
+          "image_local_path": "E:\\data\\2026-10-15-11-35-18\\.mobai-scratch\\audit-tool\\img\\anhui-rock-fern-chicken-stew__s2.jpg",
+          "image_status": "ok",
+          "download_error": ""
+        },
+        {
+          "step_number": 3,
+          "instruction": "Add 2000ml of clean water to a clay pot, add chicken pieces, rock ear mushrooms, shiitake mushrooms, and dried bamboo shoots, bring to a boil over high heat, then reduce to low heat and simmer for 60 minutes.",
+          "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/anhui-rock-fern-chicken-stew/s3.jpg",
+          "derived_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/anhui-rock-fern-chicken-stew/s3.jpg",
+          "image_local_path": "E:\\data\\2026-10-15-11-35-18\\.mobai-scratch\\audit-tool\\img\\anhui-rock-fern-chicken-stew__s3.jpg",
+          "image_status": "ok",
+          "download_error": ""
+        },
+        {
+          "step_number": 4,
+          "instruction": "Add 4g of salt to season.",
+          "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/anhui-rock-fern-chicken-stew/s4.jpg",
+          "derived_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/anhui-rock-fern-chicken-stew/s4.jpg",
+          "image_local_path": "E:\\data\\2026-10-15-11-35-18\\.mobai-scratch\\audit-tool\\img\\anhui-rock-fern-chicken-stew__s4.jpg",
+          "image_status": "ok",
+          "download_error": ""
+        },
+        {
+          "step_number": 5,
+          "instruction": "Sprinkle with 15g of chopped scallions; serve with the soup and ingredients.",
+          "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/anhui-rock-fern-chicken-stew/s5.jpg",
+          "derived_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/anhui-rock-fern-chicken-stew/s5.jpg",
+          "image_local_path": "E:\\data\\2026-10-15-11-35-18\\.mobai-scratch\\audit-tool\\img\\anhui-rock-fern-chicken-stew__s5.jpg",
+          "image_status": "ok",
+          "download_error": ""
+        }
+      ]
+    },
+    {
+      "slug": "anhui-style-stuffed-duck-feet",
+      "title": "Anhui-Style Stuffed Duck Feet",
+      "steps": [
+        {
+          "step_number": 1,
+          "instruction": "Trim the nails from 8 duck web feet and blanch in cold water for 5 minutes. Wash 100g of duck intestines twice with salt.",
+          "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/anhui-style-stuffed-duck-feet/s1.jpg",
+          "derived_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/anhui-style-stuffed-duck-feet/s1.jpg",
+          "image_local_path": "E:\\data\\2026-10-15-11-35-18\\.mobai-scratch\\audit-tool\\img\\anhui-style-stuffed-duck-feet__s1.jpg",
+          "image_status": "ok",
+          "download_error": ""
+        },
+        {
+          "step_number": 2,
+          "instruction": "Cut pork belly, 30g of dried bamboo shoots, and 30g of ham into thin strips.",
+          "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/anhui-style-stuffed-duck-feet/s2.jpg",
+          "derived_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/anhui-style-stuffed-duck-feet/s2.jpg",
+          "image_local_path": "E:\\data\\2026-10-15-11-35-18\\.mobai-scratch\\audit-tool\\img\\anhui-style-stuffed-duck-feet__s2.jpg",
+          "image_status": "ok",
+          "download_error": ""
+        },
+        {
+          "step_number": 3,
+          "instruction": "Stuff the palm of each of the 8 duck web feet with strips of pork, 30g of dried bamboo shoots, and 30g of ham. Tightly wrap each duck foot bundle with 100g of duck intestines. This is the method for making 'Duck Feet Packages'.",
+          "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/anhui-style-stuffed-duck-feet/s3.jpg",
+          "derived_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/anhui-style-stuffed-duck-feet/s3.jpg",
+          "image_local_path": "E:\\data\\2026-10-15-11-35-18\\.mobai-scratch\\audit-tool\\img\\anhui-style-stuffed-duck-feet__s3.jpg",
+          "image_status": "ok",
+          "download_error": ""
+        },
+        {
+          "step_number": 4,
+          "instruction": "Add ginger, 2 star anise, and seasonings to a pot. Add water and bring to a boil.",
+          "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/anhui-style-stuffed-duck-feet/s4.jpg",
+          "derived_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/anhui-style-stuffed-duck-feet/s4.jpg",
+          "image_local_path": "E:\\data\\2026-10-15-11-35-18\\.mobai-scratch\\audit-tool\\img\\anhui-style-stuffed-duck-feet__s4.jpg",
+          "image_status": "ok",
+          "download_error": ""
+        },
+        {
+          "step_number": 5,
+          "instruction": "Add the duck feet packages to the pot and braise on low heat for 60 minutes. Turn off the heat and let soak for 30 minutes. Remove and drizzle with the braising sauce.",
+          "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/anhui-style-stuffed-duck-feet/s5.jpg",
+          "derived_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/anhui-style-stuffed-duck-feet/s5.jpg",
+          "image_local_path": "E:\\data\\2026-10-15-11-35-18\\.mobai-scratch\\audit-tool\\img\\anhui-style-stuffed-duck-feet__s5.jpg",
+          "image_status": "ok",
+          "download_error": ""
+        }
+      ]
+    }
+  ]
+}

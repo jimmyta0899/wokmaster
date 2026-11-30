@@ -1,3 +1,16 @@
+## 当前状态（更新于 2026-11-30 09:35：INBOX v38 任务二——查图工具人第一批 20 道已完成，继续往下跑）
+
+### 任务二：查图工具人（与首帧分开汇报）
+
+- **工具人/工具**：已委派独立子任务 `image-audit-tool`，搭建可复用自动核对流水线 `archive/round4/image-audit/audit_pipeline.py`（参数 `--offset --limit`，按 `status=published` + `slug.asc` 顺序分批跑完全部 1217 道）。数据走 Supabase PostgREST 匿名只读（management token 已 401 失效），图片下载到 scratch 后**逐张调用视觉能力实际看图**，不根据步骤文字猜图内容。
+- **校准标准**：用 Muse 给的两个已知例子实际看图校准，均判「不符合」：库内 `braised-large-shrimp`（红烧大虾）第 2 步，文字是下锅煎虾出红油，图是纸巾上的虾须碎屑；`garlic-pork-ribs`（蒜香排骨）第 4 步，文字是炒蒜末回锅翻匀，图是排骨在水中沸煮。校准图已随归档入库：`archive/img/round4/audit/braised-large-shrimp__s2.jpg`、`archive/img/round4/audit/garlic-pork-ribs__s4.jpg`。判定规则见 `archive/round4/image-audit/calibration.md`。
+- **第一批 20 道（slug 升序，abalone-rice → anhui-style-stuffed-duck-feet）**：共 73 张步骤图，实际查看 73 张、下载失败 0 张；**不符合 34 张**，看不到图/看不清 0 张。完整逐条表（菜名 / 步骤号 / 步骤文字 / 图上实际内容 / 是否符合 / 图片链接证据）见 `archive/2026-11-30_0935-image-audit-first20.md`；工作表 `archive/round4/image-audit/worksheet_0.json`。
+- **典型不符**：`abalone-rice` 第 2 步文字要求蒸饭后压入碗中，图却是切花刀生鲍鱼、没有米饭；`air-fryer-general-tso` 第 1/2 步文字是预热和炸至金黄，图却是淀粉水与生裹粉肉片；`anhui-style-stuffed-duck-feet` 第 2/3 步文字是切肉丝/笋丝/火腿丝并填鸭脚，图却是砂锅鸭脚汤和沸腾锅。
+- **进度**：已完成 20/1217 道，剩余 **1197 道**待按同口径顺序继续；不抽查、不跳号。后续批次结果继续写入 STATUS 与 archive，由 Muse 裁决是否修正菜谱数据。
+- 首帧任务见上一条 STATUS（未达标、未部署，等 Muse 裁决）。两件事互不混报。
+
+---
+
 ## 当前状态（更新于 2026-11-30 09:25：INBOX v38——首帧诊断完成未达标、不部署；查图工具人已委派，第一批 20 道核对中）
 
 ### 任务一：首帧（v37 继续有效）
