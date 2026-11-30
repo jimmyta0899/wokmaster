@@ -1,0 +1,651 @@
+{
+  "total": 103,
+  "counts": {
+    "不符合": 61,
+    "存疑": 13,
+    "符合": 19,
+    "图片缺失": 10
+  },
+  "dishes": [
+    "京味酥鱼",
+    "凉拌苦菊",
+    "门钉肉饼",
+    "北京豆汁儿",
+    "烧羊肉",
+    "坛子肉",
+    "灌肠",
+    "八宝酱菜",
+    "炒合菜",
+    "抓炒大虾",
+    "抓炒鱼片",
+    "抓炒里脊",
+    "糖油饼",
+    "番茄鸡蛋面",
+    "碧螺虾仁",
+    "冰粉",
+    "肉汁饼干",
+    "乌鱼蛋汤",
+    "芝麻糊",
+    "水煮西兰花"
+  ],
+  "rows": [
+    {
+      "dish": "京味酥鱼",
+      "step": 1,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/beijing-crispy-fish/s1.jpg"
+    },
+    {
+      "dish": "京味酥鱼",
+      "step": 2,
+      "verdict": "不符合",
+      "url": ".../beijing-crispy-fish/s2.jpg"
+    },
+    {
+      "dish": "京味酥鱼",
+      "step": 3,
+      "verdict": "存疑",
+      "url": ".../beijing-crispy-fish/s3.jpg"
+    },
+    {
+      "dish": "京味酥鱼",
+      "step": 4,
+      "verdict": "存疑",
+      "url": ".../beijing-crispy-fish/s4.jpg"
+    },
+    {
+      "dish": "京味酥鱼",
+      "step": 5,
+      "verdict": "符合",
+      "url": ".../beijing-crispy-fish/s5.jpg"
+    },
+    {
+      "dish": "凉拌苦菊",
+      "step": 1,
+      "verdict": "存疑",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/beijing-curry-endive-salad/s1.jpg"
+    },
+    {
+      "dish": "凉拌苦菊",
+      "step": 2,
+      "verdict": "不符合",
+      "url": ".../beijing-curry-endive-salad/s2.jpg"
+    },
+    {
+      "dish": "凉拌苦菊",
+      "step": 3,
+      "verdict": "符合",
+      "url": ".../beijing-curry-endive-salad/s3.jpg"
+    },
+    {
+      "dish": "凉拌苦菊",
+      "step": 4,
+      "verdict": "符合",
+      "url": ".../beijing-curry-endive-salad/s4.jpg"
+    },
+    {
+      "dish": "门钉肉饼",
+      "step": 1,
+      "verdict": "符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/beijing-door-nail-meat-pies/s1.jpg"
+    },
+    {
+      "dish": "门钉肉饼",
+      "step": 2,
+      "verdict": "不符合",
+      "url": ".../beijing-door-nail-meat-pies/s2.jpg"
+    },
+    {
+      "dish": "门钉肉饼",
+      "step": 3,
+      "verdict": "不符合",
+      "url": ".../beijing-door-nail-meat-pies/s3.jpg"
+    },
+    {
+      "dish": "门钉肉饼",
+      "step": 4,
+      "verdict": "不符合",
+      "url": ".../beijing-door-nail-meat-pies/s4.jpg"
+    },
+    {
+      "dish": "门钉肉饼",
+      "step": 5,
+      "verdict": "不符合",
+      "url": ".../beijing-door-nail-meat-pies/s5.jpg"
+    },
+    {
+      "dish": "门钉肉饼",
+      "step": 6,
+      "verdict": "不符合",
+      "url": ".../beijing-door-nail-meat-pies/s6.jpg"
+    },
+    {
+      "dish": "门钉肉饼",
+      "step": 7,
+      "verdict": "不符合",
+      "url": ".../beijing-door-nail-meat-pies/s7.jpg"
+    },
+    {
+      "dish": "北京豆汁儿",
+      "step": 1,
+      "verdict": "存疑",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/beijing-fermented-mung-bean-milk/s1.jpg"
+    },
+    {
+      "dish": "北京豆汁儿",
+      "step": 2,
+      "verdict": "不符合",
+      "url": ".../beijing-fermented-mung-bean-milk/s2.jpg"
+    },
+    {
+      "dish": "北京豆汁儿",
+      "step": 3,
+      "verdict": "图片缺失",
+      "url": "—（无 URL）"
+    },
+    {
+      "dish": "烧羊肉",
+      "step": 1,
+      "verdict": "符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/beijing-halal-braised-lamb/s1.jpg"
+    },
+    {
+      "dish": "烧羊肉",
+      "step": 2,
+      "verdict": "符合",
+      "url": ".../beijing-halal-braised-lamb/s2.jpg"
+    },
+    {
+      "dish": "烧羊肉",
+      "step": 3,
+      "verdict": "符合",
+      "url": ".../beijing-halal-braised-lamb/s3.jpg"
+    },
+    {
+      "dish": "烧羊肉",
+      "step": 4,
+      "verdict": "不符合",
+      "url": ".../beijing-halal-braised-lamb/s4.jpg"
+    },
+    {
+      "dish": "烧羊肉",
+      "step": 5,
+      "verdict": "不符合",
+      "url": ".../beijing-halal-braised-lamb/s5.jpg"
+    },
+    {
+      "dish": "烧羊肉",
+      "step": 6,
+      "verdict": "不符合",
+      "url": ".../beijing-halal-braised-lamb/s6.jpg"
+    },
+    {
+      "dish": "烧羊肉",
+      "step": 7,
+      "verdict": "不符合",
+      "url": ".../beijing-halal-braised-lamb/s7.jpg"
+    },
+    {
+      "dish": "坛子肉",
+      "step": 1,
+      "verdict": "存疑",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/beijing-jar-braised-pork/s1.jpg"
+    },
+    {
+      "dish": "坛子肉",
+      "step": 2,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/beijing-jar-braised-pork/s2.jpg"
+    },
+    {
+      "dish": "坛子肉",
+      "step": 3,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/beijing-jar-braised-pork/s3.jpg"
+    },
+    {
+      "dish": "坛子肉",
+      "step": 4,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/beijing-jar-braised-pork/s4.jpg"
+    },
+    {
+      "dish": "坛子肉",
+      "step": 5,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/beijing-jar-braised-pork/s5.jpg"
+    },
+    {
+      "dish": "坛子肉",
+      "step": 6,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/beijing-jar-braised-pork/s6.jpg"
+    },
+    {
+      "dish": "灌肠",
+      "step": 1,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/beijing-meat-pie-guanchang/s1.jpg"
+    },
+    {
+      "dish": "灌肠",
+      "step": 2,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/beijing-meat-pie-guanchang/s2.jpg"
+    },
+    {
+      "dish": "灌肠",
+      "step": 3,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/beijing-meat-pie-guanchang/s3.jpg"
+    },
+    {
+      "dish": "灌肠",
+      "step": 4,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/beijing-meat-pie-guanchang/s4.jpg"
+    },
+    {
+      "dish": "八宝酱菜",
+      "step": 1,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/beijing-mixed-pickled-vegetables/s1.jpg"
+    },
+    {
+      "dish": "八宝酱菜",
+      "step": 2,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/beijing-mixed-pickled-vegetables/s2.jpg"
+    },
+    {
+      "dish": "八宝酱菜",
+      "step": 3,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/beijing-mixed-pickled-vegetables/s3.jpg"
+    },
+    {
+      "dish": "八宝酱菜",
+      "step": 4,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/beijing-mixed-pickled-vegetables/s4.jpg"
+    },
+    {
+      "dish": "八宝酱菜",
+      "step": 5,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/beijing-mixed-pickled-vegetables/s5.jpg"
+    },
+    {
+      "dish": "炒合菜",
+      "step": 1,
+      "verdict": "存疑",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/beijing-mixed-stir-fry/s1.jpg"
+    },
+    {
+      "dish": "炒合菜",
+      "step": 2,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/beijing-mixed-stir-fry/s2.jpg"
+    },
+    {
+      "dish": "炒合菜",
+      "step": 3,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/beijing-mixed-stir-fry/s3.jpg"
+    },
+    {
+      "dish": "炒合菜",
+      "step": 4,
+      "verdict": "存疑",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/beijing-mixed-stir-fry/s4.jpg"
+    },
+    {
+      "dish": "炒合菜",
+      "step": 5,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/beijing-mixed-stir-fry/s5.jpg"
+    },
+    {
+      "dish": "抓炒大虾",
+      "step": 1,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/beijing-scrambled-prawns/s1.jpg"
+    },
+    {
+      "dish": "抓炒大虾",
+      "step": 2,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/beijing-scrambled-prawns/s2.jpg"
+    },
+    {
+      "dish": "抓炒大虾",
+      "step": 3,
+      "verdict": "图片缺失",
+      "url": "（空）"
+    },
+    {
+      "dish": "抓炒大虾",
+      "step": 4,
+      "verdict": "图片缺失",
+      "url": "（空）"
+    },
+    {
+      "dish": "抓炒大虾",
+      "step": 5,
+      "verdict": "图片缺失",
+      "url": "（空）"
+    },
+    {
+      "dish": "抓炒鱼片",
+      "step": 1,
+      "verdict": "符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/beijing-style-sweet-sour-fish-fillet/s1.jpg"
+    },
+    {
+      "dish": "抓炒鱼片",
+      "step": 2,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/beijing-style-sweet-sour-fish-fillet/s2.jpg"
+    },
+    {
+      "dish": "抓炒鱼片",
+      "step": 3,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/beijing-style-sweet-sour-fish-fillet/s3.jpg"
+    },
+    {
+      "dish": "抓炒鱼片",
+      "step": 4,
+      "verdict": "符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/beijing-style-sweet-sour-fish-fillet/s4.jpg"
+    },
+    {
+      "dish": "抓炒鱼片",
+      "step": 5,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/beijing-style-sweet-sour-fish-fillet/s5.jpg"
+    },
+    {
+      "dish": "抓炒鱼片",
+      "step": 6,
+      "verdict": "符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/beijing-style-sweet-sour-fish-fillet/s6.jpg"
+    },
+    {
+      "dish": "抓炒里脊",
+      "step": 1,
+      "verdict": "符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/beijing-style-sweet-sour-pork-loin/s1.jpg"
+    },
+    {
+      "dish": "抓炒里脊",
+      "step": 2,
+      "verdict": "存疑",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/beijing-style-sweet-sour-pork-loin/s2.jpg"
+    },
+    {
+      "dish": "抓炒里脊",
+      "step": 3,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/beijing-style-sweet-sour-pork-loin/s3.jpg"
+    },
+    {
+      "dish": "抓炒里脊",
+      "step": 4,
+      "verdict": "符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/beijing-style-sweet-sour-pork-loin/s4.jpg"
+    },
+    {
+      "dish": "抓炒里脊",
+      "step": 5,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/beijing-style-sweet-sour-pork-loin/s5.jpg"
+    },
+    {
+      "dish": "抓炒里脊",
+      "step": 6,
+      "verdict": "符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/beijing-style-sweet-sour-pork-loin/s6.jpg"
+    },
+    {
+      "dish": "糖油饼",
+      "step": 1,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/beijing-sugar-fried-pancake/s1.jpg"
+    },
+    {
+      "dish": "糖油饼",
+      "step": 2,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/beijing-sugar-fried-pancake/s2.jpg"
+    },
+    {
+      "dish": "糖油饼",
+      "step": 3,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/beijing-sugar-fried-pancake/s3.jpg"
+    },
+    {
+      "dish": "糖油饼",
+      "step": 4,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/beijing-sugar-fried-pancake/s4.jpg"
+    },
+    {
+      "dish": "番茄鸡蛋面",
+      "step": 1,
+      "verdict": "符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/beijing-tomato-egg-noodles/s1.jpg"
+    },
+    {
+      "dish": "番茄鸡蛋面",
+      "step": 2,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/beijing-tomato-egg-noodles/s2.jpg"
+    },
+    {
+      "dish": "番茄鸡蛋面",
+      "step": 3,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/beijing-tomato-egg-noodles/s3.jpg"
+    },
+    {
+      "dish": "番茄鸡蛋面",
+      "step": 4,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/beijing-tomato-egg-noodles/s4.jpg"
+    },
+    {
+      "dish": "番茄鸡蛋面",
+      "step": 5,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/beijing-tomato-egg-noodles/s5.jpg"
+    },
+    {
+      "dish": "碧螺虾仁",
+      "step": 1,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/biluochun-tea-infused-shrimp/s1.jpg"
+    },
+    {
+      "dish": "碧螺虾仁",
+      "step": 2,
+      "verdict": "存疑",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/biluochun-tea-infused-shrimp/s2.jpg"
+    },
+    {
+      "dish": "碧螺虾仁",
+      "step": 3,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/biluochun-tea-infused-shrimp/s3.jpg"
+    },
+    {
+      "dish": "碧螺虾仁",
+      "step": 4,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/biluochun-tea-infused-shrimp/s4.jpg"
+    },
+    {
+      "dish": "碧螺虾仁",
+      "step": 5,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/biluochun-tea-infused-shrimp/s5.jpg"
+    },
+    {
+      "dish": "碧螺虾仁",
+      "step": 6,
+      "verdict": "符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/biluochun-tea-infused-shrimp/s6.jpg"
+    },
+    {
+      "dish": "冰粉",
+      "step": 1,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/bingfen/s1.jpg"
+    },
+    {
+      "dish": "冰粉",
+      "step": 2,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/bingfen/s2.jpg"
+    },
+    {
+      "dish": "冰粉",
+      "step": 3,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/bingfen/s3.jpg"
+    },
+    {
+      "dish": "冰粉",
+      "step": 4,
+      "verdict": "存疑",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/bingfen/s4.jpg"
+    },
+    {
+      "dish": "肉汁饼干",
+      "step": 1,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/biscuits-and-gravy/s1.jpg"
+    },
+    {
+      "dish": "肉汁饼干",
+      "step": 2,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/biscuits-and-gravy/s2.jpg"
+    },
+    {
+      "dish": "肉汁饼干",
+      "step": 3,
+      "verdict": "符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/biscuits-and-gravy/s3.jpg"
+    },
+    {
+      "dish": "乌鱼蛋汤",
+      "step": 1,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/black-cuttlefish-roe-soup/s1.jpg"
+    },
+    {
+      "dish": "乌鱼蛋汤",
+      "step": 2,
+      "verdict": "图片缺失",
+      "url": "无"
+    },
+    {
+      "dish": "乌鱼蛋汤",
+      "step": 3,
+      "verdict": "图片缺失",
+      "url": "无"
+    },
+    {
+      "dish": "乌鱼蛋汤",
+      "step": 4,
+      "verdict": "图片缺失",
+      "url": "无"
+    },
+    {
+      "dish": "乌鱼蛋汤",
+      "step": 5,
+      "verdict": "图片缺失",
+      "url": "无"
+    },
+    {
+      "dish": "乌鱼蛋汤",
+      "step": 6,
+      "verdict": "图片缺失",
+      "url": "无"
+    },
+    {
+      "dish": "乌鱼蛋汤",
+      "step": 7,
+      "verdict": "图片缺失",
+      "url": "无"
+    },
+    {
+      "dish": "芝麻糊",
+      "step": 1,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/black-sesame-sweet-porridge/s1.jpg"
+    },
+    {
+      "dish": "芝麻糊",
+      "step": 2,
+      "verdict": "存疑",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/black-sesame-sweet-porridge/s2.jpg"
+    },
+    {
+      "dish": "芝麻糊",
+      "step": 3,
+      "verdict": "存疑",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/black-sesame-sweet-porridge/s3.jpg"
+    },
+    {
+      "dish": "芝麻糊",
+      "step": 4,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/black-sesame-sweet-porridge/s4.jpg"
+    },
+    {
+      "dish": "芝麻糊",
+      "step": 5,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/black-sesame-sweet-porridge/s5.jpg"
+    },
+    {
+      "dish": "芝麻糊",
+      "step": 6,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/black-sesame-sweet-porridge/s6.jpg"
+    },
+    {
+      "dish": "水煮西兰花",
+      "step": 1,
+      "verdict": "符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/blanched-broccoli-garlic/s1.jpg"
+    },
+    {
+      "dish": "水煮西兰花",
+      "step": 2,
+      "verdict": "符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/blanched-broccoli-garlic/s2.jpg"
+    },
+    {
+      "dish": "水煮西兰花",
+      "step": 3,
+      "verdict": "符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/blanched-broccoli-garlic/s3.jpg"
+    },
+    {
+      "dish": "水煮西兰花",
+      "step": 4,
+      "verdict": "不符合",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/blanched-broccoli-garlic/s4.jpg"
+    },
+    {
+      "dish": "水煮西兰花",
+      "step": 5,
+      "verdict": "存疑",
+      "url": "https://jimmyta0899.github.io/wokmaster-steps/steps/blanched-broccoli-garlic/s5.jpg"
+    }
+  ]
+}
