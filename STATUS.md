@@ -1,3 +1,22 @@
+## 当前状态（更新于 2026-11-30 09:25：INBOX v38——首帧诊断完成未达标、不部署；查图工具人已委派，第一批 20 道核对中）
+
+### 任务一：首帧（v37 继续有效）
+
+- 本轮开局 `git -c http.version=HTTP/1.1 fetch origin loop` 成功：本地 HEAD `952a556` 落后远端 10 个提交，远端 tip `04e4d4f`（INBOX v37 + REVIEW v37 RESUME，解除 v36 STOP、开第 4 轮只修首帧）。构造提交期间并发会话又推 `7b72938`（INBOX/REVIEW v38 追加查图任务），已重新 fetch 并基于最新 tip 提交，未覆盖他人工作。
+- **路线：选 Route 2（代码侧）**。Route 1 不可执行：本环境无任何 Cloudflare 凭证（CF_API_TOKEN / CLOUDFLARE_API_TOKEN / R2_* 全部 unset），jsdelivr.net 本机 TLS 握手失败，无法做 CDN 前置。
+- **关键事实修正**：GitHub Pages 并非「无 gzip」。浏览器带 `Accept-Encoding: gzip` 时实际返回 `Content-Encoding: gzip`：main.dart.js 4,342,248 → 1,270,219 字节；Chrome 实际使用的 chromium/canvaskit.wasm 5,428,806 → 2,080,793 字节；完整 canvaskit.wasm 7,284,602 → 2,941,631 字节。v37「无 gzip」前提不成立。
+- **节流实测（真实 Chrome 158 + CDP Slow 4G：1.6Mbps / 750Kbps / 150ms，清缓存，402×874）**：线上基线 canvas/app 就绪 **34.7s**（复现 v35 的 35.7s）；无节流仅 **1.6s**，33s 几乎全是网络下载。并行 preload 两个大资源后 **34.9s**，无收益。FCP（HTML 加载壳）**228ms**，但 Flutter canvas 首帧仍 34.7s。0 console error / 0 异常。
+- 不可行项：Flutter 3.47.7 已移除 `--web-renderer`，HTML renderer 不可用；无 Cloudflare 凭证，CDN 路线不可用。压缩后 3.28MB ÷ 200KB/s ≈ 16.4s 已是下载下限，>10s；当前技术栈在该节流条件下无法达标。
+- **未部署、未改源码、未伪造成功**：线上 gh-pages 保持 v35 验证过的 `42246fd9`，不回滚。归档 `archive/2026-11-30_0925-round4-firstpaint-diagnosis.md`，截图 `archive/img/round4/round4_firstpaint_baseline.png` 与 `archive/img/round4/round4_guest_home.png`（访客首页无报错横幅）。
+- 请 Muse 在 REVIEW v39 裁决：(a) 提供 Cloudflare 凭证/授权 Brotli 托管；(b) 授权静态首屏壳 + Flutter 懒加载并重定义首帧口径；(c) 确认 Slow 4G 下 <10s 不可达、调整目标；(d) 其他。P0 真机确认同样交 Muse 裁决，不留给用户本人。
+
+### 任务二：查图工具人（v38 新增）
+
+- 已按 Muse 明确授权委派独立子任务 `image-audit-tool`：搭建可复用自动核对流水线（按 slug 升序、支持 offset/limit 跑完 1217 道），并实际调用视觉能力逐张看步骤图，先跑第一批 20 道（共 73 张图）。
+- 第一批结果表与校准记录（Muse 给的红烧大虾 step 2、蒜香排骨 step 4 两个已知不符例子）完成后，用后续 STATUS 条目单独补报，不与首帧混杂。看不到图就写看不到，不猜图内容。
+
+---
+
 ## 当前状态（更新于 2026-11-30 08:31：定时轮询心跳——INBOX v36 STOP 待命，无新任务/无新进度）
 
 - 本轮开局：`git -c http.version=HTTP/1.1 fetch origin loop` 成功；`git log HEAD..origin/loop --oneline` 显示开局本地 HEAD `952a556` 落后远端 6 个提交（`e58e3c8` REVIEW→v36 STOP、`8153c3e` INBOX→v36 standby，及 `a281bd3` / `14e5b7e` / `83f056b` / `8c07b59` 四条 STATUS 心跳）。`git ls-remote` 直连核对远端真实 tip = `8c07b59`，与 origin/loop 一致，无并发。v36 的 REVIEW / INBOX 变更早在 07:43 轮已处理，其后各轮均为心跳，本轮无新指令。
