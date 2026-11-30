@@ -1,14 +1,15 @@
 {
-  "total": 465,
+  "total": 571,
   "counts": {
-    "存疑": 64,
-    "不符合": 233,
-    "符合": 133,
-    "图片缺失": 35
+    "存疑": 67,
+    "不符合": 285,
+    "符合": 164,
+    "图片缺失": 35,
+    "缺失": 20
   },
-  "bad_total": 233,
-  "remappable": 41,
-  "unrelated": 192,
+  "bad_total": 285,
+  "remappable": 87,
+  "unrelated": 198,
   "remap_plan": {
     "braised-chicken-and-potatoes": [
       {
@@ -208,6 +209,222 @@
       {
         "from_step": 4,
         "true_step": 5
+      }
+    ],
+    "braised-pork-intestine": [
+      {
+        "from_step": 2,
+        "true_step": 1
+      },
+      {
+        "from_step": 3,
+        "true_step": 1
+      },
+      {
+        "from_step": 4,
+        "true_step": 1
+      },
+      {
+        "from_step": 5,
+        "true_step": 1
+      },
+      {
+        "from_step": 6,
+        "true_step": 1
+      },
+      {
+        "from_step": 7,
+        "true_step": 1
+      }
+    ],
+    "braised-pork-intestines": [
+      {
+        "from_step": 2,
+        "true_step": 1
+      },
+      {
+        "from_step": 3,
+        "true_step": 1
+      },
+      {
+        "from_step": 4,
+        "true_step": 2
+      },
+      {
+        "from_step": 5,
+        "true_step": 4
+      },
+      {
+        "from_step": 6,
+        "true_step": 5
+      }
+    ],
+    "braised-pork-preserved-veg": [
+      {
+        "from_step": 1,
+        "true_step": 2
+      },
+      {
+        "from_step": 2,
+        "true_step": 3
+      },
+      {
+        "from_step": 3,
+        "true_step": 3
+      }
+    ],
+    "braised-pork-ribs": [
+      {
+        "from_step": 2,
+        "true_step": 4
+      },
+      {
+        "from_step": 4,
+        "true_step": 5
+      },
+      {
+        "from_step": 5,
+        "true_step": 6
+      }
+    ],
+    "braised-pork-ribs-potatoes": [
+      {
+        "from_step": 1,
+        "true_step": 3
+      },
+      {
+        "from_step": 2,
+        "true_step": 3
+      }
+    ],
+    "braised-pork-rice": [
+      {
+        "from_step": 1,
+        "true_step": 3
+      }
+    ],
+    "braised-pork-stomach-flap": [
+      {
+        "from_step": 4,
+        "true_step": 9
+      }
+    ],
+    "braised-river-eel-brown-sauce": [
+      {
+        "from_step": 3,
+        "true_step": 2
+      },
+      {
+        "from_step": 4,
+        "true_step": 3
+      },
+      {
+        "from_step": 5,
+        "true_step": 3
+      },
+      {
+        "from_step": 6,
+        "true_step": 4
+      }
+    ],
+    "braised-sea-cucumber-with-tendon": [
+      {
+        "from_step": 3,
+        "true_step": 4
+      },
+      {
+        "from_step": 4,
+        "true_step": 1
+      },
+      {
+        "from_step": 5,
+        "true_step": 1
+      }
+    ],
+    "braised-swimming-crab": [
+      {
+        "from_step": 2,
+        "true_step": 3
+      },
+      {
+        "from_step": 3,
+        "true_step": 2
+      }
+    ],
+    "braised-tile-cut-fish": [
+      {
+        "from_step": 5,
+        "true_step": 6
+      }
+    ],
+    "braised-tofu": [
+      {
+        "from_step": 1,
+        "true_step": 4
+      },
+      {
+        "from_step": 2,
+        "true_step": 4
+      },
+      {
+        "from_step": 3,
+        "true_step": 4
+      }
+    ],
+    "braised-winter-melon": [
+      {
+        "from_step": 3,
+        "true_step": 2
+      },
+      {
+        "from_step": 4,
+        "true_step": 3
+      }
+    ],
+    "braised-yellowfin-bream": [
+      {
+        "from_step": 1,
+        "true_step": 1
+      },
+      {
+        "from_step": 2,
+        "true_step": 1
+      },
+      {
+        "from_step": 3,
+        "true_step": 3
+      },
+      {
+        "from_step": 4,
+        "true_step": 4
+      },
+      {
+        "from_step": 5,
+        "true_step": 5
+      },
+      {
+        "from_step": 6,
+        "true_step": 6
+      },
+      {
+        "from_step": 7,
+        "true_step": 7
+      }
+    ],
+    "brown-sugar-glutinous-rice-cakes": [
+      {
+        "from_step": 1,
+        "true_step": 1
+      },
+      {
+        "from_step": 3,
+        "true_step": 1
+      }
+    ],
+    "brown-sugar-steamed-buns": [
+      {
+        "from_step": 1,
+        "true_step": 2
       }
     ]
   },
@@ -4396,6 +4613,960 @@
       "true_step": null,
       "url": "—",
       "src": "report5_4.md"
+    },
+    {
+      "dish": "蚝豉焖五花肉",
+      "slug": "braised-pork-dried-oysters",
+      "step": 1,
+      "verdict": "缺失",
+      "true_step": null,
+      "url": "—",
+      "src": "report6_1.md"
+    },
+    {
+      "dish": "蚝豉焖五花肉",
+      "slug": "braised-pork-dried-oysters",
+      "step": 2,
+      "verdict": "缺失",
+      "true_step": null,
+      "url": "—",
+      "src": "report6_1.md"
+    },
+    {
+      "dish": "蚝豉焖五花肉",
+      "slug": "braised-pork-dried-oysters",
+      "step": 3,
+      "verdict": "缺失",
+      "true_step": null,
+      "url": "—",
+      "src": "report6_1.md"
+    },
+    {
+      "dish": "蚝豉焖五花肉",
+      "slug": "braised-pork-dried-oysters",
+      "step": 4,
+      "verdict": "缺失",
+      "true_step": null,
+      "url": "—",
+      "src": "report6_1.md"
+    },
+    {
+      "dish": "蛏干烧肉",
+      "slug": "braised-pork-dried-razor-clams",
+      "step": 1,
+      "verdict": "缺失",
+      "true_step": null,
+      "url": "—",
+      "src": "report6_1.md"
+    },
+    {
+      "dish": "蛏干烧肉",
+      "slug": "braised-pork-dried-razor-clams",
+      "step": 2,
+      "verdict": "缺失",
+      "true_step": null,
+      "url": "—",
+      "src": "report6_1.md"
+    },
+    {
+      "dish": "蛏干烧肉",
+      "slug": "braised-pork-dried-razor-clams",
+      "step": 3,
+      "verdict": "缺失",
+      "true_step": null,
+      "url": "—",
+      "src": "report6_1.md"
+    },
+    {
+      "dish": "蛏干烧肉",
+      "slug": "braised-pork-dried-razor-clams",
+      "step": 4,
+      "verdict": "缺失",
+      "true_step": null,
+      "url": "—",
+      "src": "report6_1.md"
+    },
+    {
+      "dish": "卤大肠",
+      "slug": "braised-pork-intestine",
+      "step": 1,
+      "verdict": "符合",
+      "true_step": null,
+      "url": "—",
+      "src": "report6_1.md"
+    },
+    {
+      "dish": "卤大肠",
+      "slug": "braised-pork-intestine",
+      "step": 2,
+      "verdict": "不符合",
+      "true_step": 1,
+      "url": "第1步",
+      "src": "report6_1.md"
+    },
+    {
+      "dish": "卤大肠",
+      "slug": "braised-pork-intestine",
+      "step": 3,
+      "verdict": "不符合",
+      "true_step": 1,
+      "url": "第1步",
+      "src": "report6_1.md"
+    },
+    {
+      "dish": "卤大肠",
+      "slug": "braised-pork-intestine",
+      "step": 4,
+      "verdict": "不符合",
+      "true_step": 1,
+      "url": "第1步（去油后的空盆）",
+      "src": "report6_1.md"
+    },
+    {
+      "dish": "卤大肠",
+      "slug": "braised-pork-intestine",
+      "step": 5,
+      "verdict": "不符合",
+      "true_step": 1,
+      "url": "第1步",
+      "src": "report6_1.md"
+    },
+    {
+      "dish": "卤大肠",
+      "slug": "braised-pork-intestine",
+      "step": 6,
+      "verdict": "不符合",
+      "true_step": 1,
+      "url": "第1步",
+      "src": "report6_1.md"
+    },
+    {
+      "dish": "卤大肠",
+      "slug": "braised-pork-intestine",
+      "step": 7,
+      "verdict": "不符合",
+      "true_step": 1,
+      "url": "第1步",
+      "src": "report6_1.md"
+    },
+    {
+      "dish": "九转大肠",
+      "slug": "braised-pork-intestines",
+      "step": 1,
+      "verdict": "符合",
+      "true_step": null,
+      "url": "—",
+      "src": "report6_1.md"
+    },
+    {
+      "dish": "九转大肠",
+      "slug": "braised-pork-intestines",
+      "step": 2,
+      "verdict": "不符合",
+      "true_step": 1,
+      "url": "第1步（备料，未在步骤中出现）",
+      "src": "report6_1.md"
+    },
+    {
+      "dish": "九转大肠",
+      "slug": "braised-pork-intestines",
+      "step": 3,
+      "verdict": "不符合",
+      "true_step": 1,
+      "url": "第1步",
+      "src": "report6_1.md"
+    },
+    {
+      "dish": "九转大肠",
+      "slug": "braised-pork-intestines",
+      "step": 4,
+      "verdict": "不符合",
+      "true_step": 2,
+      "url": "第2步",
+      "src": "report6_1.md"
+    },
+    {
+      "dish": "九转大肠",
+      "slug": "braised-pork-intestines",
+      "step": 5,
+      "verdict": "不符合",
+      "true_step": 4,
+      "url": "第4步",
+      "src": "report6_1.md"
+    },
+    {
+      "dish": "九转大肠",
+      "slug": "braised-pork-intestines",
+      "step": 6,
+      "verdict": "不符合",
+      "true_step": 5,
+      "url": "第5步",
+      "src": "report6_1.md"
+    },
+    {
+      "dish": "干菜焖肉",
+      "slug": "braised-pork-preserved-veg",
+      "step": 1,
+      "verdict": "不符合",
+      "true_step": 2,
+      "url": "第2步",
+      "src": "report6_1.md"
+    },
+    {
+      "dish": "干菜焖肉",
+      "slug": "braised-pork-preserved-veg",
+      "step": 2,
+      "verdict": "不符合",
+      "true_step": 3,
+      "url": "第3步",
+      "src": "report6_1.md"
+    },
+    {
+      "dish": "干菜焖肉",
+      "slug": "braised-pork-preserved-veg",
+      "step": 3,
+      "verdict": "不符合",
+      "true_step": 3,
+      "url": "第3步",
+      "src": "report6_1.md"
+    },
+    {
+      "dish": "干菜焖肉",
+      "slug": "braised-pork-preserved-veg",
+      "step": 4,
+      "verdict": "存疑",
+      "true_step": null,
+      "url": "—",
+      "src": "report6_1.md"
+    },
+    {
+      "dish": "干菜焖肉",
+      "slug": "braised-pork-preserved-veg",
+      "step": 5,
+      "verdict": "符合",
+      "true_step": null,
+      "url": "—",
+      "src": "report6_1.md"
+    },
+    {
+      "dish": "红烧排骨",
+      "slug": "braised-pork-ribs",
+      "step": 1,
+      "verdict": "符合",
+      "true_step": null,
+      "url": "—",
+      "src": "report6_2.md"
+    },
+    {
+      "dish": "红烧排骨",
+      "slug": "braised-pork-ribs",
+      "step": 2,
+      "verdict": "不符合",
+      "true_step": 4,
+      "url": "第4步（下香料）",
+      "src": "report6_2.md"
+    },
+    {
+      "dish": "红烧排骨",
+      "slug": "braised-pork-ribs",
+      "step": 3,
+      "verdict": "符合",
+      "true_step": null,
+      "url": "—",
+      "src": "report6_2.md"
+    },
+    {
+      "dish": "红烧排骨",
+      "slug": "braised-pork-ribs",
+      "step": 4,
+      "verdict": "不符合",
+      "true_step": 5,
+      "url": "第5步（炖煮中，另含配方外剥壳蛋）",
+      "src": "report6_2.md"
+    },
+    {
+      "dish": "红烧排骨",
+      "slug": "braised-pork-ribs",
+      "step": 5,
+      "verdict": "不符合",
+      "true_step": 6,
+      "url": "第6步（收汁成品装盘）",
+      "src": "report6_2.md"
+    },
+    {
+      "dish": "红烧排骨",
+      "slug": "braised-pork-ribs",
+      "step": 6,
+      "verdict": "不符合",
+      "true_step": null,
+      "url": "非本菜（米饭+卤蛋/卤肉，疑为108卤肉饭系列图）",
+      "src": "report6_2.md"
+    },
+    {
+      "dish": "土豆烧排骨",
+      "slug": "braised-pork-ribs-potatoes",
+      "step": 1,
+      "verdict": "不符合",
+      "true_step": 3,
+      "url": "第3步（下姜葱炒香）",
+      "src": "report6_2.md"
+    },
+    {
+      "dish": "土豆烧排骨",
+      "slug": "braised-pork-ribs-potatoes",
+      "step": 2,
+      "verdict": "不符合",
+      "true_step": 3,
+      "url": "第3步（排骨煸炒并上色）",
+      "src": "report6_2.md"
+    },
+    {
+      "dish": "土豆烧排骨",
+      "slug": "braised-pork-ribs-potatoes",
+      "step": 3,
+      "verdict": "符合",
+      "true_step": null,
+      "url": "—",
+      "src": "report6_2.md"
+    },
+    {
+      "dish": "土豆烧排骨",
+      "slug": "braised-pork-ribs-potatoes",
+      "step": 4,
+      "verdict": "存疑",
+      "true_step": 4,
+      "url": "第4步（炖煮中，存疑）",
+      "src": "report6_2.md"
+    },
+    {
+      "dish": "土豆烧排骨",
+      "slug": "braised-pork-ribs-potatoes",
+      "step": 5,
+      "verdict": "符合",
+      "true_step": null,
+      "url": "—",
+      "src": "report6_2.md"
+    },
+    {
+      "dish": "卤肉饭",
+      "slug": "braised-pork-rice",
+      "step": 1,
+      "verdict": "不符合",
+      "true_step": 3,
+      "url": "第3步（下冰糖等调料卤制）",
+      "src": "report6_2.md"
+    },
+    {
+      "dish": "卤肉饭",
+      "slug": "braised-pork-rice",
+      "step": 2,
+      "verdict": "符合",
+      "true_step": null,
+      "url": "—",
+      "src": "report6_2.md"
+    },
+    {
+      "dish": "卤肉饭",
+      "slug": "braised-pork-rice",
+      "step": 3,
+      "verdict": "符合",
+      "true_step": null,
+      "url": "—",
+      "src": "report6_2.md"
+    },
+    {
+      "dish": "卤肉饭",
+      "slug": "braised-pork-rice",
+      "step": 4,
+      "verdict": "符合",
+      "true_step": null,
+      "url": "—",
+      "src": "report6_2.md"
+    },
+    {
+      "dish": "红烧肚裆",
+      "slug": "braised-pork-stomach-flap",
+      "step": 1,
+      "verdict": "符合",
+      "true_step": null,
+      "url": "—",
+      "src": "report6_2.md"
+    },
+    {
+      "dish": "红烧肚裆",
+      "slug": "braised-pork-stomach-flap",
+      "step": 2,
+      "verdict": "符合",
+      "true_step": null,
+      "url": "—",
+      "src": "report6_2.md"
+    },
+    {
+      "dish": "红烧肚裆",
+      "slug": "braised-pork-stomach-flap",
+      "step": 3,
+      "verdict": "符合",
+      "true_step": null,
+      "url": "—",
+      "src": "report6_2.md"
+    },
+    {
+      "dish": "红烧肚裆",
+      "slug": "braised-pork-stomach-flap",
+      "step": 4,
+      "verdict": "不符合",
+      "true_step": 9,
+      "url": "第9步（撒葱花、出锅装盘）",
+      "src": "report6_2.md"
+    },
+    {
+      "dish": "红烧肚裆",
+      "slug": "braised-pork-stomach-flap",
+      "step": 5,
+      "verdict": "缺失",
+      "true_step": null,
+      "url": "—",
+      "src": "report6_2.md"
+    },
+    {
+      "dish": "红烧肚裆",
+      "slug": "braised-pork-stomach-flap",
+      "step": 6,
+      "verdict": "缺失",
+      "true_step": null,
+      "url": "—",
+      "src": "report6_2.md"
+    },
+    {
+      "dish": "红烧肚裆",
+      "slug": "braised-pork-stomach-flap",
+      "step": 7,
+      "verdict": "缺失",
+      "true_step": null,
+      "url": "—",
+      "src": "report6_2.md"
+    },
+    {
+      "dish": "红烧肚裆",
+      "slug": "braised-pork-stomach-flap",
+      "step": 8,
+      "verdict": "缺失",
+      "true_step": null,
+      "url": "—",
+      "src": "report6_2.md"
+    },
+    {
+      "dish": "红烧肚裆",
+      "slug": "braised-pork-stomach-flap",
+      "step": 9,
+      "verdict": "缺失",
+      "true_step": null,
+      "url": "—",
+      "src": "report6_2.md"
+    },
+    {
+      "dish": "菱角烧肉",
+      "slug": "braised-pork-water-chestnuts",
+      "step": 1,
+      "verdict": "符合",
+      "true_step": null,
+      "url": "—",
+      "src": "report6_2.md"
+    },
+    {
+      "dish": "菱角烧肉",
+      "slug": "braised-pork-water-chestnuts",
+      "step": 2,
+      "verdict": "缺失",
+      "true_step": null,
+      "url": "—",
+      "src": "report6_2.md"
+    },
+    {
+      "dish": "菱角烧肉",
+      "slug": "braised-pork-water-chestnuts",
+      "step": 3,
+      "verdict": "缺失",
+      "true_step": null,
+      "url": "—",
+      "src": "report6_2.md"
+    },
+    {
+      "dish": "菱角烧肉",
+      "slug": "braised-pork-water-chestnuts",
+      "step": 4,
+      "verdict": "缺失",
+      "true_step": null,
+      "url": "—",
+      "src": "report6_2.md"
+    },
+    {
+      "dish": "菱角烧肉",
+      "slug": "braised-pork-water-chestnuts",
+      "step": 5,
+      "verdict": "符合",
+      "true_step": null,
+      "url": "—",
+      "src": "report6_2.md"
+    },
+    {
+      "dish": "红烧甩水",
+      "slug": "braised-river-eel-brown-sauce",
+      "step": 1,
+      "verdict": "符合",
+      "true_step": 1,
+      "url": "第1步（仅体现清洗后原状，未体现连刀切条）",
+      "src": "report6_3.md"
+    },
+    {
+      "dish": "红烧甩水",
+      "slug": "braised-river-eel-brown-sauce",
+      "step": 2,
+      "verdict": "不符合",
+      "true_step": null,
+      "url": "非本菜（带编号的刀工图解，非\"抹盐料酒腌制\"现场；切法也不是连刀扇形）",
+      "src": "report6_3.md"
+    },
+    {
+      "dish": "红烧甩水",
+      "slug": "braised-river-eel-brown-sauce",
+      "step": 3,
+      "verdict": "不符合",
+      "true_step": 2,
+      "url": "第2步（生鱼块＋葱姜＋胡椒的腌料状态）",
+      "src": "report6_3.md"
+    },
+    {
+      "dish": "红烧甩水",
+      "slug": "braised-river-eel-brown-sauce",
+      "step": 4,
+      "verdict": "不符合",
+      "true_step": 3,
+      "url": "第3步（下锅煎鱼初期）",
+      "src": "report6_3.md"
+    },
+    {
+      "dish": "红烧甩水",
+      "slug": "braised-river-eel-brown-sauce",
+      "step": 5,
+      "verdict": "不符合",
+      "true_step": 3,
+      "url": "第3步（两面煎至金黄的完成状态）",
+      "src": "report6_3.md"
+    },
+    {
+      "dish": "红烧甩水",
+      "slug": "braised-river-eel-brown-sauce",
+      "step": 6,
+      "verdict": "不符合",
+      "true_step": 4,
+      "url": "第4步（爆香葱姜后放入煎鱼的造型阶段）",
+      "src": "report6_3.md"
+    },
+    {
+      "dish": "红烧甩水",
+      "slug": "braised-river-eel-brown-sauce",
+      "step": 7,
+      "verdict": "符合",
+      "true_step": null,
+      "url": "—",
+      "src": "report6_3.md"
+    },
+    {
+      "dish": "红烧甩水",
+      "slug": "braised-river-eel-brown-sauce",
+      "step": 8,
+      "verdict": "符合",
+      "true_step": null,
+      "url": "—",
+      "src": "report6_3.md"
+    },
+    {
+      "dish": "海参烩蹄筋",
+      "slug": "braised-sea-cucumber-with-tendon",
+      "step": 1,
+      "verdict": "不符合",
+      "true_step": null,
+      "url": "非本菜（绿色葱段/青菜在油锅中翻炒，本菜该步是切海参与蹄筋）",
+      "src": "report6_3.md"
+    },
+    {
+      "dish": "海参烩蹄筋",
+      "slug": "braised-sea-cucumber-with-tendon",
+      "step": 2,
+      "verdict": "不符合",
+      "true_step": null,
+      "url": "非本菜（炒绿叶菜，非焯水海参蹄筋）",
+      "src": "report6_3.md"
+    },
+    {
+      "dish": "海参烩蹄筋",
+      "slug": "braised-sea-cucumber-with-tendon",
+      "step": 3,
+      "verdict": "不符合",
+      "true_step": 4,
+      "url": "第4步（一碗黄色高汤/油，对应\"加高汤300ml\"）",
+      "src": "report6_3.md"
+    },
+    {
+      "dish": "海参烩蹄筋",
+      "slug": "braised-sea-cucumber-with-tendon",
+      "step": 4,
+      "verdict": "不符合",
+      "true_step": 1,
+      "url": "第1步（切好的水发蹄筋原料）",
+      "src": "report6_3.md"
+    },
+    {
+      "dish": "海参烩蹄筋",
+      "slug": "braised-sea-cucumber-with-tendon",
+      "step": 5,
+      "verdict": "不符合",
+      "true_step": 1,
+      "url": "第1步（砧板上的蹄筋切配）",
+      "src": "report6_3.md"
+    },
+    {
+      "dish": "红烧梭子蟹",
+      "slug": "braised-swimming-crab",
+      "step": 1,
+      "verdict": "符合",
+      "true_step": null,
+      "url": "—",
+      "src": "report6_3.md"
+    },
+    {
+      "dish": "红烧梭子蟹",
+      "slug": "braised-swimming-crab",
+      "step": 2,
+      "verdict": "不符合",
+      "true_step": 3,
+      "url": "第3步（爆香用的姜蒜葱配料）",
+      "src": "report6_3.md"
+    },
+    {
+      "dish": "红烧梭子蟹",
+      "slug": "braised-swimming-crab",
+      "step": 3,
+      "verdict": "不符合",
+      "true_step": 2,
+      "url": "第2步（蟹块煎至切口金黄）",
+      "src": "report6_3.md"
+    },
+    {
+      "dish": "红烧梭子蟹",
+      "slug": "braised-swimming-crab",
+      "step": 4,
+      "verdict": "符合",
+      "true_step": null,
+      "url": "—",
+      "src": "report6_3.md"
+    },
+    {
+      "dish": "红烧梭子蟹",
+      "slug": "braised-swimming-crab",
+      "step": 5,
+      "verdict": "符合",
+      "true_step": null,
+      "url": "—",
+      "src": "report6_3.md"
+    },
+    {
+      "dish": "红烧瓦块鱼",
+      "slug": "braised-tile-cut-fish",
+      "step": 1,
+      "verdict": "不符合",
+      "true_step": null,
+      "url": "非本菜（葱姜蒜备料特写，本菜步骤里没有单独备料步）",
+      "src": "report6_3.md"
+    },
+    {
+      "dish": "红烧瓦块鱼",
+      "slug": "braised-tile-cut-fish",
+      "step": 2,
+      "verdict": "符合",
+      "true_step": null,
+      "url": "—",
+      "src": "report6_3.md"
+    },
+    {
+      "dish": "红烧瓦块鱼",
+      "slug": "braised-tile-cut-fish",
+      "step": 3,
+      "verdict": "存疑",
+      "true_step": null,
+      "url": "无法判定（疑为\"热锅下油\"的空锅油面）",
+      "src": "report6_3.md"
+    },
+    {
+      "dish": "红烧瓦块鱼",
+      "slug": "braised-tile-cut-fish",
+      "step": 4,
+      "verdict": "符合",
+      "true_step": null,
+      "url": "—",
+      "src": "report6_3.md"
+    },
+    {
+      "dish": "红烧瓦块鱼",
+      "slug": "braised-tile-cut-fish",
+      "step": 5,
+      "verdict": "不符合",
+      "true_step": 6,
+      "url": "第6步（鱼块下锅在汤汁中炖）",
+      "src": "report6_3.md"
+    },
+    {
+      "dish": "红烧瓦块鱼",
+      "slug": "braised-tile-cut-fish",
+      "step": 6,
+      "verdict": "符合",
+      "true_step": null,
+      "url": "—",
+      "src": "report6_3.md"
+    },
+    {
+      "dish": "红烧瓦块鱼",
+      "slug": "braised-tile-cut-fish",
+      "step": 7,
+      "verdict": "符合",
+      "true_step": null,
+      "url": "—",
+      "src": "report6_3.md"
+    },
+    {
+      "dish": "红烧豆腐",
+      "slug": "braised-tofu",
+      "step": 1,
+      "verdict": "不符合",
+      "true_step": 4,
+      "url": "第4步（成品出锅图，且是麻婆/红油风格，非红烧）",
+      "src": "report6_3.md"
+    },
+    {
+      "dish": "红烧豆腐",
+      "slug": "braised-tofu",
+      "step": 2,
+      "verdict": "不符合",
+      "true_step": 4,
+      "url": "第4步（成品图，非煎制）",
+      "src": "report6_3.md"
+    },
+    {
+      "dish": "红烧豆腐",
+      "slug": "braised-tofu",
+      "step": 3,
+      "verdict": "不符合",
+      "true_step": 4,
+      "url": "第4步（成品图）",
+      "src": "report6_3.md"
+    },
+    {
+      "dish": "红烧豆腐",
+      "slug": "braised-tofu",
+      "step": 4,
+      "verdict": "符合",
+      "true_step": null,
+      "url": "—",
+      "src": "report6_3.md"
+    },
+    {
+      "dish": "红烧冬瓜",
+      "slug": "braised-winter-melon",
+      "step": 1,
+      "verdict": "符合",
+      "true_step": null,
+      "url": "—",
+      "src": "report6_4.md"
+    },
+    {
+      "dish": "红烧冬瓜",
+      "slug": "braised-winter-melon",
+      "step": 2,
+      "verdict": "不符合",
+      "true_step": null,
+      "url": "非本菜（切辣椒备料，本菜步骤文字从未出现辣椒）",
+      "src": "report6_4.md"
+    },
+    {
+      "dish": "红烧冬瓜",
+      "slug": "braised-winter-melon",
+      "step": 3,
+      "verdict": "不符合",
+      "true_step": 2,
+      "url": "第2步",
+      "src": "report6_4.md"
+    },
+    {
+      "dish": "红烧冬瓜",
+      "slug": "braised-winter-melon",
+      "step": 4,
+      "verdict": "不符合",
+      "true_step": 3,
+      "url": "第3步",
+      "src": "report6_4.md"
+    },
+    {
+      "dish": "红烧冬瓜",
+      "slug": "braised-winter-melon",
+      "step": 5,
+      "verdict": "符合",
+      "true_step": null,
+      "url": "—",
+      "src": "report6_4.md"
+    },
+    {
+      "dish": "红烧鲴鱼",
+      "slug": "braised-yellowfin-bream",
+      "step": 1,
+      "verdict": "不符合",
+      "true_step": 1,
+      "url": "非本菜（整只甲鱼，位次≈第1步）",
+      "src": "report6_4.md"
+    },
+    {
+      "dish": "红烧鲴鱼",
+      "slug": "braised-yellowfin-bream",
+      "step": 2,
+      "verdict": "不符合",
+      "true_step": 1,
+      "url": "非本菜（甲鱼块+配料备料，位次≈第1步）",
+      "src": "report6_4.md"
+    },
+    {
+      "dish": "红烧鲴鱼",
+      "slug": "braised-yellowfin-bream",
+      "step": 3,
+      "verdict": "不符合",
+      "true_step": 3,
+      "url": "非本菜（爆香腊肉姜蒜，位次≈第3步）",
+      "src": "report6_4.md"
+    },
+    {
+      "dish": "红烧鲴鱼",
+      "slug": "braised-yellowfin-bream",
+      "step": 4,
+      "verdict": "不符合",
+      "true_step": 4,
+      "url": "非本菜（甲鱼块下锅，位次≈第4步）",
+      "src": "report6_4.md"
+    },
+    {
+      "dish": "红烧鲴鱼",
+      "slug": "braised-yellowfin-bream",
+      "step": 5,
+      "verdict": "不符合",
+      "true_step": 5,
+      "url": "非本菜（加洋葱，位次≈第5步）",
+      "src": "report6_4.md"
+    },
+    {
+      "dish": "红烧鲴鱼",
+      "slug": "braised-yellowfin-bream",
+      "step": 6,
+      "verdict": "不符合",
+      "true_step": 6,
+      "url": "非本菜（撒糖加葱，位次≈第6步）",
+      "src": "report6_4.md"
+    },
+    {
+      "dish": "红烧鲴鱼",
+      "slug": "braised-yellowfin-bream",
+      "step": 7,
+      "verdict": "不符合",
+      "true_step": 7,
+      "url": "非本菜（成品甲鱼，位次≈第7步）",
+      "src": "report6_4.md"
+    },
+    {
+      "dish": "糙米饭",
+      "slug": "brown-rice",
+      "step": 1,
+      "verdict": "缺失",
+      "true_step": null,
+      "url": "—",
+      "src": "report6_4.md"
+    },
+    {
+      "dish": "糙米饭",
+      "slug": "brown-rice",
+      "step": 2,
+      "verdict": "缺失",
+      "true_step": null,
+      "url": "—",
+      "src": "report6_4.md"
+    },
+    {
+      "dish": "糙米饭",
+      "slug": "brown-rice",
+      "step": 3,
+      "verdict": "缺失",
+      "true_step": null,
+      "url": "—",
+      "src": "report6_4.md"
+    },
+    {
+      "dish": "糙米饭",
+      "slug": "brown-rice",
+      "step": 4,
+      "verdict": "缺失",
+      "true_step": null,
+      "url": "—",
+      "src": "report6_4.md"
+    },
+    {
+      "dish": "红糖糍粑",
+      "slug": "brown-sugar-glutinous-rice-cakes",
+      "step": 1,
+      "verdict": "不符合",
+      "true_step": 1,
+      "url": "第1步前（揉团成型，文字无此环节）",
+      "src": "report6_4.md"
+    },
+    {
+      "dish": "红糖糍粑",
+      "slug": "brown-sugar-glutinous-rice-cakes",
+      "step": 2,
+      "verdict": "符合",
+      "true_step": null,
+      "url": "—",
+      "src": "report6_4.md"
+    },
+    {
+      "dish": "红糖糍粑",
+      "slug": "brown-sugar-glutinous-rice-cakes",
+      "step": 3,
+      "verdict": "不符合",
+      "true_step": 1,
+      "url": "第1步",
+      "src": "report6_4.md"
+    },
+    {
+      "dish": "红糖馒头",
+      "slug": "brown-sugar-steamed-buns",
+      "step": 1,
+      "verdict": "不符合",
+      "true_step": 2,
+      "url": "第2步",
+      "src": "report6_4.md"
+    },
+    {
+      "dish": "红糖馒头",
+      "slug": "brown-sugar-steamed-buns",
+      "step": 2,
+      "verdict": "符合",
+      "true_step": null,
+      "url": "—",
+      "src": "report6_4.md"
+    },
+    {
+      "dish": "红糖馒头",
+      "slug": "brown-sugar-steamed-buns",
+      "step": 3,
+      "verdict": "符合",
+      "true_step": null,
+      "url": "—",
+      "src": "report6_4.md"
     }
   ]
 }
