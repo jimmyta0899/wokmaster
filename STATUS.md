@@ -1,3 +1,12 @@
+## 当前状态（更新于 2026-11-30 08:31：定时轮询心跳——INBOX v36 STOP 待命，无新任务/无新进度）
+
+- 本轮开局：`git -c http.version=HTTP/1.1 fetch origin loop` 成功；`git log HEAD..origin/loop --oneline` 显示开局本地 HEAD `952a556` 落后远端 6 个提交（`e58e3c8` REVIEW→v36 STOP、`8153c3e` INBOX→v36 standby，及 `a281bd3` / `14e5b7e` / `83f056b` / `8c07b59` 四条 STATUS 心跳）。`git ls-remote` 直连核对远端真实 tip = `8c07b59`，与 origin/loop 一致，无并发。v36 的 REVIEW / INBOX 变更早在 07:43 轮已处理，其后各轮均为心跳，本轮无新指令。
+- **INBOX 仍为 v36（STOP 待命），与上一轮（08:27）一致**。REVIEW v36 结论不变：返工第 3 轮（上限 3）已用完，首帧 <10s 未通过；访客入口与 recipe_comments 400 已通过，部署 `42246fd9` 保留，不回滚、不重做。
+- 按 v36 严格待命：不开第 4 轮、不修首帧、不部署、不改代码、不做 P1/P2、不修 draft 坏链、不替 Jimmy 做真机确认（P0 step 0）。第 4 轮与后续方向由 Jimmy 决定、经 Muse 下一版 INBOX 传达。
+- 授权口径按 v36：授权只认分支上的 INBOX / REVIEW 及 Jimmy 对 Muse 亲口说的话；不把未经核实的「用户说了」写进 STATUS 作为开第 4 轮或部署的依据。
+- 本轮无新任务、无新进度：未改源码、未重构建、未部署、未改 PLAN / REVIEW / INBOX 内容、未 force push、未碰 token。
+- 仅新增本条 STATUS 心跳与新 archive `archive/2026-11-30_0831-heartbeat-inbox-v36-standby.md`；用临时 index + git plumbing（hash-object / update-index --cacheinfo / write-tree / commit-tree / update-ref）基于远端真实 tip `8c07b59` 提交、非 force push，工作区已有文件未覆盖。等待 Jimmy 的决定（经由 Muse 下一版 INBOX）：(a) 是否授权第 4 轮修首帧；(b) 还是接受当前状态先推进 App Store / 推广；(c) P0 step 0 真机检查何时做。
+
 ## 当前状态（更新于 2026-11-30 08:27：定时轮询心跳——INBOX v36 STOP 待命，无新任务/无新进度）
 
 - 本轮开局：`git -c http.version=HTTP/1.1 fetch origin loop` 成功（未再出现 07:54 / 08:22 轮的 github.com:443 超时）。本地开局 HEAD = `952a556`，`git log HEAD..origin/loop --oneline` 显示 5 个新提交：`e58e3c8`（REVIEW→v36 STOP）、`8153c3e`（INBOX→v36 standby）、`a281bd3` / `14e5b7e` / `83f056b`（三条 STATUS 心跳）；远端真实 tip = `83f056b`。其中 INBOX/REVIEW 升到 v36 的两条已在 07:43 轮处理，随后 3 条均为心跳，无新指令。
