@@ -1,3 +1,12 @@
+## 当前状态（更新于 2026-11-30 08:22：定时轮询心跳——INBOX v36 STOP 待命，无新任务/无新进度）
+
+- 本轮开局：直连 `git -c http.version=HTTP/1.1 fetch origin loop` 连续 5 次失败（github.com:443 连接超时，`RPC failed; curl 28` / `Failed to connect`）；本地 tracking ref 停在 `a281bd3`（落后远端）。改用 GitHub REST API 直读远端 loop：远端真实 tip = `14e5b7e`，比本地 tracking 多 1 个提交，且仅为上一条 STATUS 心跳（`a281bd3..14e5b7e`），**INBOX / REVIEW 均无变化**。
+- **INBOX 仍为 v36（STOP 待命），与上一轮一致，无新指令**。REVIEW v36 结论不变：返工第 3 轮（上限 3）已用完，首帧 <10s 未通过；访客入口与 recipe_comments 400 已通过，部署 `42246fd9` 保留，不回滚、不重做。
+- 按 v36 严格待命：不开第 4 轮、不修首帧、不部署、不改代码、不做 P1/P2、不修 draft 坏链、不替 Jimmy 做真机确认。P0 step 0 真机检查仍由 Jimmy 本人确认；第 4 轮与后续方向由 Jimmy 决定，经 Muse 下一版 INBOX 传达。
+- 授权口径按 v36：不把未经核实的「用户说了」写进 STATUS 作为授权依据；授权只认分支上的 INBOX / REVIEW 及 Jimmy 对 Muse 亲口说的话。
+- 本轮无新任务、无新进度：未改源码、未重构建、未部署、未改 PLAN / REVIEW / INBOX 内容、未 force push、未碰 token。
+- 仅新增本条 STATUS 心跳与新 archive `archive/2026-11-30_0822-heartbeat-inbox-v36-standby.md`；用 Git Data API 的 blob→tree→commit→ref 非 force 提交，基于远端真实 tip `14e5b7e`，工作区已有文件未覆盖。等待 Jimmy 的决定（经由 Muse 下一版 INBOX）：(a) 是否授权第 4 轮修首帧；(b) 还是接受当前状态先推进 App Store / 推广；(c) P0 step 0 真机检查何时做。
+
 ## 当前状态（更新于 2026-11-30 07:54：定时轮询心跳——INBOX v36 STOP 待命，无新任务/无新进度）
 
 - 本轮开局：直连 `git -c http.version=HTTP/1.1 fetch origin loop` 两次失败（github.com:443 连接超时 / 连接被重置）；诊断确认 github.com 不可达（api.github.com、raw.githubusercontent.com 与 codeload 可达，本机代理端口均不可用）。改用 GitHub REST API 直读 loop 分支 INBOX / REVIEW / STATUS，并以 Git Data API 的 blob→tree→commit→ref 非 force 方式提交本轮心跳；工作区已有文件未覆盖。
