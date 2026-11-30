@@ -42,7 +42,7 @@ _flutter.buildConfig = {"engineRevision":"deb287481e3ce9468f3434937ced4240a70539
 
 
 // P2-3: service worker enabled. Flutter 3.47 pins the worker URL with a
-// per-build version ("4128047540" /* Flutter's service worker is deprecated and will be removed in a future Flutter release. */), so a stale SW can no
+// per-build version ("2843540494" /* Flutter's service worker is deprecated and will be removed in a future Flutter release. */), so a stale SW can no
 // longer serve an older main.dart.js against a newer index.html — the version
 // query forces the browser to fetch a fresh worker on each deploy. The old
 // white-screen self-heal block in index.html was removed in the same change;
@@ -50,12 +50,12 @@ _flutter.buildConfig = {"engineRevision":"deb287481e3ce9468f3434937ced4240a70539
 // CanvasKit stays local (see config below) so the app shell never hits gstatic.
 _flutter.loader.load({
   serviceWorkerSettings: {
-    serviceWorkerVersion: "4128047540" /* Flutter's service worker is deprecated and will be removed in a future Flutter release. */
+    serviceWorkerVersion: "2843540494" /* Flutter's service worker is deprecated and will be removed in a future Flutter release. */
   },
   // CanvasKit must be served from the local /canvaskit/ directory.
   // The default gstatic.com CDN is unreachable from mainland China and
   // leaves the app stuck on the loading splash forever.
-  config: { canvasKitBaseUrl: "canvaskit" },
+  config: { canvasKitBaseUrl: "canvaskit", preferWebParagraph: true },
   onEntrypointLoaded: async function (engineInitializer) {
     try {
       const appRunner = await engineInitializer.initializeEngine();
