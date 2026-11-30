@@ -1,0 +1,16 @@
+{
+  "before": [
+    {
+      "slug": "cantonese-braised-beef-brisket",
+      "status": "published"
+    }
+  ],
+  "after": [
+    {
+      "slug": "cantonese-braised-beef-brisket",
+      "status": "archived"
+    }
+  ],
+  "published_before": 1000,
+  "published_after": 1000
+}
