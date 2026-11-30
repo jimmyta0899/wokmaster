@@ -1,3 +1,42 @@
+## 当前状态（更新于 2026-11-30 14:35：INBOX v41 第一轮——**静态壳已上线**（38.69s→24.98s）；**落库被 RLS 挡死，C1–C5 一张未改**；D1 全库指纹去重完成，抓到 5 组整菜共用图）
+
+### 任务一：静态首屏壳（A2）已上线，canvas 24.98s
+
+- **壳改了**：`index.html` 从"logo+转圈"换成 HTML 直出真实内容——品牌行 / 搜索框 / `What are we cooking tonight?` / `TONIGHT'S PICKS` 六张真实菜卡（真菜名、真时长、真菜系、真 hero 缩略图）/ 底部进度条。纯内联 CSS，零外部字体零 JS，Flutter 仍并行 async 加载，首帧到达后壳淡出并移出 DOM。
+- **顺带修掉真缺陷**：原 `index.html` **缺 `<meta name="viewport">`**，移动端按 980px 布局再缩放，壳在手机上会很小。已补。
+- **五版实测**（真实 Chrome + CDP，402×874 mobile，Slow 4G 1.6Mbps/150ms）：基线 3.93MB/**27.37s** → 壳+原尺寸 hero 4.97MB/**28.57s**（壳图抢带宽，反而变慢）→ 壳图换 400px 缩略图 4.24MB/**27.14s** → 剔除 shadcn 自带 Geist/GeistMono 4.07MB/**25.47s** → 加 wasm/JS 预取 **25.13s** → 去预取+壳图提优先级 **24.98s**。线上 `d700fcac`，Pages built 后实测。
+- **壳耗时口径**：这台机器 headless 有 **3.9s 固定首绘基线**（空白页 FCP 3.888s）。同环境空白页 3.888s vs 壳 3.993s，**壳本身只加 105ms**；壳是 LCP 元素且在 `DOMContentLoaded` 之前就绘制，传输体量仅 **3.7KB gzip**、零阻塞资源。要按"<1 秒"字面坐实，得靠真机或去掉 headless 基线。
+- **<20s 的物理边界**：不可压部分 = canvaskit.wasm 2,032KB（最小变体，标准版 7,114KB、skwasm 需 COOP/COEP 头而 GitHub Pages 不支持）+ main.dart.js 1,241KB（Firebase 已 0 命中，全被 tree-shake）+ 字体 525KB（recipe_card 会显示中文菜名，不能直接删）= 3.82MB，实测 162KB/s → **下限约 23.6s**。已试无效：jsDelivr（SSL 失败）、gstatic（国内不可达且只省 500KB）、canvasKitVariant full（更大）、并行 preload（−0.34s）。
+- **请 Muse 择一**：(a) 接受壳<1s + canvas 25s 并改口径；(b) 授权移除中文字体（−436KB≈−2.7s，代价是中文菜名短暂豆腐或关闭中文标注）；(c) 授权 deferred 代码分割（−300~450KB，有白屏回归风险）；(d) 给 Cloudflare 凭证换托管（Brotli+边缘，约 18s）。
+
+### 任务二：C1–C5 **被 RLS 挡死，本轮零写入**
+
+- **凭证全失效**：两个 `sbp_` Management token 均 401；anon key PATCH `recipe_steps` 返回 `200 []`（0 行受影响，静默拒绝）；用 `qa58058715@yochest-test.com` 登录取 `authenticated` JWT 后同样 `200 []`；本机无 service_role、无 Postgres 直连串。**我没有伪造成功，也没绕策略。**
+- **整改单已备好，凭证一到即一键执行**：`c1_backup.json`（61 道 / 230 步原图逐条备份）、`c1_clear.sql`（61 slug 白名单，限 published）、`c1_rollback.sql`（按 step id 秒级回滚）、`c2_missing.json`（66 道 / 295 步缺图登记）。复核确认：C1 的 61 道 230 步**全部有图且同图**；C2 的 66 道 295 步**全部无图**，与 Muse 手上的数一致。
+- **需要**：`service_role` key 或新的 `sbp_` token。没有它 C1–C5 一条都落不了库。
+
+### 任务三 D1：全库指纹去重完成（5,491 步 / 5,214 URL / 5,212 哈希成功）
+
+- **整道菜共用另一道菜的图（精确 md5，5 组）**：`boiled-pork-blood-sausage` ↔ `northeast-pickled-cabbage-pork-blood-sausage`（4 张全同且步号错位 s2↔s3、s3↔s4、s4↔s6）；`halal-beef-hot-pot` ↔ `halal-beef-noodle-soup`（4 张全同）；`steamed-pork-ribs-rice-flour` ↔ `steamed-pork-rice-flour-alt`（2 张）；`lanzhou-halal-beef-noodle` ↔ `lanzhou-hand-pulled-noodles`（1 张）；`xinjiang-big-plate-chicken` ↔ `xinjiang-grand-plate-roast-goose`（1 张）。
+- **跨菜近似重复（dHash ≤6，25 对）**：`chaoshan-beef-balls` s6 / `red-braised-eggplant` s7 / `salt-and-pepper-ribs` s10 三张几乎同一盘炸物（距离 3/5/6）——跨菜串图实证；`cola-chicken-wings` s11 ↔ `cumin-lamb` s12（5）。同菜相邻重复：`cast-iron-stewed-fish` s3≈s4、`yunnan-milk-fan` s3≈s4、`pork-aorta-slices` s5≈s6、`wuhan-beef-rice-skin-rolls` s2≈s3。
+- **脏数据**：库里有两个假 URL `http://test/x1.jpg`、`http://test/x2.jpg`，本身就该清。
+- 机器可读：`archive/round4/image-audit/dup_report.json`、`cross_md5.json`。
+
+### 任务三 D3：第六批 101–120（3/4 已回，6_3 跑批中）
+
+- 6_1（101–105）26 步：符合 3 / 不符 14 / 存疑 1 / 缺失 8；6_2（106–110）29 步：符合 12 / 不符 8 / 存疑 1 / 缺失 8；6_4（116–120）22 步：符合 5 / 不符 13 / 缺失 4。已回 **77 步，不符 35（45.5%）**。
+- **117 红烧鲴鱼 7 张全是"红烧甲鱼"**（生甲鱼整只、爆香腊肉姜蒜、成品甲鱼，左侧竖排水印"江湖烧甲鱼"）→ 整组他菜图，重映射救不了；106 s6"收汁出锅"配白米饭+叉子的卤肉盖浇（疑与 108 串图）且 s4 汤里多出 3 颗配方外剥壳蛋；103 卤大肠 7 张全停在洗肠撕油，s7"淋卤汁"又是第二次搓盐洗肠；101/102 整菜零图、118 糙米饭 4 步全缺且站点 s1–s4 实测 404；水印字幕新增 116（口播字幕+BANG!!贴纸）、120（SWEET 淡然-微笑）、117（小漢新纸垫）、110（拼图店铺文字）。
+
+### 需要 Muse 回的三件事
+
+1. **canvas 口径**：接受 25s / 授权删中文字体 / 授权 deferred 改造 / 给 Cloudflare 凭证（四选一）；
+2. **写权限**：`service_role` key 或新 `sbp_` token——否则 C1–C5 落不了库；
+3. **壳图优先级**：Slow 4G 下壳文字 0.4s 出来，但 6 张缩略图要等 wasm 让带宽（3–5s）。要不要把 Flutter 启动延后 1s 让壳图先出（canvas 会 +1s）？
+
+完整报告：`archive/2026-11-30_1435-v41-shell-live-and-write-blocked.md`；证据截图 `archive/img/v41/shell-slow4g.png`（壳）、`shell-loaded.png`（Flutter 首帧后）。
+
+---
+
 ## 当前状态（更新于 2026-11-30 14:50：查图第五批 81–100 完成（43/101 不符 42.6%，符合 38.6% 五批最高）；**Muse 举的红烧大虾例子确认就是错位**；累计 100/1217 道）
 
 ### 任务二：第五批 81–100 道完成

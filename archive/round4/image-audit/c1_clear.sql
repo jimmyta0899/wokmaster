@@ -1,0 +1,7 @@
+-- C1: clear step images for recipes whose every step shares one stock photo
+begin;
+update recipe_steps s set image_url = null
+  from recipes r
+ where s.recipe_id = r.id and r.status = 'published'
+   and r.slug in ('ants-climbing-tree','dry-fried-long-beans','lao-gan-ma-green-beans','millet-congee','lo-mein','cabbage-tofu-stew','mushroom-tofu-soup','braised-tofu','fried-shrimp-balls','lao-gan-ma-fried-rice','lazy-egg-drop-soup','garlic-eggplant','egg-foo-young','lao-gan-ma-long-beans','lao-gan-ma-crispy-ribs','lao-gan-ma-eggplant','lao-gan-ma-twice-cooked-pork','pan-fried-buns','lao-gan-ma-braised-fish','lao-gan-ma-fried-egg','lao-gan-ma-spicy-ribs','general-tso-chicken','chop-suey','hand-pulled-noodles','boiled-cabbage-broth','pan-fried-frozen-dumplings','hoisin-ribs','beef-noodle-soup','garlic-spinach','dumplings','eight-treasure-rice','money-bags','microwave-steamed-egg','liangpi','chili-oil-mushroom-noodles','cold-cucumber-quick','garlic-steamed-eggplant','orange-chicken','mushroom-bok-choy','fried-wontons','red-oil-wontons','roast-duck','seafood-noodle-soup','sesame-flatbread','sesame-prawn-toast','sesame-shrimp-wide-noodles','shanghai-bok-choy','shanghainese-red-braised-pork','shredded-potato','shrimp-lobster-sauce','siu-mai','spring-rolls','steamed-buns','steamed-tofu','steamed-vegetables','sweet-chili-shrimp-fried-noodles','sweet-sour-chicken','tea-rice','tofu-soup','winter-melon-soup','wonton-noodles');
+commit;
