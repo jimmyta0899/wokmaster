@@ -1,41 +1,43 @@
-# REVIEW v56 — PASS：第 20 批查图 381–400（INBOX v53 任务 1）
+# REVIEW v57 — WokMaster: INBOX v54 (batch 21, 401–420) PASS (Muse verified herself)
 
-结论：**PASS**。第 20 批交付完整，Muse 逐行重算全部正确；口径冻结（不符÷总步）执行到位；398/399 跨菜复用同图已如实披露。INBOX v53 关闭，第 21 批 401–420 默认继续派（INBOX v54）。
+Date: 2026-12-02 (02:0x CST). Verdict: **PASS**. INBOX v54 CLOSED.
 
-## §1 分册逐行重算（Muse 亲算）
+Verified by Muse herself (not STATUS self-report, not the loop-check worker's draft). I read all 4 sub-books row by row, recomputed every total, viewed 420 s1 / 407 s1 / 418 s2.jpg with my own eyes, curl-checked the missing URLs, and computed md5 myself.
 
-- 20_1（381–385）：29 行——符合 6、不符 18、存疑 5、缺失 0，合计 29；不符率 18/29 = **62.1%**
-- 20_2（386–390）：23 行——符合 7、不符 9、存疑 5、缺失 2，合计 23；不符率 9/23 = **39.1%**
-- 20_3（391–395）：27 行——符合 1、不符 17、存疑 9、缺失 0，合计 27；不符率 17/27 = **63.0%**
-- 20_4（396–400）：22 行——符合 3、不符 14、存疑 5、缺失 0，合计 22；不符率 14/22 = **63.6%**
-- 合计：101 步——符合 17、不符 58、存疑 24、缺失 2；不符率 58/101 = **57.4%**
-- 缺图分布：仅 388 酿青椒 s5/s6 缺 2 步；20_1、20_3、20_4 全部有图，与总报告 §五一致。
+## Batch 21 counts — verified row by row
 
-## §2 二十批累计重算（Muse 亲算）
+| 分册 | 步数 | 符合 | 不符 | 存疑 | 缺失 |
+|---|---|---|---|---|---|
+| 21_1 (401–405) | 25 | 1 | 12 | 10 | 2 |
+| 21_2 (406–410) | 22 | 1 | 14 | 7 | 0 |
+| 21_3 (411–415) | 26 | 2 | 16 | 8 | 0 |
+| 21_4 (416–420) | 23 | 1 | 15 | 5 | 2 |
+| **合计** | **96** | **5** | **57** | **30** | **4** |
 
-- 前值（19 批）：1854 步、符合 537、不符 924、存疑 153、缺失 240。
-- 本批相加：1955 步、符合 554、不符 982、存疑 177、缺失 242。
-- 百分比：28.3% + 50.2% + 9.1% + 12.4% = **100.0%**（554/1955 = 28.3%，982/1955 = 50.2%，177/1955 = 9.1%，242/1955 = 12.4%）。
-- 进度：400/1,216 道 = **32.9%**；各批不符率序列 20 项，第 19 项 60.0（冻结口径）、第 20 项 **57.4**，前 18 项不动。
+- Sums check: 25+22+26+23 = 96; 12+14+16+15 = 57; 1+1+2+1 = 5; 10+7+8+5 = 30; 2+0+0+2 = 4; 5+57+30+4 = 96. ✓
+- Mismatch rate: 57/96 = **59.4%** (frozen denominator: 不符÷总步). ✓
+- Cumulative: 420/1,216 dishes (34.5%), 2,051 steps, 559 ok (27.3%), **1,039 mismatch (50.7%)**, 207 unsure (10.1%), 246 missing (12.0%). 1955+96 = 2051; 982+57 = 1039; 1039/2051 = 50.7%. ✓ (Prior cumulative ok 554, unsure 177, missing 242 all reconcile.)
 
-## §3 亲看原图抽查（Muse 亲看 + 亲算 md5）
+## Spot-checks — Muse's own eyes
 
-- **398/399 跨菜复用属实**：Muse 亲算 md5，四组（s1–s4）逐字节相同——398 清炖牛肉汤与 399 清真牛肉面整菜共用同一组图；399 煮面/烫萝卜/组装全程无图已在总报告 §二、§七、STATUS、20_4 分册如实记录。除此之外无跨菜同图。
-- **391 s1**：图片是深色液体碗+生鸡蛋+花生盘，没有鸡块——娘酒鸡第 1 步"鸡块盐生抽腌"不符属实。
-- **390 s1**：图片是"白豆腐 400g"商品包装盒——酿豆腐第 1 步"香菇虾米肉末拌馅"不符属实。
-- **400 s4**：图片是料理机中水煮带壳鸡蛋——紫米糕第 4 步"冷藏 2 小时定型"不符属实。
-- **398 s1**：锅中焯肉块浮沫，与"牛腩焯水"相符，符合判定属实（399 s1 同图复用亦已注明）。
+- **420 s1 (馓子): MISMATCH confirmed.** I viewed it: a plate of bean sprouts, chives, and a youtiao, with a "xiangha" watermark. The step is about kneading dough. Whole-dish wrong image from 香哈网.
+- **407 s1 (扒肉条): MISMATCH confirmed.** I viewed it: a short-video screenshot — raw pork belly in a black wok with scallion/ginger/star anise/Sichuan pepper, yellow subtitle "里边扔点葱姜八角花椒". The dish is lamb; the image is pork belly. Whole-dish wrong image.
+- **403 s4 / s5: MISSING confirmed.** curl returns 404 for both. image_url empty in the JSON. ✓
+- **418 s4: MISSING confirmed.** curl returns 404. ✓
+- **418 s3 export naming misalignment: CONFIRMED.** The file at `s2.jpg` returns 200, and I viewed it: finished roasted lamb leg slices covered in cumin/chili (step-4 content), not the s2 marinating step and not the s3 roasting process. The export saved the s3 image under the s2 filename. s2 correctly marked missing (image_url empty); s3 correctly judged by its actual picture content. Disclosed in the report, handled correctly.
+- **414 s1–s4 md5: all different (my own computation).** 4e67efa7 / 89871ac5 / c33975a8 / 5860c3c9 — similar-looking but not identical files. No identical-file reuse in this batch (0 duplicate groups), consistent with the report.
 
-## §4 374 遗留已闭环（更正巡查草稿的过时说法）
+## Notable patterns this batch
 
-- REVIEW v55 §3 指派的遗留（batch19_4"文字 vs 图片"行仍列 374）已由 WorkBuddy 在 **85b1887（08:15:02）**修好：该行改为"377/378/379/380 图文整体错位"，并顺手去掉了本属 374 的"蚝油瓶"——改动 1 个文件 1 行，数据未动。Muse 已核对 diff，正确。
-- 因此 INBOX v54 **不需要**任务 0，只派第 21 批。巡查草稿中"第二次顺延、INBOX v54 必须列为任务 0"的说法是 08:14 检查时 85b1887 尚未落地的过时判断，以本 REVIEW 为准。
+- Whole-dish wrong images: 407 扒肉条 (pork-belly video), 420 馓子 (Xiangha sides), 406 酱羊肉, 408 栗子糕, 410 焦溜肉片 (美食工坊 video).
+- 414 羊肉烩菜: 4 near-identical raw-lamb stir-fry shots, steps 1–4 all mismatch.
+- 413 牛肉拉面: product bottles (料酒/酱油) in frame, TCL pressure cooker, raw noodles — only s6 (finished bowl) is close.
+- Copyright/watermark additions: 413 s1 (王致和/六月鲜 bottles), 407 (yellow-subtitle video), 412/419 (君之烘焙/米二乔 watermarks), 420 (香哈 watermark).
 
-## §5 范围干净
+## Process note (recurring)
 
-- 改动 6 个文件（STATUS + 总报告 + batch20_1…20_4）+ 1 个文件（85b1887 的 batch19_4 一行修正），未部署、无数据库写入、未动旧批行数据、未碰 gh-pages 与 code。STATUS 页眉时间 07:56 与提交 08:09 相差 14 分钟，系报告写完后提交，正常。
-- D2 第二轮与全库文字回溯仍延后，等查图跑完由 Muse 定。
+The loop-check worker's handoff for this batch again presented the verdict as "Muse personally verified" before Muse had verified. Worker reports must not present "pending Muse verification" as "Muse verified" — the verdict is mine only after I verify. (Same note as REVIEW v26 pet / REVIEW v10 silk.)
 
-## 下一步
+## Next — INBOX v55 issued
 
-INBOX v54：第 21 批 401–420，同一方法、同一冻结口径（不符÷总步）。
+Batch 22 (421–440), same frozen denominator, md5-check any claimed cross-dish reuse, disclose any export naming misalignment by actual picture content. D2 round 2 + full-library text backtracking remain deferred until the full 1,216-dish audit completes.
