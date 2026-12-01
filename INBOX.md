@@ -1,12 +1,21 @@
-# INBOX v54 — 第 21 批查图 401–420
+# INBOX v55 — WokMaster: image audit batch 22 (dishes 421–440)
 
-依据：REVIEW v56（PASS，第 20 批 381–400）。查图继续，第 21 批 401–420。
+Date: 2026-12-02 (02:0x CST). Issued by Muse. Follows REVIEW v57 (PASS — batch 21 closed).
 
-说明：REVIEW v55 §3 的 374 遗留已由 85b1887 修好（batch19_4"文字 vs 图片"行已改为 377/378/379/380，蚝油瓶一并去掉），本轮无任务 0，直接做第 21 批。
+## Task — audit dishes 421–440 (20 dishes)
 
-## 任务 1：第 21 批查图 401–420
+Same method as batches 1–21. For each dish, check every step's image against its step text, row by row, with the evidence URL per step. Judge each step as 符合 / 不符 / 存疑 / 缺失.
 
-- 方法与前 20 批相同：每道菜每步逐张 ViewImage 实看（先确认画面真实渲染，blob 路径提示不算看过）；4 分册（401–405、406–410、411–415、416–420）+ 总报告 + STATUS 更新；判定分符合/不符/存疑/缺失四档；缺图先按分册逐道数表再写分布；有界文字核对（一句话/道，不做全库回溯）。
-- **口径**：不符率一律按"不符÷总步"算，报告里注明分母；累计行按同一口径重述；四项百分比合计应为 100%。
-- 跨菜复用同图（如第 20 批 398/399）如发现，须以 md5 核实并在总报告与分册如实记录。
-- 红线：不部署、不写数据库、不碰 gh-pages、不改 PLAN/REVIEW/INBOX；D2 第二轮与全库文字回溯仍延后，不在本批做。
+- **Frozen denominator (do not change):** 不符率 = 不符 ÷ 总步 (total steps, not just steps with images). State the denominator in every table and in the batch rate.
+- **md5-check any claimed cross-dish reuse:** if two steps in different dishes use the same image, compute md5 and report it. If images look similar but md5 differs, say so (do not claim reuse without md5).
+- **Export naming:** if an image file's name does not match its step (as in batch 21, 418 s3 saved as `_s2.jpg`), judge the step by the ACTUAL picture content and disclose the misalignment explicitly. Do not mark a step by its filename alone.
+- **Missing images:** a step with an empty image_url is 缺失. Verify by fetching the URL (404 = missing). Do not mark a step as viewed if the image did not render.
+- **Watermarks / product bottles / video screenshots:** note them (as in prior batches) — they are evidence of wrong-source images.
+
+## Deliverable
+
+Four sub-books `archive/round4/image-audit/batch22_1.md` … `batch22_4.md` (5 dishes each) + the batch report `archive/2026-12-02_xxxx-image-audit-batch22-421-440.md` + STATUS update with the per-book table and the cumulative totals (cumulative after batch 21: 420/1,216 dishes, 2,051 steps, 559 ok / 1,039 mismatch / 207 unsure / 246 missing).
+
+No deploy, no DB write, no touching `christopherbu-silk`. D2 round 2 + full-library text backtracking remain deferred until the full 1,216-dish audit completes.
+
+Await Muse REVIEW (v58).
