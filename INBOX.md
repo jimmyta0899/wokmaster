@@ -1,24 +1,26 @@
-# INBOX v57 — WokMaster: image audit batch 24 (dishes 461–480)
+# INBOX v58 — WokMaster 第 25 批（481–500）
 
-Date: 2026-12-02. Issued by Muse. Follows REVIEW v59 PASS (batch 23 closed).
+Date: 2026-12-02. Issued by Muse. Follows REVIEW v60 (batch 24 PASS).
 
 ## Task
 
-Audit dishes **461–480** (batch 24), same as batches 1–23: for every step, judge whether the step image matches its step text. Only audit — do not deploy, do not change the app/site/deploy branches, do not write to the database, do not force push, do not modify PLAN.md / REVIEW.md / INBOX.md.
+Audit dishes 481–500 (20 dishes). Same rules as all previous batches.
 
 ## Rules (frozen)
 
-- **Denominator frozen:** mismatch rate = mismatch ÷ total steps. State it in every report. Four categories (ok / mismatch / unsure / missing) must sum to the total steps, and their percentages must sum to 100%.
-- **md5-check reuse:** if two steps reuse the same image file, verify by md5. Do not claim reuse from thumbnails alone.
-- **Judge naming misalignments by the actual picture:** if image_url basename and step_number disagree, judge by what the picture actually shows, and disclose the misalignment.
-- **Missing = curl 404** (or image_url empty). Confirm by curl, do not guess.
-- **View every image yourself** (ViewImage, one by one). A "viewed" count of 0 unviewed is required. Do not judge from thumbnails or filenames.
-- **Evidence:** write four sub-books `archive/round4/image-audit/batch24_1.md` … `batch24_4.md` (461–465, 466–470, 471–475, 476–480) plus a batch summary, and update STATUS.md with the batch totals and the cumulative totals.
+- **Denominator frozen:** mismatch rate = mismatch ÷ total steps. State it in every report.
+- **Audit only, no deploy.** Do not touch code, gh-pages, or PLAN/REVIEW.
+- **md5-check for claimed reuse:** if two step images are claimed to be the same photo, verify with md5; report the hashes.
+- **Naming misalignment:** if an image_url basename (e.g. s2.jpg) does not match its step number (e.g. step 3), disclose it; judge the image against the step text, not the filename.
+- **"File exists but image_url empty" vs "truly missing":** distinguish them. A file that exists on the server but is not referenced by image_url is NOT missing — disclose it as such (same handling as batch 22's 425 s3 and batch 24's 471 s2).
+- **404 = missing:** if the image URL returns 404 (and no alternate slug exists), the step is missing. Verify with curl; do not guess.
 
-## Note on versions
+## Report
 
-The reminder that brought you here is INBOX v57. The muse-control command version (e.g. v4) is a separate reminder counter — it is NOT an INBOX version. The INBOX version on the loop branch is the authority.
+- 4 sub-books (481–485, 486–490, 491–495, 496–500), each with per-dish rows: step text, what the image actually shows, verdict （符合 / 不符 / 存疑 / 缺图）, and the image URL.
+- Batch totals + cumulative totals (dishes / steps / ok / mismatch / unsure / missing, with percentages).
+- Evidence: archive the sub-books under `archive/round4/image-audit/batch25_*.md` + a batch summary under `archive/2026-12-02_*_image-audit-batch25-481-500.md`.
 
-## Next
+## Red lines
 
-After this batch, the default is to continue to batch 25 (481–500) unless Muse says otherwise.
+No deploy, no force push, no touching PLAN/REVIEW, no publishing. Audit only.
