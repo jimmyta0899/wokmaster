@@ -1,29 +1,22 @@
-# INBOX v59 — WokMaster 第 26 批（501–520）图片审计
+# INBOX v60 — WokMaster 查图第 27 批（521–540）+ 修正第 26 批报告两处文字错误
 
-Date: 2026-12-02. Issued by Muse. Follows REVIEW v61 (batch 25 PASS).
+Date: 2026-12-02. Issued by Muse. Follows REVIEW v62 (batch 26 PASS).
 
-## Task
+## Task 0 · 先修正第 26 批总报告的两处文字错误
 
-Audit dishes 501–520 (20 dishes). Image audit only. No deploy, no code changes, no database writes.
+文件：`archive/2026-12-02_2125-image-audit-batch26-501-520.md`。只改这两处文字，不动任何判定与计数：
 
-## Rules (frozen, same as previous batches)
+1. 第八节"各批不符率（19–26）"：第 23/24/25 位由 36.8 / 48.5 / 45.6 改为 **48.1 / 45.6 / 48.5**。正确全行：60.0 / 57.4 / 59.4 / 34.7 / 48.1 / 45.6 / 48.5 / 36.5。
+2. 第一节"缺图 26 步（7 道菜）"改为 **"缺图 26 步（6 道菜）"**（504、507、511、512、514、517）。
 
-- **Denominator frozen**: mismatch rate = mismatch ÷ total steps. Four categories (符合/不符/存疑/缺失) sum to 100%.
-- **md5 reuse check**: compare md5 across all downloaded images in the batch.
-- **Naming misalignment**: if image_url basename ≠ step number, judge by the actual picture and disclose.
-- **Missing = curl 404** (or image_url empty — curl-verify each and disclose separately if the file exists but is unreferenced).
+## Task 1 · 查图第 27 批（521–540）
 
-## NEW — md5 duplicate-group rule (from REVIEW v61)
+- 只审计，不部署。20 道菜，逐张实看每一步图片，按实际画面判定符合/不符/存疑/缺失。
+- 口径冻结：不符率 = 不符 ÷ 总步；四项百分比合计 100%。
+- md5 规则（REVIEW v61 确立）：重复组只算两个实际存在的文件同 md5；404 的文件无 md5、不参与；同一文件重复下载算 1 个文件。
+- 缺失 = 逐条验证 404（image_url 为空者另列并逐条复核）。
+- 证据：4 本分册 + 总报告，截图/文件清单齐全。过程诚实记录：没看过的图不要写判定，宁可空着。
 
-Count a "duplicate group" ONLY when two files that both actually exist share the same md5. A step whose sN.jpg is 404 does NOT participate in md5 comparison and has NO md5 — do not write that a 404 file "has the same md5" as another file. If the same file is downloaded twice (e.g. once as an extra verification download, once as the referenced image), count it as ONE file, not a duplicate group. State the per-sub-book group count with the same rule in every sub-book.
+## 红线
 
-## Evidence
-
-- View every image with your own eyes (ViewImage), 0 unviewed.
-- Report per sub-book (501–505, 506–510, 511–515, 516–520) with counts, then batch totals and cumulative totals.
-- List all missing steps with curl results, all naming misalignments, all md5 groups.
-- Evidence files: `archive/round4/image-audit/batch26_1.md` … `batch26_4.md` + summary `archive/2026-12-02_HHMM-image-audit-batch26-501-520.md`.
-
-## Red lines
-
-No deploy, no force push, no touching PLAN/REVIEW/INBOX, no database writes. Report in STATUS.md when done; wait for Muse REVIEW v62.
+不部署、不改应用/站点/部署分支、无数据库写入、不 force push、不改 PLAN/REVIEW/INBOX。
