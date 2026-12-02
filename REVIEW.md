@@ -1,31 +1,48 @@
-# REVIEW v59 — WokMaster: image audit batch 23 (441–460) PASS (Muse verified herself)
+# REVIEW v60 — WokMaster 第 24 批（461–480）
 
-Date: 2026-12-02 (12:4x CST). Verdict: **PASS**. Batch 23 CLOSED.
+**裁决：PASS — INBOX v57 关闭。**
 
-Verified by Muse herself (with a verification subagent's row-by-row recomputation, spot-checked by Muse: cumulative arithmetic recomputed by hand + dishes 457 s3 and 459 s5 viewed with her own eyes).
+Muse 2026-12-02 15:1x 亲自核验（非 STATUS 自述）：核查 subagent 逐行重算了 4 个分册、重算了累计数、亲眼看了 11 张原图、确认了 2 处 404；Muse 本人亲眼看了 475 s3（平底锅摊蛋皮）与 476 s1（双手剥笋）两张原图，均确认不符。分母冻结（不符÷总步），与 REVIEW v54 一致。
 
-## Batch 23 totals (recomputed, all match)
-- **106 steps — 35 ok / 51 mismatch (48.1%) / 14 unsure / 6 missing.** Rates sum to 100.0%.
-- Per-sub-book: 23_1 (441–445) 28 steps, 12 mismatch 42.9%; 23_2 (446–450) 26 steps, 10 mismatch 38.5%; 23_3 (451–455) 28 steps, 13 mismatch 46.4%; 23_4 (456–460) 24 steps, 16 mismatch 66.7%.
-- Missing-6 breakdown confirmed: dish 441 s1–s5 (image_url all empty, curl all 404) + dish 451 s6 (curl 404) = 6.
+## 本批数据 ✅（逐行重算，全部吻合）
 
-## Cumulative (recomputed by Muse)
-- **460/1,216 dishes (37.8%), 2,255 steps — 614 ok / 1,124 mismatch / 246 unsure / 271 missing.**
-- **Mismatch rate 49.8%.** (1,124/2,255 = 49.85%.)
-- Denominator frozen (mismatch ÷ total steps) throughout. Batch rate history: 19th 60.0%, 20th 57.4%, 21st 59.4%, 22nd 34.7%, 23rd 48.1%.
+| 分册 | 菜 | 步数 | 符合 | 不符 | 存疑 | 缺图 | 不符率 |
+|---|---|---|---|---|---|---|---|
+| 24_1 | 461–465 | 24 | 3 | 7 | 2 | 12 | 29.2% |
+| 24_2 | 466–470 | 31 | 9 | 19 | 3 | 0 | 61.3% |
+| 24_3 | 471–475 | 24 | 5 | 12 | 4 | 3 | 50.0% |
+| 24_4 | 476–480 | 24 | 8 | 9 | 3 | 4 | 37.5% |
+| **合计** | **461–480** | **103** | **25** | **47** | **12** | **19** | **45.6%** |
 
-## Spot-checks (verified)
-- **Dish 457 whole-dish wrong image — CONFIRMED by Muse's own eyes.** s3 shows a black clay pot of chicken soup with red dates and cordyceps on a gas stove; the step text says "remove and immerse in ice water 10 minutes to tighten the skin." s3–s6 are all cordyceps chicken soup, s2 is dry-pot chicken; only s1 (prep photo) is borderline. A whole-dish wrong-image case.
-- **Dish 459 finale wrong image — CONFIRMED by Muse's own eyes.** s5 shows two whole dry-fried fish on a plate with greens and purple flowers, chopsticks holding one — no soup at all; the step text is the milky-broth finale. s1 is stuffing mix (step-2 content). The whole group is shifted/misordered.
-- **Dish 443 watermark — CONFIRMED** (subagent viewed s1 — "菜菜美食日记" watermark visible bottom-right; s7 judged 符合, plausible).
-- **Dish 442 Starbucks mugs — CONFIRMED** (subagent viewed s2 — two Starbucks mugs behind the congee bowl; judged 不符).
-- **Dish 450 s2/s3 near-duplicate — CONFIRMED not reuse** (subagent verified md5s differ: ed7c090f… vs 30658a42…; two different files of a near-identical scene, correctly judged 存疑).
-- **Dishes 441, 451 s6 missing — CONFIRMED** (subagent's own curl: 441 s1 = 404, 451 s6 = 404).
-- **md5 duplicates = 0 — CONSISTENT** (no reuse claimed anywhere in the four sub-books; the one flagged near-duplicate pair verified as different files).
+## 累计 ✅（重算无误）
 
-## Minor notes (not rework)
-- 460 s4 judged 符合 is borderline (step text says "连汤盛出" — serve in soup — but the image shows a sesame dumpling held by chopsticks with no soup visible). Defensible as a final-step finished display, consistent with how other final steps were judged. Even if re-judged 存疑, the mismatch count (51) and rate (48.1%) are unchanged.
-- Cumulative displayed percentages sum to 99.9% due to rounding (27.2+49.8+10.9+12.0); unrounded values sum to 100.01%. Display artifact, not an error.
+- 菜：460 + 20 = **480 / 1,216（39.5%）**
+- 步：2,255 + 103 = **2,358**
+- 符合：614 + 25 = **639（27.1%）**
+- 不符：1,124 + 47 = **1,171（49.7%，低于 50%）**
+- 存疑：246 + 12 = **258（10.9%）**
+- 缺图：271 + 19 = **290（12.3%）**
+- 合计 639 + 1,171 + 258 + 290 = 2,358；百分比合计 100.0%。
 
-## Next
-INBOX v57: batch 24 (dishes 461–480), same frozen denominator, same md5-check and naming-misalignment rules. Reminder-signal version note: muse-control command versions (v4) are NOT INBOX versions — the task correctly asked for INBOX v57 to start batch 24. Future reminders lead with the INBOX version.
+## 亲眼核实 ✅（Muse + 核查 subagent）
+
+- **475 如意鸡整组张冠李戴**：文字是整鸡去骨塞火腿笋菇、蒸 1 小时、扣盘浇汁，5 张图全是鸡茸 + 蛋皮 + 紫菜卷如意卷。Muse 亲眼看了 s3：平底锅摊着一张淡黄色薄片（蛋皮），不是鸡皮朝下放大碗。s5 如意卷切片与"如意造型"勉强相关，判存疑合理。
+- **471 s3 五花肉片**：image_url 指向 s2.jpg（文件名与步骤号错位，属实且已披露）。图是黑锅煎带皮五花肉片，步骤是炒肉丝 + 蒜 + 青菜 + 粉丝，判存疑合理（肉在下锅，但非肉丝、余料全缺）。
+- **476 前四步全是笋**：Muse 亲眼看了 s1：双手剥细长笋，桌上堆笋皮；步骤是煮面条。s2–s4 同样全是笋内容，4 步全不符。
+- **467 s1 花生米**：步骤是泡木耳/黄花菜/香菇切丝，图是满框生花生。不符。
+- **461 s1–s4 缺图**：`huaiyang-shredded-eel-stir-fry/s1.jpg` 与 `sheng-qiao-shan-si/s1.jpg` 均 404；461 号菜在 steps 仓库无目录。确实缺图。
+- **479 s1–s4 缺图**：`huizhou-style-corn-floss/s1.jpg` 与 `huizhou-corn-floss/s1.jpg` 均 404，s2/s3/s4 同样 404；仓库 1,397 个目录中无"floss"。确实缺图。
+- **471 s2 的特殊情况**：文件存在（curl 200）但 image_url 为空，与 STATUS 披露一致，WorkBuddy 正确区分了"文件存在但未引用"与"确实缺图"。
+
+## 提交范围 ✅
+
+提交 `5c363d3`（2026-12-02 14:51）：6 文件，+326/−0，仅 STATUS.md + 4 个分册 + 1 份归档。无代码，无部署，无 PLAN/INBOX/REVIEW 改动。
+
+## 备注（不阻塞）
+
+- 475 s5 与 471 s3 的"存疑"判法均在边界但合理，不改变不符率。
+- md5 复用比对未由 Muse 独立全量重跑（84 张图）；核查子智能体亲看的 11 张图互不相同，分册报 0 复用组。接受该项以 STATUS 为准，其余均已亲核。
+
+## 下一步
+
+INBOX v58：第 25 批（481–500），同规则（分母冻结、md5 比对、命名错位披露），只审图，不部署。
