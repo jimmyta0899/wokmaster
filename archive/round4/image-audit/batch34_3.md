@@ -1,0 +1,45 @@
+﻿# 查图第34批 分册 34_3（序号 671–675）步骤图核对
+
+核对对象：Supabase published 菜谱 offset 660 / limit 20（按 slug 升序），本册 26 步；有图逐张 ViewImage 实看，缺图单列。
+
+判定口径：不符率 = 不符 ÷ 总步（分母冻结 26），四项未舍入合计 100%；缺失 = image_url 为空且回构 /sN.jpg HEAD 404。步骤文字为 Supabase 英文原文，未改写。
+
+| 序号 | 菜名 | 步骤号 | 步骤文字 | 图片实际内容 | 判定 | 实为第K步 | 证据URL |
+|---|---|---|---|---|---|---|---|
+| 671 | Pan-Fried Frozen Dumplings | 1 | Heat oil in pan, arrange dumplings flat side down. | image_url 为空；回构 `sN.jpg` HEAD 404；png/webp/jpeg 同 404 | 缺失 | — | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-fried-frozen-dumplings/s1.jpg |
+| 671 | Pan-Fried Frozen Dumplings | 2 | Fry until bottom is golden, 3 min. | image_url 为空；回构 `sN.jpg` HEAD 404；png/webp/jpeg 同 404 | 缺失 | — | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-fried-frozen-dumplings/s2.jpg |
+| 671 | Pan-Fried Frozen Dumplings | 3 | Add water, cover, steam 5 min. | image_url 为空；回构 `sN.jpg` HEAD 404；png/webp/jpeg 同 404 | 缺失 | — | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-fried-frozen-dumplings/s3.jpg |
+| 671 | Pan-Fried Frozen Dumplings | 4 | Uncover, cook until water evaporates. | image_url 为空；回构 `sN.jpg` HEAD 404；png/webp/jpeg 同 404 | 缺失 | — | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-fried-frozen-dumplings/s4.jpg |
+| 672 | Pan-Fried Pork Loin | 1 | Wash 300g of pork loin for Guotai Liriji and cut it into suitable sizes for later use. | 不锈钢盆中切好的猪肉片，勺子往肉上淋深色酱油；画面下方字幕「盆中加入适量的酱油（约3克）」 | 不符 | 第2步调味 | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-fried-pork-loin/s1.jpg |
+| 672 | Pan-Fried Pork Loin | 2 | Prepare the green onion, ginger, garlic, and seasonings. Chop all the ingredients separately and set aside. | 木质案板旁，一只手端起不锈钢盆，旁边小盆盛蛋液/淀粉；字幕「准备鸡蛋5个依次打入盆中搅拌均匀 备用」 | 不符 | 非本步（备蛋液） | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-fried-pork-loin/s2.jpg |
+| 672 | Pan-Fried Pork Loin | 3 | Heat oil in the pan, add green onion, ginger, and garlic to release their aroma. Add 300g of pork loin and stir-fry evenly. | 厨师将盆中猪肉片倒入热油炒锅，锅中油光明显；字幕涉及里脊下锅 | 符合 | 第3步下肉滑炒 | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-fried-pork-loin/s3.jpg |
+| 672 | Pan-Fried Pork Loin | 4 | Add the seasonings and an appropriate amount of water. Bring to a boil over high heat, then reduce to low heat to simmer. Adjust the heat according to the ingredients, simmering until fully cooked and flavorful. (Key to Guotai Liriji is controlling the heat; ensure ingredients are fresh and seasoning ratios are moderate.) | 黑锅中摊着一张大圆蛋饼，厨师端碗往锅中淋汁；字幕「蛋饼煎香之后再将准备好的料汁淋入锅中」 | 不符 | 非本菜（蛋饼，配方无蛋） | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-fried-pork-loin/s4.jpg |
+| 672 | Pan-Fried Pork Loin | 5 | Taste and adjust seasoning before removing from heat. Sprinkle with chopped green onions and serve. | 黑锅中猪肉片浸在浅色汤汁里，勺子在锅中推拌；无葱花、未装盘；字幕「里脊肉下锅滑油必须使用热锅冷油」 | 存疑 | 第5步收尾（未见调味/葱花/装盘） | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-fried-pork-loin/s5.jpg |
+| 673 | Pan-Fried Pork Meatballs | 1 | Place minced pork in a large bowl. Add 50g chopped water chestnut, minced green onion and ginger, 1 egg, a pinch of salt, cooking wine, 2 tbsp light soy sauce, and an appropriate amount of starch. Mix in one direction until the mixture becomes sticky and elastic. | 白瓷碗中装满葱段/姜丝，正加水浸泡；字幕「加水浸泡十五分钟成葱姜水」 | 存疑 | 第1步备葱姜水（未见肉馅） | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-fried-pork-meatballs/s1.jpg |
+| 673 | Pan-Fried Pork Meatballs | 2 | Divide the meat filling into equal portions. Roll into balls and gently press into flattened oval shapes. | 玻璃碗中猪肉馅，手拿小勺往肉馅上撒盐/鸡精；字幕「加入盐、鸡精各一匙」 | 不符 | 第1步拌馅 | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-fried-pork-meatballs/s2.jpg |
+| 673 | Pan-Fried Pork Meatballs | 3 | Tear 30g wood ear mushrooms into small pieces and wash the bok choy hearts. Blanch them separately and set aside. | 玻璃碗中猪肉馅，手持勺子淋入料酒/酱油；字幕「加入料酒、酱油各一勺」 | 不符 | 第1步拌馅 | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-fried-pork-meatballs/s3.jpg |
+| 673 | Pan-Fried Pork Meatballs | 4 | Heat oil in a non-stick pan. When the oil reaches 50% heat (moderate), place the meatballs in the pan one by one. Pan-fry over low heat until both sides are golden brown and set. Remove and drain excess oil. | 手持勺子将葱姜水淋入猪肉馅，碗中肉馅呈粉白色；字幕「加入葱姜水」 | 不符 | 第1步拌馅 | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-fried-pork-meatballs/s4.jpg |
+| 673 | Pan-Fried Pork Meatballs | 5 | Leave a little oil in the wok, add minced green onion and ginger and stir-fry until fragrant. Add 2 tbsp light soy sauce, dark soy sauce, and an appropriate amount of hot water. Bring to a boil. | 一只手把整颗鸡蛋打入猪肉馅，蛋黄完整；字幕「打入一颗全蛋」 | 不符 | 第1步拌馅 | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-fried-pork-meatballs/s5.jpg |
+| 673 | Pan-Fried Pork Meatballs | 6 | Add the fried meatballs. Bring to a boil over high heat, then reduce to low heat. Cover and braise for about 15 minutes. | 猪肉馅上撒入大量白色淀粉，旁有蛋液；字幕「加入适量淀粉」 | 不符 | 第1步拌馅 | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-fried-pork-meatballs/s6.jpg |
+| 673 | Pan-Fried Pork Meatballs | 7 | Uncover and increase heat to reduce the sauce. Add the 30g wood ear mushrooms and bok choy hearts. Pour in a starch slurry to thicken until the sauce is viscous. Serve on a plate. | 猪肉馅与蛋液、淀粉充分搅拌后的黏稠特写；字幕「充分搅拌」 | 不符 | 第1步拌馅 | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-fried-pork-meatballs/s7.jpg |
+| 674 | Pan-Fried Tofu | 1 | Cut firm tofu into large slices approximately 0.5cm thick and 6cm square, about 12 slices in total. Pat dry with kitchen paper to remove surface moisture. | 菜刀在木砧板上把生姜切成细丝；字幕「姜切丝」；无豆腐 | 不符 | 非本步（切姜丝） | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-fried-tofu/s1.jpg |
+| 674 | Pan-Fried Tofu | 2 | Prepare pork filling: Mix minced pork with minced ginger and scallions, a pinch of salt, and 1 spoonful of light soy sauce. Stir vigorously until the mixture becomes sticky. (For a vegan version, replace with minced shiitake mushroom). Take one tofu slice, spread a layer of meat filling evenly on it, then cover with another tofu slice and press gently to form a 'tofu box'. | 白盘中摆着多块长方形豆腐片，手往豆腐上撒盐与白色干淀粉；字幕「撒盐与干淀粉腌制片刻」 | 不符 | 非本步（豆腐拍粉） | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-fried-tofu/s2.jpg |
+| 674 | Pan-Fried Tofu | 3 | Whisk 2 eggs. Dredge both sides of the tofu boxes in dry cornstarch, then dip them into the beaten egg to coat evenly. | 白盘旁，手夹一块豆腐在黄色蛋液中拖裹；字幕「豆腐裹匀蛋液」；豆腐未见夹馅 | 符合 | 第3步裹蛋液 | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-fried-tofu/s3.jpg |
+| 674 | Pan-Fried Tofu | 4 | Heat oil in a non-stick skillet over medium heat. When the oil reaches 50% heat (approx. 150°C), place the tofu boxes in the pan one by one. Fry slowly over low heat. Once one side is golden and set, gently flip and fry the other side until golden. | 黑锅中热油，下葱段、姜丝、红辣椒圈、虾米煸炒；字幕「锅内留底油放入葱、姜、泰椒、虾米」 | 不符 | 非本步（炒底料） | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-fried-tofu/s4.jpg |
+| 674 | Pan-Fried Tofu | 5 | Pour a small amount of water along the edge of the pan, cover with a lid, and steam for about 2 minutes until the filling is cooked through and the liquid has reduced. | 黑锅中三块煎黄的豆腐浸在深色酱汁里小火煮；字幕「转小火放入煎好的豆腐块」；无锅盖 | 存疑 | 第5步烧制（未见加盖/收汁） | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-fried-tofu/s5.jpg |
+| 674 | Pan-Fried Tofu | 6 | Plate the dish and garnish with chopped coriander. | 白盘盛两块煎至金黄的豆腐，筷子夹起一块；字幕「出锅」；无香菜 | 符合 | 第6步装盘 | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-fried-tofu/s6.jpg |
+| 675 | Pan-Seared Hairtail | 1 | Clean the ribbon fish and pat dry with paper towels to remove surface moisture. | 黄色碗中堆满切段的生带鱼，鱼段银白、断面整齐 | 符合 | 第1步洗净切段 | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-seared-hairtail/s1.jpg |
+| 675 | Pan-Seared Hairtail | 2 | Marinate with a little salt, black pepper, and 20ml cooking wine for 10 minutes (optional). | 白盘上分别放葱白丝、花椒粒、姜丝、干橘皮、白色盐/胡椒粉；无鱼、无腌拌动作 | 存疑 | 第2步腌料备料 | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-seared-hairtail/s2.jpg |
+| 675 | Pan-Seared Hairtail | 3 | Heat oil in a non-stick pan. Once hot, add 500g of ribbon fish and pan-fry over medium heat. (Ensure surface moisture is completely wiped off before frying to prevent splattering and ensure crispiness.) Once one side is golden and set, flip and fry the other side. (Avoid frequent flipping; wait until one side is golden and set to prevent breaking.) Fry both sides until golden and cooked through, ensuring the internal temperature is达标 or a chopstick pierces through without bleeding. | 黄色碗中带鱼段上铺葱白丝、姜丝、干橘皮，鱼仍为生；无锅、无煎制 | 不符 | 第2步腌制 | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-seared-hairtail/s3.jpg |
+| 675 | Pan-Seared Hairtail | 4 | Before removing from the pan, drizzle a little light soy sauce and sprinkle with chopped green onions. Plate and serve. | 绿色玻璃瓶往盛带鱼和葱姜的碗中倒液体（料酒），碗中已有橘皮；无煎锅 | 不符 | 第2步加料酒腌制 | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-seared-hairtail/s4.jpg |
+
+## 统计
+
+- 总步数：26；实际看图 22 张，未看 0 张；缺图 4 步。
+- 符合：4（15.4%）
+- 不符：14（53.8%）
+- 存疑：4（15.4%）
+- 缺失：4（15.4%）
+- 不符率：14/26 = 53.8%（分母为总步）。
+- md5：22 个实际文件，唯一 22 个，重复组 0。
+- 缺图：671 s1、671 s2、671 s3、671 s4。
