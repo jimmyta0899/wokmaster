@@ -8,9 +8,9 @@
 |---|---|---|---|---|---|---|---|
 | 626 | Northeast Braised Pork Bones | 1 | Soak bones: Soak 1000g of pork large bones in water for 1 hour to remove blood, changing the water once halfway through. | 花边白瓷盘上堆着生大骨，骨面有血水、骨髓外露；未见泡水容器 | 存疑 | 生骨备料（未见泡水） | https://jimmyta0899.github.io/wokmaster-steps/steps/northeast-braised-pork-bones/s1.jpg |
 | 626 | Northeast Braised Pork Bones | 2 | Blanch: Place bones in a pot with cold water, 30ml of cooking wine, and ginger slices. Bring to a boil, skim off the foam, and boil for 5 minutes. Remove and rinse clean. | 黑锅中大骨浸在少量水中，水未沸、无浮沫，骨肉仍生 | 存疑 | 第2步冷水下锅 | https://jimmyta0899.github.io/wokmaster-steps/steps/northeast-braised-pork-bones/s2.jpg |
-| 626 | Northeast Braised Pork Bones | 3 | Fry sauce: Heat a little oil in a pan, add 30g of Northeastern soybean paste, and fry over low heat until fragrant. Add 30ml of light soy sauce, 10ml of dark soy sauce, and 15g of rock sugar. (Note: Bones should be slow-cooked over low heat and soaked after turning off the heat to ensure the meat falls off the bone and remains tender. Frying the sauce is the flavor foundation of this dish.) | 一手举着「Yes!黄豆酱」整瓶展示，锅底已有深色酱汁与煎上色的大骨 | 符合 | 第3步炒酱（产品包装入镜） | https://jimmyta0899.github.io/wokmaster-steps/steps/northeast-braised-pork-bones/s3.jpg |
-| 626 | Northeast Braised Pork Bones | 4 | Braise: Add the large bones and enough water to cover. Add 2 star anise, 1 small piece of cinnamon bark, 3 bay leaves, 5 dried chilies, ginger slices, and scallion segments. Bring to a boil over high heat, then reduce to low heat and simmer for 90 minutes. | 黑锅中大骨浸在深色卤汤里，汤面浮香叶、八角、葱段 | 符合 | 第4步 | https://jimmyta0899.github.io/wokmaster-steps/steps/northeast-braised-pork-bones/s4.jpg |
-| 626 | Northeast Braised Pork Bones | 5 | Soak: Do not remove the bones after turning off the heat. Let them soak for 1 hour to absorb more flavor. | 白盘上已捞出大骨，骨面挂亮汁，盘底有少量汤汁；并非泡在卤汤中 | 不符 | 第6步装盘 | https://jimmyta0899.github.io/wokmaster-steps/steps/northeast-braised-pork-bones/s5.jpg |
+| 626 | Northeast Braised Pork Bones | 3 | Fry sauce: Heat a little oil in a pan, add 30g of Northeastern soybean paste, and fry over low heat until fragrant. Add 30ml of light soy sauce, 10ml of dark soy sauce, and 15g of rock sugar. (Note: Bones should be slow-cooked over low heat and soaked after turning off the heat to ensure the meat falls off the bone and remains tender. Frying the sauce is the flavor foundation of this dish.) | 锅中只有油和几块冰糖，无手、无瓶、无酱汁、无骨；只拍到一种配料，未见下酱与炒酱动作 | 存疑 | 第3步炒酱（只见油与冰糖） | https://jimmyta0899.github.io/wokmaster-steps/steps/northeast-braised-pork-bones/s3.jpg |
+| 626 | Northeast Braised Pork Bones | 4 | Braise: Add the large bones and enough water to cover. Add 2 star anise, 1 small piece of cinnamon bark, 3 bay leaves, 5 dried chilies, ginger slices, and scallion segments. Bring to a boil over high heat, then reduce to low heat and simmer for 90 minutes. | 一只手举着海天「Yes!黄豆酱」整瓶展示，锅中是煎上色的大骨；无卤汤、无八角桂皮香叶等香料 | 不符 | 第3步炒酱（产品包装入镜） | https://jimmyta0899.github.io/wokmaster-steps/steps/northeast-braised-pork-bones/s4.jpg |
+| 626 | Northeast Braised Pork Bones | 5 | Soak: Do not remove the bones after turning off the heat. Let them soak for 1 hour to absorb more flavor. | 黑锅中大骨浸在深色卤汤里，汤面浮香叶、八角、葱段；并非装盘图 | 不符 | 第4步炖煮 | https://jimmyta0899.github.io/wokmaster-steps/steps/northeast-braised-pork-bones/s5.jpg |
 | 626 | Northeast Braised Pork Bones | 6 | Reduce and serve: Remove the large bones. Take some of the braising liquid and reduce it over high heat until thick, then pour it over the bones. | 白盘上大骨堆叠，表面浇过浓稠亮汁，盘底聚汁 | 符合 | 第6步 | https://jimmyta0899.github.io/wokmaster-steps/steps/northeast-braised-pork-bones/s6.jpg |
 | 627 | Northeast Cabbage and Vermicelli Stew | 1 | Soak vermicelli noodles in warm water until soft; slice pork belly into thin pieces; cut Chinese cabbage into large slices (keep stems and leaves separate); stir-fry pork belly slices in the pot to render the fat. | 锅中堆满切好的白菜大片，叶帮混在一起；无五花肉、无粉丝、无煸炒动作 | 不符 | 第2步白菜下锅/备菜 | https://jimmyta0899.github.io/wokmaster-steps/steps/northeast-cabbage-and-vermicelli-stew/s1.jpg |
 | 627 | Northeast Cabbage and Vermicelli Stew | 2 | Add scallion sections to stir-fry until fragrant, add cabbage stems and stir-fry for 2 minutes, then add the leaves. | 木砧板上切好的姜片、葱花、蒜片；无白菜、无锅 | 不符 | 姜葱蒜备料（非第2步） | https://jimmyta0899.github.io/wokmaster-steps/steps/northeast-cabbage-and-vermicelli-stew/s2.jpg |
@@ -36,9 +36,10 @@
 ## 统计
 
 - 总步数：26；实际看图 25 张，未看 0 张；缺图 1 步（630 s4）。
-- 符合：8（30.8%）
-- 不符：14（53.8%）
-- 存疑：3（11.5%）
+- 符合：6（23.1%）
+- 不符：15（57.7%）
+- 存疑：4（15.4%）
 - 缺失：1（3.8%）
-- 不符率：14/26 = 53.8%（分母为总步；四项 30.8+53.8+11.5+3.8=99.9%，未舍入合计 100.0%）。
+- 不符率：15/26 = 57.7%（分母为总步；四项 23.1+57.7+15.4+3.8=100.0%，未舍入合计 100.0%）。
 - md5：25 个实际文件，唯一 25 个，重复组 0。
+- 注：按 REVIEW v69 及补记更正 626 s3/s4/s5 三行（s3 符合→存疑、s4 符合→不符、s5 判定不变仅改理由）；本册符合由 8 降为 6、不符由 14 升为 15、存疑由 3 升为 4，总步与缺失不变。
