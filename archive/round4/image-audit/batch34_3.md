@@ -1,51 +1,45 @@
-# 查图第34批 分册 34_3（序号 671–675）步骤图核对
+﻿# 查图第34批 分册 34_3（序号 671–675）步骤图核对
 
-核对对象：`part34_3.json`，共 5 道菜 26 步，其中 22 步有本地图片（已逐张 ViewImage 实看）、4 步无图。
+核对对象：Supabase published 菜谱 offset 660 / limit 20（按 slug 升序），本册 26 步；有图逐张 ViewImage 实看，缺图单列。
 
-| 序号 | 菜名 | 步骤号 | 步骤文字（中文） | 图片实际内容 | 判定 | 实为第K步 | 证据URL |
+判定口径：不符率 = 不符 ÷ 总步（分母冻结 26），四项未舍入合计 100%；缺失 = image_url 为空且回构 /sN.jpg HEAD 404。步骤文字为 Supabase 英文原文，未改写。
+
+| 序号 | 菜名 | 步骤号 | 步骤文字 | 图片实际内容 | 判定 | 实为第K步 | 证据URL |
 |---|---|---|---|---|---|---|---|
-| 671 | 煎冷冻饺子 | 1 | 热油，饺子平放锅中。 | 无图片（image_url 空，urllib 验证 s1.jpg/png/webp/jpeg 全404） | 缺失 | — | （空） |
-| 671 | 煎冷冻饺子 | 2 | 煎至底部金黄，约3分钟。 | 无图片（image_url 空，urllib 验证 s2.jpg/png/webp/jpeg 全404） | 缺失 | — | （空） |
-| 671 | 煎冷冻饺子 | 3 | 加水，加盖蒸5分钟。 | 无图片（image_url 空，urllib 验证 s3.jpg/png/webp/jpeg 全404） | 缺失 | — | （空） |
-| 671 | 煎冷冻饺子 | 4 | 开盖，收干水分。 | 无图片（image_url 空，urllib 验证 s4.jpg/png/webp/jpeg 全404） | 缺失 | — | （空） |
-| 672 | 锅塌里脊 | 1 | 将锅塌里脊的猪里脊300g肉洗净，切成合适大小备用。 | 盆中肉馅加酱油字幕约3克，非猪里脊洗净切块 | 不符 | 肉馅图 | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-fried-pork-loin/s1.jpg |
-| 672 | 锅塌里脊 | 2 | 准备好葱姜蒜和调味料，配料分别切好待用。 | 打鸡蛋5个搅拌备料字幕，非葱姜蒜调味料切好 | 不符 | 蛋液备料 | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-fried-pork-loin/s2.jpg |
-| 672 | 锅塌里脊 | 3 | 热锅下油，放入葱姜蒜爆香，加入猪里脊300g肉翻炒均匀。 | 厨师往热锅下肉馅，非下里脊块翻炒 | 不符 | 肉馅非里脊 | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-fried-pork-loin/s3.jpg |
-| 672 | 锅塌里脊 | 4 | 加入调味料和适量清水，大火烧开后转小火炖煮；根据食材特点调整火候，炖煮至熟透入味。（制作锅塌里脊的关键是火候掌握，食材要新鲜，调味料比例适中。） | 厨师煎蛋饼字幕料汁淋锅，非加清水炖煮里脊 | 不符 | 蛋饼环节 | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-fried-pork-loin/s4.jpg |
-| 672 | 锅塌里脊 | 5 | 出锅前尝味调整，撒上葱花即可装盘。 | 锅中滑油里脊片字幕热锅冷油，符合里脊滑油但非第5步撒葱花装盘 | 不符 | 滑油环节 | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-fried-pork-loin/s5.jpg |
-| 673 | 南煎丸子 | 1 | 猪肉馅放入大碗中，加入切碎的荸荠末50g、葱姜末、鸡蛋1个、少许盐、料酒、生抽2勺和适量淀粉，沿一个方向搅打上劲。 | 碗中葱段泡水字幕加水浸泡15分钟成葱姜水，非肉馅加荸荠末调馅 | 不符 | 葱姜水 | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-fried-pork-meatballs/s1.jpg |
-| 673 | 南煎丸子 | 2 | 将调好的肉馅分成若干等份，搓成圆球后轻轻压扁成扁圆形丸子。 | 玻璃碗肉馅加盐鸡精字幕，接近第1步调馅但非搓圆压扁 | 存疑 | 调馅片段 | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-fried-pork-meatballs/s2.jpg |
-| 673 | 南煎丸子 | 3 | 木耳30g撕成小朵，青菜心洗净，分别焯水后捞出备用。 | 肉馅加料酒酱油字幕，接近第1步调馅非第3步木耳青菜焯水 | 不符 | 调馅片段 | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-fried-pork-meatballs/s3.jpg |
-| 673 | 南煎丸子 | 4 | 平底锅烧热倒油，油温五成热时，将丸子逐个放入锅中，小火慢煎至两面金黄定型，盛出控油。 | 加葱姜水字幕，非平底锅煎丸子两面金黄 | 不符 | 调馅视频 | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-fried-pork-meatballs/s4.jpg |
-| 673 | 南煎丸子 | 5 | 炒锅留底油，放入葱姜爆香，加入生抽2勺、老抽、适量热水烧开放开。 | 肉馅打入一颗全蛋字幕，非葱姜爆香加生抽老抽热水 | 不符 | 调馅视频 | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-fried-pork-meatballs/s5.jpg |
-| 673 | 南煎丸子 | 6 | 放入煎好的丸子，大火烧开后转小火，加盖闷烧约15分钟。 | 肉馅加淀粉字幕，非丸子加盖闷烧15分钟 | 不符 | 调馅视频 | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-fried-pork-meatballs/s6.jpg |
-| 673 | 南煎丸子 | 7 | 开盖转大火收汁，放入木耳30g和青菜心，淋入水淀粉勾芡，至汤汁浓稠即可出锅装盘。 | 充分搅拌肉馅字幕，非收汁勾芡放木耳青菜心 | 不符 | 调馅视频 | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-fried-pork-meatballs/s7.jpg |
-| 674 | 锅塌豆腐 | 1 | 北豆腐切成约0.5厘米厚、6厘米见方的大片，共12片左右，用厨房纸吸干表面水分。 | 刀切姜丝字幕姜切丝，非北豆腐切厚片吸干水 | 不符 | 字幕视频 | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-fried-tofu/s1.jpg |
-| 674 | 锅塌豆腐 | 2 | 猪肉馅加葱姜末、少许盐、生抽1勺、白胡椒粉搅打上劲（纯素版可换成香菇馅）；取一片豆腐，均匀抹上一层肉馅，再盖上另一片豆腐，轻轻压实，做成豆腐盒。 | 白盘豆腐块撒盐淀粉字幕腌制片刻，非第2步抹肉馅做豆腐盒 | 不符 | 字幕视频 | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-fried-tofu/s2.jpg |
-| 674 | 锅塌豆腐 | 3 | 鸡蛋2个打散，将做好的豆腐盒两面沾上一层干淀粉，再放入蛋液中均匀裹上蛋液。 | 豆腐片裹蛋液字幕豆腐裹匀蛋液，符合第3步裹蛋液但非第2步做盒 | 不符 | 图序错位 | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-fried-tofu/s3.jpg |
-| 674 | 锅塌豆腐 | 4 | 平底锅烧热倒油，油温五成热时，将豆腐盒逐个放入锅中，小火慢煎；煎至一面金黄定型后，轻轻翻面，煎另一面至金黄。 | 锅底油爆香葱姜泰椒虾米字幕，非平底锅煎豆腐盒 | 不符 | 字幕视频 | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-fried-tofu/s4.jpg |
-| 674 | 锅塌豆腐 | 5 | 沿锅边淋入少许清水，加盖焖约2分钟，至肉馅熟透，汤汁收干。 | 锅中煎好豆腐块入酱汁字幕转小火放豆腐块，接近回锅焖非第4步煎 | 存疑 | 回锅焖 | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-fried-tofu/s5.jpg |
-| 674 | 锅塌豆腐 | 6 | 出锅装盘，撒上香菜末即可。 | 筷子夹金黄豆腐装盘字幕出锅，符合第6步出锅装盘但无香菜末 | 符合 | 无香菜 | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-fried-tofu/s6.jpg |
-| 675 | 香煎带鱼 | 1 | 带鱼洗净沥干，用厨房纸吸干表面水分。 | 黄碗带鱼段，符合带鱼洗净沥干 | 符合 | — | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-seared-hairtail/s1.jpg |
-| 675 | 香煎带鱼 | 2 | 加少许盐、黑胡椒粉料酒20ml腌制10分钟（可选）。 | 白盘葱段+花椒+姜片+蒜+五香粉，非盐黑胡椒粉料酒腌制 | 不符 | 香料备料 | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-seared-hairtail/s2.jpg |
-| 675 | 香煎带鱼 | 3 | 平底锅烧热倒油，油热后下入带鱼500g，中火煎制。（煎之前一定要把表面水分擦干，不然不香还溅油）；煎至一面金黄定型后翻面，继续煎另一面。（不要频繁翻面，一面煎定型金黄了再翻，不容易碎）；两面都煎至金黄熟透，内部温度达标（或用筷子扎透无血水）。 | 黄碗带鱼+葱姜丝+橙皮腌，接近第2步腌制但料不同 | 存疑 | 腌料异 | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-seared-hairtail/s3.jpg |
-| 675 | 香煎带鱼 | 4 | 出锅前可淋少许生抽/撒葱花，装盘即可。 | 往碗里倒绿色瓶装饮料（啤酒/雪碧），非平底锅煎带鱼 | 不符 | 饮料腌渍 | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-seared-hairtail/s4.jpg |
+| 671 | Pan-Fried Frozen Dumplings | 1 | Heat oil in pan, arrange dumplings flat side down. | image_url 为空；回构 `sN.jpg` HEAD 404；png/webp/jpeg 同 404 | 缺失 | — | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-fried-frozen-dumplings/s1.jpg |
+| 671 | Pan-Fried Frozen Dumplings | 2 | Fry until bottom is golden, 3 min. | image_url 为空；回构 `sN.jpg` HEAD 404；png/webp/jpeg 同 404 | 缺失 | — | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-fried-frozen-dumplings/s2.jpg |
+| 671 | Pan-Fried Frozen Dumplings | 3 | Add water, cover, steam 5 min. | image_url 为空；回构 `sN.jpg` HEAD 404；png/webp/jpeg 同 404 | 缺失 | — | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-fried-frozen-dumplings/s3.jpg |
+| 671 | Pan-Fried Frozen Dumplings | 4 | Uncover, cook until water evaporates. | image_url 为空；回构 `sN.jpg` HEAD 404；png/webp/jpeg 同 404 | 缺失 | — | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-fried-frozen-dumplings/s4.jpg |
+| 672 | Pan-Fried Pork Loin | 1 | Wash 300g of pork loin for Guotai Liriji and cut it into suitable sizes for later use. | 不锈钢盆中切好的猪肉片，勺子往肉上淋深色酱油；画面下方字幕「盆中加入适量的酱油（约3克）」 | 不符 | 第2步调味 | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-fried-pork-loin/s1.jpg |
+| 672 | Pan-Fried Pork Loin | 2 | Prepare the green onion, ginger, garlic, and seasonings. Chop all the ingredients separately and set aside. | 木质案板旁，一只手端起不锈钢盆，旁边小盆盛蛋液/淀粉；字幕「准备鸡蛋5个依次打入盆中搅拌均匀 备用」 | 不符 | 非本步（备蛋液） | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-fried-pork-loin/s2.jpg |
+| 672 | Pan-Fried Pork Loin | 3 | Heat oil in the pan, add green onion, ginger, and garlic to release their aroma. Add 300g of pork loin and stir-fry evenly. | 厨师将盆中猪肉片倒入热油炒锅，锅中油光明显；字幕涉及里脊下锅 | 符合 | 第3步下肉滑炒 | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-fried-pork-loin/s3.jpg |
+| 672 | Pan-Fried Pork Loin | 4 | Add the seasonings and an appropriate amount of water. Bring to a boil over high heat, then reduce to low heat to simmer. Adjust the heat according to the ingredients, simmering until fully cooked and flavorful. (Key to Guotai Liriji is controlling the heat; ensure ingredients are fresh and seasoning ratios are moderate.) | 黑锅中摊着一张大圆蛋饼，厨师端碗往锅中淋汁；字幕「蛋饼煎香之后再将准备好的料汁淋入锅中」 | 不符 | 非本菜（蛋饼，配方无蛋） | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-fried-pork-loin/s4.jpg |
+| 672 | Pan-Fried Pork Loin | 5 | Taste and adjust seasoning before removing from heat. Sprinkle with chopped green onions and serve. | 黑锅中猪肉片浸在浅色汤汁里，勺子在锅中推拌；无葱花、未装盘；字幕「里脊肉下锅滑油必须使用热锅冷油」 | 存疑 | 第5步收尾（未见调味/葱花/装盘） | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-fried-pork-loin/s5.jpg |
+| 673 | Pan-Fried Pork Meatballs | 1 | Place minced pork in a large bowl. Add 50g chopped water chestnut, minced green onion and ginger, 1 egg, a pinch of salt, cooking wine, 2 tbsp light soy sauce, and an appropriate amount of starch. Mix in one direction until the mixture becomes sticky and elastic. | 白瓷碗中装满葱段/姜丝，正加水浸泡；字幕「加水浸泡十五分钟成葱姜水」 | 存疑 | 第1步备葱姜水（未见肉馅） | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-fried-pork-meatballs/s1.jpg |
+| 673 | Pan-Fried Pork Meatballs | 2 | Divide the meat filling into equal portions. Roll into balls and gently press into flattened oval shapes. | 玻璃碗中猪肉馅，手拿小勺往肉馅上撒盐/鸡精；字幕「加入盐、鸡精各一匙」 | 不符 | 第1步拌馅 | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-fried-pork-meatballs/s2.jpg |
+| 673 | Pan-Fried Pork Meatballs | 3 | Tear 30g wood ear mushrooms into small pieces and wash the bok choy hearts. Blanch them separately and set aside. | 玻璃碗中猪肉馅，手持勺子淋入料酒/酱油；字幕「加入料酒、酱油各一勺」 | 不符 | 第1步拌馅 | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-fried-pork-meatballs/s3.jpg |
+| 673 | Pan-Fried Pork Meatballs | 4 | Heat oil in a non-stick pan. When the oil reaches 50% heat (moderate), place the meatballs in the pan one by one. Pan-fry over low heat until both sides are golden brown and set. Remove and drain excess oil. | 手持勺子将葱姜水淋入猪肉馅，碗中肉馅呈粉白色；字幕「加入葱姜水」 | 不符 | 第1步拌馅 | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-fried-pork-meatballs/s4.jpg |
+| 673 | Pan-Fried Pork Meatballs | 5 | Leave a little oil in the wok, add minced green onion and ginger and stir-fry until fragrant. Add 2 tbsp light soy sauce, dark soy sauce, and an appropriate amount of hot water. Bring to a boil. | 一只手把整颗鸡蛋打入猪肉馅，蛋黄完整；字幕「打入一颗全蛋」 | 不符 | 第1步拌馅 | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-fried-pork-meatballs/s5.jpg |
+| 673 | Pan-Fried Pork Meatballs | 6 | Add the fried meatballs. Bring to a boil over high heat, then reduce to low heat. Cover and braise for about 15 minutes. | 猪肉馅上撒入大量白色淀粉，旁有蛋液；字幕「加入适量淀粉」 | 不符 | 第1步拌馅 | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-fried-pork-meatballs/s6.jpg |
+| 673 | Pan-Fried Pork Meatballs | 7 | Uncover and increase heat to reduce the sauce. Add the 30g wood ear mushrooms and bok choy hearts. Pour in a starch slurry to thicken until the sauce is viscous. Serve on a plate. | 猪肉馅与蛋液、淀粉充分搅拌后的黏稠特写；字幕「充分搅拌」 | 不符 | 第1步拌馅 | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-fried-pork-meatballs/s7.jpg |
+| 674 | Pan-Fried Tofu | 1 | Cut firm tofu into large slices approximately 0.5cm thick and 6cm square, about 12 slices in total. Pat dry with kitchen paper to remove surface moisture. | 菜刀在木砧板上把生姜切成细丝；字幕「姜切丝」；无豆腐 | 不符 | 非本步（切姜丝） | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-fried-tofu/s1.jpg |
+| 674 | Pan-Fried Tofu | 2 | Prepare pork filling: Mix minced pork with minced ginger and scallions, a pinch of salt, and 1 spoonful of light soy sauce. Stir vigorously until the mixture becomes sticky. (For a vegan version, replace with minced shiitake mushroom). Take one tofu slice, spread a layer of meat filling evenly on it, then cover with another tofu slice and press gently to form a 'tofu box'. | 白盘中摆着多块长方形豆腐片，手往豆腐上撒盐与白色干淀粉；字幕「撒盐与干淀粉腌制片刻」 | 不符 | 非本步（豆腐拍粉） | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-fried-tofu/s2.jpg |
+| 674 | Pan-Fried Tofu | 3 | Whisk 2 eggs. Dredge both sides of the tofu boxes in dry cornstarch, then dip them into the beaten egg to coat evenly. | 白盘旁，手夹一块豆腐在黄色蛋液中拖裹；字幕「豆腐裹匀蛋液」；豆腐未见夹馅 | 符合 | 第3步裹蛋液 | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-fried-tofu/s3.jpg |
+| 674 | Pan-Fried Tofu | 4 | Heat oil in a non-stick skillet over medium heat. When the oil reaches 50% heat (approx. 150°C), place the tofu boxes in the pan one by one. Fry slowly over low heat. Once one side is golden and set, gently flip and fry the other side until golden. | 黑锅中热油，下葱段、姜丝、红辣椒圈、虾米煸炒；字幕「锅内留底油放入葱、姜、泰椒、虾米」 | 不符 | 非本步（炒底料） | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-fried-tofu/s4.jpg |
+| 674 | Pan-Fried Tofu | 5 | Pour a small amount of water along the edge of the pan, cover with a lid, and steam for about 2 minutes until the filling is cooked through and the liquid has reduced. | 黑锅中三块煎黄的豆腐浸在深色酱汁里小火煮；字幕「转小火放入煎好的豆腐块」；无锅盖 | 存疑 | 第5步烧制（未见加盖/收汁） | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-fried-tofu/s5.jpg |
+| 674 | Pan-Fried Tofu | 6 | Plate the dish and garnish with chopped coriander. | 白盘盛两块煎至金黄的豆腐，筷子夹起一块；字幕「出锅」；无香菜 | 符合 | 第6步装盘 | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-fried-tofu/s6.jpg |
+| 675 | Pan-Seared Hairtail | 1 | Clean the ribbon fish and pat dry with paper towels to remove surface moisture. | 黄色碗中堆满切段的生带鱼，鱼段银白、断面整齐 | 符合 | 第1步洗净切段 | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-seared-hairtail/s1.jpg |
+| 675 | Pan-Seared Hairtail | 2 | Marinate with a little salt, black pepper, and 20ml cooking wine for 10 minutes (optional). | 白盘上分别放葱白丝、花椒粒、姜丝、干橘皮、白色盐/胡椒粉；无鱼、无腌拌动作 | 存疑 | 第2步腌料备料 | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-seared-hairtail/s2.jpg |
+| 675 | Pan-Seared Hairtail | 3 | Heat oil in a non-stick pan. Once hot, add 500g of ribbon fish and pan-fry over medium heat. (Ensure surface moisture is completely wiped off before frying to prevent splattering and ensure crispiness.) Once one side is golden and set, flip and fry the other side. (Avoid frequent flipping; wait until one side is golden and set to prevent breaking.) Fry both sides until golden and cooked through, ensuring the internal temperature is达标 or a chopstick pierces through without bleeding. | 黄色碗中带鱼段上铺葱白丝、姜丝、干橘皮，鱼仍为生；无锅、无煎制 | 不符 | 第2步腌制 | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-seared-hairtail/s3.jpg |
+| 675 | Pan-Seared Hairtail | 4 | Before removing from the pan, drizzle a little light soy sauce and sprinkle with chopped green onions. Plate and serve. | 绿色玻璃瓶往盛带鱼和葱姜的碗中倒液体（料酒），碗中已有橘皮；无煎锅 | 不符 | 第2步加料酒腌制 | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-seared-hairtail/s4.jpg |
 
 ## 统计
 
-- 总步数：26（有图 22，无图 4）；实际看图 22 张，未看图 0 张。
-- 符合：2 (7.7%)
-- 不符：17 (65.4%)
-- 存疑：3 (11.5%)
-- 缺失：4 (15.4%)
-- 不符率：17/26 = 65.4%（分母为总步）
-- **md5 重复组：0 组**（规则：仅两个实际存在文件同 md5 才算一组；404 无 md5 不参与；同一文件重复下载算 1 个文件。本册参与比较 22 个唯一文件；菜内/菜间均已比对）。
-
-## 重点问题
-
-1. **671 煎冷冻饺子整菜缺图**（4步）：image_url 全空，urllib 四扩展全 404。
-2. **672 锅塌里脊（专业厨师视频截图，5步全不符）**：字幕"盆中加酱油3克""打鸡蛋5个""热锅冷油"等均与步骤文字错位；且文字本身是通用模板（"根据食材特点调整火候"）。
-3. **673 南煎丸子（整条调肉馅教学视频，6不符1存疑）**：s1 葱姜水、s2/s3 调馅、s4 加葱姜水、s5 打蛋、s6 加淀粉、s7 充分搅拌——与煎丸子/烧制/勾芡完全脱节。
-4. **674 锅塌豆腐（第三方中文字幕教学视频）**：s1 切姜丝、s2 豆腐撒盐淀粉、s4 爆香虾米——工序错位；s5 回锅焖存疑、s6 出锅装盘符合。
-5. **675 香煎带鱼（啤酒/饮料带鱼腌渍他做法）**：s1 带鱼段符合；s4 往碗里倒绿色瓶装饮料（啤酒/雪碧），非平底锅煎带鱼。
-6. **文字 vs 图片**：671 缺图；672/673/674 视频截图工序错位；675 他做法。
+- 总步数：26；实际看图 22 张，未看 0 张；缺图 4 步。
+- 符合：4（15.4%）
+- 不符：14（53.8%）
+- 存疑：4（15.4%）
+- 缺失：4（15.4%）
+- 不符率：14/26 = 53.8%（分母为总步）。
+- md5：22 个实际文件，唯一 22 个，重复组 0。
+- 缺图：671 s1、671 s2、671 s3、671 s4。

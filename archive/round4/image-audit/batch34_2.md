@@ -1,46 +1,40 @@
-# 查图第34批 分册 34_2（序号 666–670）步骤图核对
+﻿# 查图第34批 分册 34_2（序号 666–670）步骤图核对
 
-核对对象：`part34_2.json`，共 5 道菜 21 步，其中 17 步有本地图片（已逐张 ViewImage 实看）、4 步无图。
+核对对象：Supabase published 菜谱 offset 660 / limit 20（按 slug 升序），本册 21 步；有图逐张 ViewImage 实看，缺图单列。
 
-| 序号 | 菜名 | 步骤号 | 步骤文字（中文） | 图片实际内容 | 判定 | 实为第K步 | 证据URL |
+判定口径：不符率 = 不符 ÷ 总步（分母冻结 21），四项未舍入合计 100%；缺失 = image_url 为空且回构 /sN.jpg HEAD 404。步骤文字为 Supabase 英文原文，未改写。
+
+| 序号 | 菜名 | 步骤号 | 步骤文字 | 图片实际内容 | 判定 | 实为第K步 | 证据URL |
 |---|---|---|---|---|---|---|---|
-| 666 | 海蛎煎 | 1 | 生蚝150g用淡盐水轻洗去壳渣，沥干水分。 | 生蚝特写，符合生蚝150g淡盐水轻洗沥干 | 符合 | — | https://jimmyta0899.github.io/wokmaster-steps/steps/oyster-omelet-2/s1.jpg |
-| 666 | 海蛎煎 | 2 | 红薯粉50g加水调成能挂住勺的稀糊，加盐、白胡椒粉1g和姜末拌匀。 | 蓝盆水中手洗生蚝，接近第1步清洗非第2步调红薯粉糊 | 存疑 | 步骤错位 | https://jimmyta0899.github.io/wokmaster-steps/steps/oyster-omelet-2/s2.jpg |
-| 666 | 海蛎煎 | 3 | 蒜苗30g切段，鸡蛋2个打散备用。 | 不锈钢锅沸水，非蒜苗切段鸡蛋打散 | 不符 | 煮制图 | https://jimmyta0899.github.io/wokmaster-steps/steps/oyster-omelet-2/s3.jpg |
-| 666 | 海蛎煎 | 4 | 平底锅多放油烧热，倒入红薯粉50g糊摊成薄饼；撒上生蚝150g和蒜苗段30g，煎1分钟至底部定型微黄。（煎到边缘微焦才香）；沿边淋入蛋液，翻面再煎1分钟至两面金黄。 | 锅中沸水煮生蚝，非平底锅煎粉糊摊饼撒生蚝 | 不符 | 煮非煎 | https://jimmyta0899.github.io/wokmaster-steps/steps/oyster-omelet-2/s4.jpg |
-| 666 | 海蛎煎 | 5 | 出锅切块，蘸甜辣酱20g吃。 | 碗中红色辣酱+肉末+白色粉，是拌馅非海蛎煎切块蘸甜辣酱 | 不符 | 他菜拌馅 | https://jimmyta0899.github.io/wokmaster-steps/steps/oyster-omelet-2/s5.jpg |
-| 667 | 蚝油杏鲍菇 | 1 | 杏鲍菇洗净切滚刀块或厚片，青红椒切块，蒜切末。 | 砧板杏鲍菇条+蒜片+小米辣，符合杏鲍菇切条青红椒蒜切末 | 符合 | 小米辣替青红椒 | https://jimmyta0899.github.io/wokmaster-steps/steps/oyster-sauce-king-oyster-mushrooms/s1.jpg |
-| 667 | 蚝油杏鲍菇 | 2 | 调碗汁：蚝油、生抽、白糖、淀粉加3勺水搅匀。 | 锅中煸杏鲍菇+姜片两格图，接近第3步煸炒非第2步调碗汁 | 不符 | 图序错位 | https://jimmyta0899.github.io/wokmaster-steps/steps/oyster-sauce-king-oyster-mushrooms/s2.jpg |
-| 667 | 蚝油杏鲍菇 | 3 | 油热下杏鲍菇中火煸炒至表面微黄出香味（杏鲍菇要煸透）；下蒜末炒香，加青红椒翻炒1分钟。 | 锅中杏鲍菇+勺淋深色生抽，接近第3步煸炒调味 | 存疑 | 淋生抽 | https://jimmyta0899.github.io/wokmaster-steps/steps/oyster-sauce-king-oyster-mushrooms/s3.jpg |
-| 667 | 蚝油杏鲍菇 | 4 | 倒入碗汁大火炒到汁液裹匀杏鲍菇即可。 | 锅中杏鲍菇+勺淋浅色碗汁，符合第4步倒碗汁裹匀 | 符合 | — | https://jimmyta0899.github.io/wokmaster-steps/steps/oyster-sauce-king-oyster-mushrooms/s4.jpg |
-| 668 | 海蛎豆腐汤 | 1 | 海蛎洗净沥干，豆腐切块，芹菜切段，蒜切片。 | 白汤中漂浮海蛎，接近海蛎汤但无豆腐块芹菜蒜片 | 存疑 | 汤接近 | https://jimmyta0899.github.io/wokmaster-steps/steps/oyster-tofu-soup/s1.jpg |
-| 668 | 海蛎豆腐汤 | 2 | 高汤烧开，下豆腐煮3分钟；下海蛎，煮1分钟（海蛎别久煮）。 | 锅中炒香菇片+蚕豆，非高汤下豆腐煮3分钟下海蛎 | 不符 | 他菜配料 | https://jimmyta0899.github.io/wokmaster-steps/steps/oyster-tofu-soup/s2.jpg |
-| 668 | 海蛎豆腐汤 | 3 | 加盐白胡椒粉调味。 | 生海蛎+白色粉堆，非加盐白胡椒粉调味 | 不符 | 生蚝拌粉 | https://jimmyta0899.github.io/wokmaster-steps/steps/oyster-tofu-soup/s3.jpg |
-| 668 | 海蛎豆腐汤 | 4 | 勾薄茨，撒芹菜和蒜片出锅。 | 锅中汤+香菇片+葱花，接近勾芡撒芹菜出锅但香菇非海蛎豆腐 | 存疑 | 他菜成品 | https://jimmyta0899.github.io/wokmaster-steps/steps/oyster-tofu-soup/s4.jpg |
-| 669 | 牛肉煎包 | 1 | 牛肉洗净沥干，用厨房纸吸干表面水分。 | 黑色揉面垫圆形面团，非牛肉洗净吸干表面水分 | 不符 | 面团图 | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-fried-beef-buns/s1.jpg |
-| 669 | 牛肉煎包 | 2 | 加少许盐、黑胡椒/料酒腌制10分钟（可选）。 | 揉面垫长条面坯，非牛肉加盐黑胡椒料酒腌制 | 不符 | 面团图 | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-fried-beef-buns/s2.jpg |
-| 669 | 牛肉煎包 | 3 | 平底锅烧热倒油，油热后下入面粉120g，中火煎制。（煎之前一定要把表面水分擦干，不然煎不香还溅油）；煎至一面金黄定型后翻面，继续煎另一面。（不要频繁翻面，一面煎定型金黄了再翻，不容易碎）；两面都煎至金黄熟透，内部温度达标（或用筷子扎透无血水）。 | 对折面坯，非平底锅下入面粉120g中火煎制 | 不符 | 面团图 | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-fried-beef-buns/s3.jpg |
-| 669 | 牛肉煎包 | 4 | 出锅前可淋少许生抽/撒葱花 5g10ml5g，装盘即可。 | 擀开的面皮，非出锅前淋生抽撒葱花装盘 | 不符 | 面皮图 | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-fried-beef-buns/s4.jpg |
-| 670 | 生煎 | 1 | 揉面团，醒30分钟。 | 无图片（image_url 空，urllib 验证 s1.jpg/png/webp/jpeg 全404） | 缺失 | — | （空） |
-| 670 | 生煎 | 2 | 猪肉、猪皮冻、姜拌匀。 | 无图片（image_url 空，urllib 验证 s2.jpg/png/webp/jpeg 全404） | 缺失 | — | （空） |
-| 670 | 生煎 | 3 | 包馅，捏褶。 | 无图片（image_url 空，urllib 验证 s3.jpg/png/webp/jpeg 全404） | 缺失 | — | （空） |
-| 670 | 生煎 | 4 | 煎底至金黄，加水，加盖蒸8分钟。 | 无图片（image_url 空，urllib 验证 s4.jpg/png/webp/jpeg 全404） | 缺失 | — | （空） |
+| 666 | Oyster Omelet | 1 | Gently wash 150g of oysters in light salt water to remove shell fragments, then drain. | 去壳生牡蛎肉堆满画面，蚝肉饱满带汁 | 符合 | 第1步清洗牡蛎 | https://jimmyta0899.github.io/wokmaster-steps/steps/oyster-omelet-2/s1.jpg |
+| 666 | Oyster Omelet | 2 | Mix 50g of sweet potato starch with water to form a thin batter that coats the back of a spoon. Mix in salt and 1g of white pepper. | 双手在蓝色塑料盆的流水下搓洗牡蛎/杂物，盆中起泡；无淀粉糊 | 不符 | 第1步清洗 | https://jimmyta0899.github.io/wokmaster-steps/steps/oyster-omelet-2/s2.jpg |
+| 666 | Oyster Omelet | 3 | Cut 30g of garlic shoots into sections. Beat 2 eggs and set aside. | 不锈钢锅中的清水正在沸腾，水面大泡翻滚；无蒜苗、无蛋液 | 不符 | 非本步（烧水） | https://jimmyta0899.github.io/wokmaster-steps/steps/oyster-omelet-2/s3.jpg |
+| 666 | Oyster Omelet | 4 | Heat plenty of oil in a flat pan. Pour in the 50g sweet potato starch batter and spread into a thin pancake. Sprinkle 150g of oysters and 30g of garlic shoot sections on top, pan-fry for 1 minute until the bottom is set and slightly yellow. (It is fragrant only when the edges are slightly charred.) Pour the beaten eggs around the edges, flip, and pan-fry for another 1 minute until both sides are golden. | 沸水锅中多只牡蛎翻滚，水面浮白沫；非平底锅、无淀粉糊、无蛋液 | 不符 | 非本步（焯牡蛎） | https://jimmyta0899.github.io/wokmaster-steps/steps/oyster-omelet-2/s4.jpg |
+| 666 | Oyster Omelet | 5 | Cut into pieces, serve with 20g of sweet and spicy sauce for dipping. | 蓝边碗中盛红色甜辣酱，旁有碎花生与白色粉末；无蛋饼、无切块装盘 | 不符 | 非本步（仅蘸料） | https://jimmyta0899.github.io/wokmaster-steps/steps/oyster-omelet-2/s5.jpg |
+| 667 | King Oyster Mushrooms in Oyster Sauce | 1 | Wash king oyster mushrooms, then cut into rolling-cut chunks or thick slices. Dice green and red bell peppers. Mince garlic. | 木砧板上堆着切成长条的杏鲍菇、姜片、红绿辣椒圈；右下角刻字「天竹」 | 符合 | 第1步切菇备椒 | https://jimmyta0899.github.io/wokmaster-steps/steps/oyster-sauce-king-oyster-mushrooms/s1.jpg |
+| 667 | King Oyster Mushrooms in Oyster Sauce | 2 | Prepare a sauce bowl: mix oyster sauce, soy sauce, sugar, cornstarch, and 3 spoons of water until smooth. | 上下拼图：上为黑锅中姜丝煸油，下为黑锅中杏鲍菇条翻炒；无调料碗 | 不符 | 第3步炒菇 | https://jimmyta0899.github.io/wokmaster-steps/steps/oyster-sauce-king-oyster-mushrooms/s2.jpg |
+| 667 | King Oyster Mushrooms in Oyster Sauce | 3 | Heat oil and stir-fry the king oyster mushrooms over medium heat until lightly browned and fragrant (ensure they are thoroughly cooked). Add minced garlic and stir-fry until fragrant. Add green and red peppers and stir-fry for 1 minute. | 黑锅中杏鲍菇条炒软，白色勺子舀深色酱汁淋入；无红绿椒 | 不符 | 第4步淋酱汁 | https://jimmyta0899.github.io/wokmaster-steps/steps/oyster-sauce-king-oyster-mushrooms/s3.jpg |
+| 667 | King Oyster Mushrooms in Oyster Sauce | 4 | Pour in the prepared sauce. Stir-fry over high heat until the sauce coats the mushrooms evenly. | 黑锅中杏鲍菇裹上深色酱汁，勺子继续淋汁，锅边有热气 | 符合 | 第4步淋汁翻炒 | https://jimmyta0899.github.io/wokmaster-steps/steps/oyster-sauce-king-oyster-mushrooms/s4.jpg |
+| 668 | Oyster & Tofu Soup | 1 | Clean and drain the oysters. Cut the tofu into blocks, chop the celery into segments, and slice the garlic. | 白碗中多只牡蛎泡在乳白色液体里，表面有细泡；无豆腐、无芹菜、无蒜片 | 存疑 | 第1步洗牡蛎（其余配料未见） | https://jimmyta0899.github.io/wokmaster-steps/steps/oyster-tofu-soup/s1.jpg |
+| 668 | Oyster & Tofu Soup | 2 | Bring the stock to a boil, add the tofu and cook for 3 minutes. Add the oysters and cook for 1 minute (do not overcook the oysters). | 黑锅中香菇片与青豆/毛豆同炒，木铲翻动；无豆腐、无牡蛎、无汤 | 不符 | 非本菜（香菇毛豆） | https://jimmyta0899.github.io/wokmaster-steps/steps/oyster-tofu-soup/s2.jpg |
+| 668 | Oyster & Tofu Soup | 3 | Season with salt and white pepper. | 白碗中牡蛎裹满白色干粉/淀粉，粉层很厚；无盐、无白胡椒 | 不符 | 非本步（牡蛎裹粉） | https://jimmyta0899.github.io/wokmaster-steps/steps/oyster-tofu-soup/s3.jpg |
+| 668 | Oyster & Tofu Soup | 4 | Thicken with a light slurry, sprinkle with celery and garlic slices, and serve. | 锅中乳白汤沸腾，内有豆腐块、香菇片、青色芹菜/蒜叶；未见明显牡蛎 | 符合 | 第4步勾芡撒芹菜蒜片（另有香菇） | https://jimmyta0899.github.io/wokmaster-steps/steps/oyster-tofu-soup/s4.jpg |
+| 669 | Pan-Fried Beef Buns | 1 | Wash the beef and pat dry to remove surface moisture. | 黑色揉面垫上的光滑白色面团，垫上印 15/18/21cm 刻度圈 | 不符 | 非本菜（和面） | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-fried-beef-buns/s1.jpg |
+| 669 | Pan-Fried Beef Buns | 2 | Marinate with a pinch of salt and black pepper/cooking wine for 10 minutes (optional). | 揉面垫上擀开的长方形白色面片，上方有刻度尺 | 不符 | 非本菜（擀面） | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-fried-beef-buns/s2.jpg |
+| 669 | Pan-Fried Beef Buns | 3 | Heat oil in a non-stick pan. Once hot, add 120g flour-coated beef. Pan-fry over medium heat. (Ensure the surface is completely dry before frying to avoid splattering and ensure a good crust.) Flip once one side is golden and set. Do not flip frequently; only flip when one side is golden and set to prevent breaking. Fry until both sides are golden and cooked through, reaching the desired internal temperature (or pierce with a chopstick to check that no blood comes out). | 揉面垫上将面片折叠、边缘压合，仍为白色生面团 | 不符 | 非本菜（折叠面团） | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-fried-beef-buns/s3.jpg |
+| 669 | Pan-Fried Beef Buns | 4 | Before removing from the pan, drizzle with a little light soy sauce and sprinkle with 5g chopped green onions (or 10ml soy sauce). Plate and serve. | 揉面垫上折好的薄面片，边缘不齐，准备继续擀制 | 不符 | 非本菜（面片折叠） | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-fried-beef-buns/s4.jpg |
+| 670 | Sheng Jian Bao (Pan-Fried Pork Buns) | 1 | Make dough, rest 30 min. | image_url 为空；回构 `sN.jpg` HEAD 404；png/webp/jpeg 同 404 | 缺失 | — | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-fried-buns/s1.jpg |
+| 670 | Sheng Jian Bao (Pan-Fried Pork Buns) | 2 | Mix pork, gelatin stock, ginger. | image_url 为空；回构 `sN.jpg` HEAD 404；png/webp/jpeg 同 404 | 缺失 | — | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-fried-buns/s2.jpg |
+| 670 | Sheng Jian Bao (Pan-Fried Pork Buns) | 3 | Fill and pleat buns. | image_url 为空；回构 `sN.jpg` HEAD 404；png/webp/jpeg 同 404 | 缺失 | — | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-fried-buns/s3.jpg |
+| 670 | Sheng Jian Bao (Pan-Fried Pork Buns) | 4 | Pan-fry bottom until golden, add water, cover, steam 8 min. | image_url 为空；回构 `sN.jpg` HEAD 404；png/webp/jpeg 同 404 | 缺失 | — | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-fried-buns/s4.jpg |
 
 ## 统计
 
-- 总步数：21（有图 17，无图 4）；实际看图 17 张，未看图 0 张。
-- 符合：3 (14.3%)
-- 不符：10 (47.6%)
-- 存疑：4 (19.0%)
-- 缺失：4 (19.0%)
-- 不符率：10/21 = 47.6%（分母为总步）
-- **md5 重复组：0 组**（规则：仅两个实际存在文件同 md5 才算一组；404 无 md5 不参与；同一文件重复下载算 1 个文件。本册参与比较 17 个唯一文件；菜内/菜间均已比对）。
-
-## 重点问题
-
-1. **666 海蛎煎（煮生蚝+拌馅他做法）**：仅 s1 生蚝符合；s3 沸水煮、s4 煮蚝、s5 辣酱肉末拌粉——与煎粉糊摊饼完全无关。
-2. **667 蚝油杏鲍菇（本册较好）**：s1 杏鲍菇切条符合、s4 淋碗汁符合；s2 煸炒图前移。
-3. **668 海蛎豆腐汤（香菇蚕豆汤他菜）**：s1 白汤海蛎存疑、s4 汤+香菇片存疑；s2 炒香菇蚕豆、s3 生蚝拌粉均不符。
-4. **669 牛肉煎包（全不符）**：四张全是面团整形图（圆面团→长条→对折→擀皮），与牛肉煎包无关；且文字本身错乱（"下入面粉120g煎制"）。
-5. **670 生煎整菜缺图**（4步）：image_url 全空，urllib 四扩展全 404。
-6. **文字 vs 图片**：670 缺图；669 整菜他图+文字错乱；666/668 他菜串图；667 较连贯。
+- 总步数：21；实际看图 17 张，未看 0 张；缺图 4 步。
+- 符合：4（19.0%）
+- 不符：12（57.1%）
+- 存疑：1（4.8%）
+- 缺失：4（19.0%）
+- 不符率：12/21 = 57.1%（分母为总步）。
+- md5：17 个实际文件，唯一 17 个，重复组 0。
+- 缺图：670 s1、670 s2、670 s3、670 s4。

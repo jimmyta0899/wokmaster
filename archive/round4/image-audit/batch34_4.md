@@ -1,50 +1,43 @@
-# 查图第34批 分册 34_4（序号 676–680）步骤图核对
+﻿# 查图第34批 分册 34_4（序号 676–680）步骤图核对
 
-核对对象：`part34_4.json`，共 5 道菜 25 步，其中 25 步有本地图片（已逐张 ViewImage 实看）、0 步无图。
+核对对象：Supabase published 菜谱 offset 660 / limit 20（按 slug 升序），本册 25 步；有图逐张 ViewImage 实看，缺图单列。
 
-| 序号 | 菜名 | 步骤号 | 步骤文字（中文） | 图片实际内容 | 判定 | 实为第K步 | 证据URL |
+判定口径：不符率 = 不符 ÷ 总步（分母冻结 25），四项未舍入合计 100%；缺失 = image_url 为空且回构 /sN.jpg HEAD 404。步骤文字为 Supabase 英文原文，未改写。
+
+| 序号 | 菜名 | 步骤号 | 步骤文字 | 图片实际内容 | 判定 | 实为第K步 | 证据URL |
 |---|---|---|---|---|---|---|---|
-| 676 | 香煎黄花鱼 | 1 | 黄花鱼处理干净，两面划刀，用料酒、盐、白胡椒粉腌15分钟。 | 白盘划刀黄花鱼+姜片，符合处理干净两面划刀腌制 | 符合 | — | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-seared-yellow-croaker/s1.jpg |
-| 676 | 香煎黄花鱼 | 2 | 用厨房纸彻底擦干，两面拍薄薄一层淀粉。 | 白盘划刀黄花鱼，接近第1步处理非第2步擦干拍粉 | 不符 | 图序错位 | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-seared-yellow-croaker/s2.jpg |
-| 676 | 香煎黄花鱼 | 3 | 热锅凉油，中火下鱼煎4分钟至底面金黄再翻面煎3分钟。(拍薄淀粉+锅够热，是煎鱼不破皮的两个前提。) | 厨房纸上生鱼吸干，接近第2步擦干但未见拍淀粉 | 存疑 | 擦干阶段 | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-seared-yellow-croaker/s3.jpg |
-| 676 | 香煎黄花鱼 | 4 | 撒姜丝葱丝，沿锅边淋少许料酒，出锅。 | 厨房纸上撒盐生鱼，非第3步热锅下鱼煎至金黄 | 不符 | 未煎 | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-seared-yellow-croaker/s4.jpg |
-| 677 | 奶黄包 | 1 | 和面：面粉250g加酵母3g、牛奶150ml、白糖20g揉成光滑面团，盖住发酵至1.5倍大。 | 打蛋器搅黄色糊，实为第2步调奶黄非第1步揉面团 | 不符 | 图序错位 | https://jimmyta0899.github.io/wokmaster-steps/steps/pao-huang-bao-milk-custard-bun/s1.jpg |
-| 677 | 奶黄包 | 2 | 调奶黄：鸡蛋2个加白糖30g打散，倒入牛奶50ml、澄粉20g、奶粉15g搅成无颗粒的糊。 | 案板搓好黄色奶黄球，实为第4步分馅非第2步调糊 | 不符 | 图序错位 | https://jimmyta0899.github.io/wokmaster-steps/steps/pao-huang-bao-milk-custard-bun/s2.jpg |
-| 677 | 奶黄包 | 3 | 炒馅：奶黄糊加黄油20g下不粘锅，小火不停搅炒到能抱团不粘锅，盛出晾凉。 | 厨师机中白色面团，实为第1步揉面非第3步炒奶黄馅 | 不符 | 图序错位 | https://jimmyta0899.github.io/wokmaster-steps/steps/pao-huang-bao-milk-custard-bun/s3.jpg |
-| 677 | 奶黄包 | 4 | 分馅：奶黄馅搓成8个小球，面团排气后分8份，擀成中间厚边缘薄的皮。 | 双手擀面杖擀小面剂，符合第4步面团分份擀皮 | 符合 | — | https://jimmyta0899.github.io/wokmaster-steps/steps/pao-huang-bao-milk-custard-bun/s4.jpg |
-| 677 | 奶黄包 | 5 | 包制：像包包子一样包住奶黄馅、收口朝下，摆进蒸笼二次醒发20分钟。（奶黄馅要炒到抱团不离铲才不会流心；蒸好别立刻开盖，焖3分钟包子才不回缩。）；蒸制：水开后大火蒸12分钟，关火焖3分钟再开盖（防回缩）。 | 烤盘白色圆形包子生坯，符合第5步包制摆蒸笼醒发 | 符合 | 未见蒸制 | https://jimmyta0899.github.io/wokmaster-steps/steps/pao-huang-bao-milk-custard-bun/s5.jpg |
-| 678 | 木瓜鲫鱼汤 | 1 | 鲫鱼去鳞去内脏，刮净腹内黑膜，两面各划两刀；青木瓜300g去皮去籽切滚刀块。 | 锅中煎两条鲫鱼，实为第2步煎鱼非第1步处理划刀切木瓜 | 不符 | 图序错位 | https://jimmyta0899.github.io/wokmaster-steps/steps/papaya-crucian-carp-soup/s1.jpg |
-| 678 | 木瓜鲫鱼汤 | 2 | 锅烧热放食用油20ml，下鱼中火煎3分钟至一面金黄再翻面煎2分钟。（煎鱼后冲开水，汤才会白） | 锅中鱼+浅灰汤煮，实为第3步冲开水非第2步煎鱼 | 不符 | 图序错位 | https://jimmyta0899.github.io/wokmaster-steps/steps/papaya-crucian-carp-soup/s2.jpg |
-| 678 | 木瓜鲫鱼汤 | 3 | 冲入开水1200ml，放姜片和料酒20ml，大火滚10分钟至汤色奶白。 | 锅中奶白鱼汤，符合第3步大火滚10分钟至汤色奶白 | 符合 | — | https://jimmyta0899.github.io/wokmaster-steps/steps/papaya-crucian-carp-soup/s3.jpg |
-| 678 | 木瓜鲫鱼汤 | 4 | 下木瓜块，中火煮12分钟至木瓜透明。 | 手持整木瓜削皮器削皮，实为第1步木瓜去皮非第4步下木瓜煮 | 不符 | 图序错位 | https://jimmyta0899.github.io/wokmaster-steps/steps/papaya-crucian-carp-soup/s4.jpg |
-| 678 | 木瓜鲫鱼汤 | 5 | 加盐3g和白胡椒粉1g。 | 锅中奶白汤+木瓜块+手持味好美白胡椒粉包装，符合第5步加白胡椒粉 | 符合 | 商品包装入镜 | https://jimmyta0899.github.io/wokmaster-steps/steps/papaya-crucian-carp-soup/s5.jpg |
-| 678 | 木瓜鲫鱼汤 | 6 | 撒葱花15g上桌。 | 锅中木瓜鱼汤沸腾，接近下木瓜煮12分钟非第6步撒葱花 | 存疑 | 接近煮木瓜 | https://jimmyta0899.github.io/wokmaster-steps/steps/papaya-crucian-carp-soup/s6.jpg |
-| 679 | 灯影牛肉 | 1 | 牛后腿肉500g顺纹切成3mm厚的大片，用盐5g和料酒20ml抹匀腌30分钟。 | 大块生牛肉，非切3mm厚大片盐料酒抹匀腌30分钟 | 不符 | 整块非切片 | https://jimmyta0899.github.io/wokmaster-steps/steps/paper-thin-spiced-beef/s1.jpg |
-| 679 | 灯影牛肉 | 2 | 肉片平铺在烤网上，烤箱100度低温烘2小时至半干。 | 木板上细肉丝铺开，接近烘半干肉丝但非烤网烤箱 | 存疑 | 接近烘制 | https://jimmyta0899.github.io/wokmaster-steps/steps/paper-thin-spiced-beef/s2.jpg |
-| 679 | 灯影牛肉 | 3 | 油烧到五成热，肉片下锅炸1分钟至透亮酥脆，捞出沥油。 | 砧板蒜末姜末+红色酱料，非油锅炸肉片至透亮酥脆 | 不符 | 调料备料 | https://jimmyta0899.github.io/wokmaster-steps/steps/paper-thin-spiced-beef/s3.jpg |
-| 679 | 灯影牛肉 | 4 | 锅中留底油，加生抽30ml、白糖15g和清水30ml熬成汁，倒入肉片翻匀。 | 锅中少量酱料+蒜粒，非熬汁倒肉片翻匀 | 存疑 | 酱料太少 | https://jimmyta0899.github.io/wokmaster-steps/steps/paper-thin-spiced-beef/s4.jpg |
-| 679 | 灯影牛肉 | 5 | 加辣椒油40ml和花椒粉5g拌匀。 | 锅中红油+白芝麻倒入，接近加辣椒油但芝麻提前 | 存疑 | 芝麻提前 | https://jimmyta0899.github.io/wokmaster-steps/steps/paper-thin-spiced-beef/s5.jpg |
-| 679 | 灯影牛肉 | 6 | 撒白芝麻10g，凉透后更脆。 | 白盘红亮灯影牛肉丝撒白芝麻，符合成品 | 符合 | — | https://jimmyta0899.github.io/wokmaster-steps/steps/paper-thin-spiced-beef/s6.jpg |
-| 680 | 灯影苕片 | 1 | 红薯去皮切薄片（越南越好，约1毫米），泡水去淀粉；红薯片沥干水分。 | 案板备料合影红薯+芝麻盐花椒粉红油白糖芝麻油+葱中文标注，未见切片泡水 | 存疑 | 备料合影 | https://jimmyta0899.github.io/wokmaster-steps/steps/paper-thin-sweet-potato-chips/s1.jpg |
-| 680 | 灯影苕片 | 2 | 油五成热下红薯片，中火炸至金黄酥脆，捞出沥油。 | 菜刀切红薯薄片，符合红薯去皮切约1毫米薄片 | 符合 | — | https://jimmyta0899.github.io/wokmaster-steps/steps/paper-thin-sweet-potato-chips/s2.jpg |
-| 680 | 灯影苕片 | 3 | 趁热撒盐、花椒面、白糖，淋辣椒油拌匀。 | 锅中炸红薯片金黄，符合油五成热下红薯片炸至金黄酥脆 | 符合 | — | https://jimmyta0899.github.io/wokmaster-steps/steps/paper-thin-sweet-potato-chips/s3.jpg |
-| 680 | 灯影苕片 | 4 | 撒白芝麻即可。 | 不锈钢盆拌好苕片撒葱花，接近撒盐花椒面白糖淋辣椒油拌匀但无白芝麻 | 存疑 | 葱花非芝麻 | https://jimmyta0899.github.io/wokmaster-steps/steps/paper-thin-sweet-potato-chips/s4.jpg |
+| 676 | Pan-Seared Yellow Croaker | 1 | Clean the yellow croaker, score both sides, and marinate with cooking wine, salt, and white pepper for 15 minutes. | 白瓷盘上一条黄花鱼，鱼身两面剞斜刀，腹下垫两片姜；鱼身湿润 | 符合 | 第1步洗净剞刀腌制 | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-seared-yellow-croaker/s1.jpg |
+| 676 | Pan-Seared Yellow Croaker | 2 | Pat dry thoroughly with paper towels, then dust both sides lightly with starch. | 白瓷盘上同一条剞刀黄花鱼，鱼身光洁；无厨房纸、无淀粉 | 不符 | 非本步（仅腌鱼，未拍干扑粉） | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-seared-yellow-croaker/s2.jpg |
+| 676 | Pan-Seared Yellow Croaker | 3 | Heat the pan, add oil, and pan-fry the fish over medium heat for 4 minutes until the bottom is golden, then flip and fry for another 3 minutes. (Coating with a thin layer of starch and ensuring the pan is sufficiently hot are the two key factors to prevent the skin from breaking.) | 黄花鱼放在白色厨房纸上，鱼身已擦干；无煎锅、无油 | 不符 | 第2步拍干 | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-seared-yellow-croaker/s3.jpg |
+| 676 | Pan-Seared Yellow Croaker | 4 | Sprinkle with shredded ginger and green onions, drizzle a little cooking wine along the edge of the pan, and serve. | 黄花鱼两面拍满白色干淀粉，仍放在厨房纸上；无姜葱、无锅 | 不符 | 第2步扑淀粉 | https://jimmyta0899.github.io/wokmaster-steps/steps/pan-seared-yellow-croaker/s4.jpg |
+| 677 | Pao Huang Bao (Milk Custard Bun) | 1 | Dough: Knead 250g flour with 3g yeast, 150ml milk, and 20g white sugar until smooth. Cover and let rise until 1.5 times in size. | 玻璃碗中黄色奶黄糊，电动打蛋器正在搅打；右上角水印「君之烘焙」 | 不符 | 第2步调奶黄糊 | https://jimmyta0899.github.io/wokmaster-steps/steps/pao-huang-bao-milk-custard-bun/s1.jpg |
+| 677 | Pao Huang Bao (Milk Custard Bun) | 2 | Yellow custard: Whisk 2 eggs with 30g white sugar. Pour in 50ml milk, 20g wheat starch, and 15g milk powder, stirring until a smooth, lump-free batter forms. | 木板上摆着十几个搓圆的黄色奶黄馅球；水印「君之烘焙」 | 不符 | 第4步分奶黄馅 | https://jimmyta0899.github.io/wokmaster-steps/steps/pao-huang-bao-milk-custard-bun/s2.jpg |
+| 677 | Pao Huang Bao (Milk Custard Bun) | 3 | Filling: Add 20g butter to the custard batter in a non-stick pan. Stir continuously over low heat until the mixture clumps together and doesn't stick to the pan. Remove and let cool. | 不锈钢打蛋盆中厨师机正在揉白色面团，面团已光滑；水印「君之烘焙」 | 不符 | 第1步和面 | https://jimmyta0899.github.io/wokmaster-steps/steps/pao-huang-bao-milk-custard-bun/s3.jpg |
+| 677 | Pao Huang Bao (Milk Custard Bun) | 4 | Portioning: Roll the cooled custard filling into 8 small balls. After degassing the dough, divide it into 8 portions. Roll each into a wrapper with a thicker center and thinner edges. | 双手用木擀面杖把小块面团擀成中间厚边缘薄的圆皮；水印「君之烘焙」 | 符合 | 第4步擀皮 | https://jimmyta0899.github.io/wokmaster-steps/steps/pao-huang-bao-milk-custard-bun/s4.jpg |
+| 677 | Pao Huang Bao (Milk Custard Bun) | 5 | Wrapping: Wrap the custard filling like a baozi (steamed bun), with the seam side down. Place in the steamer and proof for 20 minutes. (The custard must be cooked until it clumps and doesn't slip off the spatula to prevent a runny center; do not open the lid immediately after steaming—let it sit for 3 minutes to prevent shrinking.) Steaming: Once the water is boiling, steam on high heat for 12 minutes, then turn off the heat and let sit for 3 minutes before opening the lid (to prevent shrinking). | 蒸盘上摆着八个包好的白色圆包子，收口朝下；水印「君之烘焙」 | 符合 | 第5步包好待蒸 | https://jimmyta0899.github.io/wokmaster-steps/steps/pao-huang-bao-milk-custard-bun/s5.jpg |
+| 678 | Papaya Crucian Carp Soup | 1 | Scale and clean the crucian carp, scraping out the black membrane inside the belly. Make two diagonal cuts on each side of the fish. Peel and seed 300g of green papaya, then cut into chunky pieces. | 平底锅中两条整鲫鱼浸在油里，鱼身完整、尚未煎黄；无刮鳞/剖鱼动作、无木瓜 | 不符 | 第2步煎鱼 | https://jimmyta0899.github.io/wokmaster-steps/steps/papaya-crucian-carp-soup/s1.jpg |
+| 678 | Papaya Crucian Carp Soup | 2 | Heat a pan with 20ml of cooking oil. Pan-fry the fish over medium heat for 3 minutes on one side until golden, then flip and fry for another 2 minutes. (Rinsing the fish with hot water after frying helps make the soup milky white.) | 平底锅中两条鲫鱼煎至两面金黄，锅底有油 | 符合 | 第2步煎鱼 | https://jimmyta0899.github.io/wokmaster-steps/steps/papaya-crucian-carp-soup/s2.jpg |
+| 678 | Papaya Crucian Carp Soup | 3 | Pour in 1200ml of boiling water, add ginger slices and 20ml of cooking wine. Boil on high heat for 10 minutes until the soup turns milky white. | 平底锅中两条煎鱼浸在乳白色汤里，汤面翻滚 | 符合 | 第3步加开水煮至奶白 | https://jimmyta0899.github.io/wokmaster-steps/steps/papaya-crucian-carp-soup/s3.jpg |
+| 678 | Papaya Crucian Carp Soup | 4 | Add the papaya chunks and cook over medium heat for 12 minutes until the papaya becomes translucent. | 一只手举着去皮木瓜，另一只手用削皮刀继续削皮；无锅、无切块 | 不符 | 备料（削木瓜） | https://jimmyta0899.github.io/wokmaster-steps/steps/papaya-crucian-carp-soup/s4.jpg |
+| 678 | Papaya Crucian Carp Soup | 5 | Add 3g salt and 1g white pepper. | 平底锅中奶白木瓜鱼汤，红色木瓜块与鱼同煮，手持「味好美白胡椒粉」包装袋 | 符合 | 第5步加盐/白胡椒（商品包装入镜） | https://jimmyta0899.github.io/wokmaster-steps/steps/papaya-crucian-carp-soup/s5.jpg |
+| 678 | Papaya Crucian Carp Soup | 6 | Sprinkle with 15g chopped green onions and serve. | 平底锅中木瓜鱼汤，汤面有鱼肉碎与木瓜块，一把勺子伸入；无葱花、未装碗 | 存疑 | 第6步撒葱花装碗（未见葱花） | https://jimmyta0899.github.io/wokmaster-steps/steps/papaya-crucian-carp-soup/s6.jpg |
+| 679 | Paper-Thin Spiced Beef | 1 | Slice the beef hind leg (500g) into 3mm thick slices following the grain. Rub with 5g of salt and 20ml of cooking wine, then marinate for 30 minutes. | 特写生牛肉块，顺纹理切成较薄的片，肉色鲜红、断面纤维明显 | 符合 | 第1步切片腌制 | https://jimmyta0899.github.io/wokmaster-steps/steps/paper-thin-spiced-beef/s1.jpg |
+| 679 | Paper-Thin Spiced Beef | 2 | Lay the beef slices flat on a baking rack. Dry them in the oven at 100 degrees for 2 hours until semi-dry. | 两块木砧板上铺满切得很细的牛肉丝，呈暗红色；无烤架、无烤箱 | 不符 | 非本步（切牛肉丝） | https://jimmyta0899.github.io/wokmaster-steps/steps/paper-thin-spiced-beef/s2.jpg |
+| 679 | Paper-Thin Spiced Beef | 3 | Heat oil to 50% heat (approx. 150°C). Fry the beef slices for 1 minute until translucent and crispy, then remove and drain excess oil. | 木砧板上分别堆着葱花、姜末、红油辣椒酱；无牛肉、无锅 | 不符 | 非本步（备葱姜辣酱） | https://jimmyta0899.github.io/wokmaster-steps/steps/paper-thin-spiced-beef/s3.jpg |
+| 679 | Paper-Thin Spiced Beef | 4 | Leave a little base oil in the pan. Add 30ml of light soy sauce, 15g of sugar, and 30ml of water to create a sauce. Add the beef slices and toss to coat evenly. | 黑锅中热油，只有几片姜和一小团辣椒酱，无牛肉 | 不符 | 非本步（炒底料） | https://jimmyta0899.github.io/wokmaster-steps/steps/paper-thin-spiced-beef/s4.jpg |
+| 679 | Paper-Thin Spiced Beef | 5 | Add 40ml of chili oil and 5g of Sichuan peppercorn powder, then toss to combine. | 黑锅中红油、大量白芝麻与勺子，手持袋子往锅中倒芝麻 | 符合 | 第5步加红油/花椒粉（芝麻同下） | https://jimmyta0899.github.io/wokmaster-steps/steps/paper-thin-spiced-beef/s5.jpg |
+| 679 | Paper-Thin Spiced Beef | 6 | Sprinkle with 10g of white sesame seeds. The beef will become crispier once completely cooled. | 白盘盛深红色细条牛肉，表面裹满芝麻与红油，呈干香状 | 符合 | 第6步撒芝麻成品 | https://jimmyta0899.github.io/wokmaster-steps/steps/paper-thin-spiced-beef/s6.jpg |
+| 680 | Paper-Thin Sweet Potato Chips | 1 | Peel the sweet potatoes and slice them into thin pieces (Vietnamese sweet potatoes are best, about 1 mm thick). Soak them in water to remove starch; drain the sweet potato slices thoroughly. | 木板上摆着带标签的红薯、葱、芝麻、花椒粉、红油、盐、白糖、芝麻油，中文标签直接叠在画面上 | 不符 | 非本步（食材展示） | https://jimmyta0899.github.io/wokmaster-steps/steps/paper-thin-sweet-potato-chips/s1.jpg |
+| 680 | Paper-Thin Sweet Potato Chips | 2 | Heat oil to 50% heat (approx. 150°C/300°F). Add the sweet potato slices and fry over medium heat until golden and crispy. Remove and drain the oil. | 菜刀在木砧板上把红薯切成极薄的片，旁边已堆起薄片 | 不符 | 第1步切片 | https://jimmyta0899.github.io/wokmaster-steps/steps/paper-thin-sweet-potato-chips/s2.jpg |
+| 680 | Paper-Thin Sweet Potato Chips | 3 | While still hot, sprinkle with salt, ground Sichuan peppercorns, and white sugar. Drizzle with chili oil and toss to combine. | 黑锅中大量红薯薄片在油中炸至金黄，油面起泡 | 不符 | 第2步油炸 | https://jimmyta0899.github.io/wokmaster-steps/steps/paper-thin-sweet-potato-chips/s3.jpg |
+| 680 | Paper-Thin Sweet Potato Chips | 4 | Sprinkle with white sesame seeds and serve. | 不锈钢盆中炸好的红薯片拌上红油，撒有绿色葱花；未见白芝麻 | 存疑 | 第4步撒芝麻装盘（无芝麻，有葱花） | https://jimmyta0899.github.io/wokmaster-steps/steps/paper-thin-sweet-potato-chips/s4.jpg |
 
 ## 统计
 
-- 总步数：25（有图 25，无图 0）；实际看图 25 张，未看图 0 张。
-- 符合：8 (32.0%)
-- 不符：10 (40.0%)
-- 存疑：7 (28.0%)
-- 缺失：0 (0.0%)
-- 不符率：10/25 = 40.0%（分母为总步）
-- **md5 重复组：0 组**（规则：仅两个实际存在文件同 md5 才算一组；404 无 md5 不参与；同一文件重复下载算 1 个文件。本册参与比较 25 个唯一文件；菜内/菜间均已比对）。
-
-## 重点问题
-
-1. **676 香煎黄花鱼**：四张全在生鱼处理阶段（划刀/吸干/撒盐），无一张煎制成品；仅 s1 符合。
-2. **677 奶黄包（君之烘焙水印）**：图序前移——s1 调奶黄糊、s2 奶黄球、s3 揉面团均错位；s4 擀皮、s5 包子生坯符合。
-3. **678 木瓜鲫鱼汤（味好美白胡椒粉商品包装入镜）**：s1 煎鱼、s2 煮鱼、s4 削木瓜均前移；s3 奶白鱼汤、s5 加白胡椒粉符合；s6 存疑。
-4. **679 灯影牛肉**：s1 大块生肉不符、s3 调料备料不符；s2/s4/s5 存疑；s6 红亮牛肉丝成品符合。
-5. **680 灯影苕片（本册最连贯）**：备料合影存疑、切薄片符合、锅中炸制符合、拌匀存疑（葱花非白芝麻）。
-6. **文字 vs 图片**：676 无煎制成品；677/678 图序错位；679 他做法工序错位；680 较连贯。
+- 总步数：25；实际看图 25 张，未看 0 张；缺图 0 步。
+- 符合：9（36.0%）
+- 不符：14（56.0%）
+- 存疑：2（8.0%）
+- 缺失：0（0.0%）
+- 不符率：14/25 = 56.0%（分母为总步）。
+- md5：25 个实际文件，唯一 25 个，重复组 0。
