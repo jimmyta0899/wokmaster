@@ -15,7 +15,7 @@
 | 757 | Salt & Pepper Ribs | 2 | This preparation ensures the ribs will absorb the marinade flavors more effectively. | 白碗中红椒碎与蒜末，筷子搅拌 | 存疑 | — | https://jimmyta0899.github.io/wokmaster-steps/steps/salt-and-pepper-ribs/s2.jpg |
 | 757 | Salt & Pepper Ribs | 3 | Combine the ribs with Shaoxing wine, soy sauce, half the minced scallions, and garlic. Mix well and marinate for at least 30 minutes. | 砧板上生排骨裹满蒜末辣椒，双手翻动 | 符合 | — | https://jimmyta0899.github.io/wokmaster-steps/steps/salt-and-pepper-ribs/s3.jpg |
 | 757 | Salt & Pepper Ribs | 4 | Stir-fry minced garlic, sliced chilies, and chopped scallions until fragrant. Add the fried ribs and toss with salt and pepper seasoning. Serve immediately. | 铁锅中炸好的排骨与蒜末、红椒、葱花同炒 | 符合 | — | https://jimmyta0899.github.io/wokmaster-steps/steps/salt-and-pepper-ribs/s4.jpg |
-| 757 | Salt & Pepper Ribs | 5 | Pour the toasted peppercorn salt onto a cutting board and crush into a fine salt and pepper powder. Set aside. | 铁锅中花椒粒与姜片、红椒，油中焙香 | 符合 | — | https://jimmyta0899.github.io/wokmaster-steps/steps/salt-and-pepper-ribs/s5.jpg |
+| 757 | Salt & Pepper Ribs | 5 | Pour the toasted peppercorn salt onto a cutting board and crush into a fine salt and pepper powder. Set aside. | 铁锅中花椒粒与姜片、红椒，油中焙香；未见倒砧板、碾碎成粉的动作 | 存疑 | — | https://jimmyta0899.github.io/wokmaster-steps/steps/salt-and-pepper-ribs/s5.jpg |
 | 757 | Salt & Pepper Ribs | 6 | Heat oil to 170°C. Add the ribs and fry over medium heat until golden on both sides. Increase to high heat and fry for 1 more minute, then remove. | 铁锅中排骨在油中炸至金黄 | 符合 | — | https://jimmyta0899.github.io/wokmaster-steps/steps/salt-and-pepper-ribs/s6.jpg |
 | 757 | Salt & Pepper Ribs | 7 | Add the ribs back into the oil. Fry on high heat for 1 minute, then remove and drain well. | 铁锅中排骨与蒜末同炒 | 符合 | — | https://jimmyta0899.github.io/wokmaster-steps/steps/salt-and-pepper-ribs/s7.jpg |
 | 757 | Salt & Pepper Ribs | 8 | In a dry wok, stir-fry the scallion, ginger, minced garlic, and diced red pepper until fragrant. | 铁锅中葱姜蒜红椒末爆香 | 符合 | — | https://jimmyta0899.github.io/wokmaster-steps/steps/salt-and-pepper-ribs/s8.jpg |
@@ -39,9 +39,9 @@
 ## 统计
 
 - 总步数：29；实际看图 29 张，未看 0 张；缺图 0 步。
-- 符合：16（55.2%）
+- 符合：15（51.7%）
 - 不符：8（27.6%）
-- 存疑：5（17.2%）
+- 存疑：6（20.7%）
 - 缺失：0（0.0%）
 - 不符率：8/29 = 27.6%（分母为总步）。
 - md5：29 个实际文件，唯一 29 个，重复组 0。
