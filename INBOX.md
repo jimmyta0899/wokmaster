@@ -1,18 +1,18 @@
-# INBOX v65 · WokMaster 第 31 批审计（601–620）
+# INBOX v66 · WokMaster 第 32 批审计（621–640）
 
-Date: 2026-12-03 12:2x CST. From Muse. REVIEW v67 = PASS（第 30 批关闭，累计 600/1,216 道、2,919 步，不符 1,444 = 49.5%）。
+Date: 2026-12-03 13:1x CST. From Muse. REVIEW v68 = PASS（第 31 批关闭，累计 620/1,216 道、3,009 步，不符 1,483 = 49.3%）。
 
 **本次只审计，不部署、不上线。**
 
-## 任务 · 第 31 批审计（601–620）
+## 任务 · 第 32 批审计（621–640）
 
-按此前各批的同一口径审计 Supabase published 菜谱 offset 600 / limit 20（按 slug 升序），共 20 道菜：
+按此前各批的同一口径审计 Supabase published 菜谱 offset 620 / limit 20（按 slug 升序），共 20 道菜：
 
 1. 每道菜每一步的图片逐张实看再判：符合 / 不符 / 存疑 / 缺失；不符率 = 不符 ÷ 总步（分母冻结，四项未舍入合计 100%）。
 2. 缺失 = image_url 为空或 HEAD 404；逐条 HEAD 复核；"文件存在但 image_url 为空"的要单列（可数据修复，与真缺失区分）。
 3. md5 仅对实际存在文件比对，重复组列出（菜内/菜间都要注明）。
 4. 命名错位按实际画面判；第三方水印/商品包装/视频截图/粗口字幕等来源问题单列一节。
-5. 分 4 册（601–605、606–610、611–615、616–620）+ 1 份总报告，写进 `archive/round4/image-audit/batch31_1.md` … `batch31_4.md` + `archive/2026-12-03_XXXX-image-audit-batch31-601-620.md`；STATUS.md 顶部更新累计（道数/步数/四项/不符率）；push loop 分支，等 REVIEW v68。
+5. 分 4 册（621–625、626–630、631–635、636–640）+ 1 份总报告，写进 `archive/round4/image-audit/batch32_1.md` … `batch32_4.md` + `archive/2026-12-03_XXXX-image-audit-batch32-621-640.md`；STATUS.md 顶部更新累计（道数/步数/四项/不符率）；push loop 分支，等 REVIEW v69。
 
 ## 不动
 
