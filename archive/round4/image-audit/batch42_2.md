@@ -16,10 +16,10 @@
 | 827 | Shanghai Potstickers | 1 | Add 80ml scallion-ginger water, 25ml light soy sauce, salt, and sesame oil to 250g ground pork; stir in one direction until sticky. | 竹砧板上一个白面团 | 不符 | 第2步面团 | https://jimmyta0899.github.io/wokmaster-steps/steps/shanghai-potstickers/s1.jpg |
 | 827 | Shanghai Potstickers | 2 | Make a soft dough with 250g flour and water; rest for 30 minutes; roll into a log, cut into portions, and roll out into thin wrappers. | 竹砧板上搓成长条的面团；只搓条，未下剂擀皮 | 存疑 | — | https://jimmyta0899.github.io/wokmaster-steps/steps/shanghai-potstickers/s2.jpg |
 | 827 | Shanghai Potstickers | 3 | Fold into a long strip open at both ends (potstickers are not sealed at the ends, exposing the filling). | 竹砧板上一排切好的面剂 | 不符 | 第2步下剂 | https://jimmyta0899.github.io/wokmaster-steps/steps/shanghai-potstickers/s3.jpg |
-| 827 | Shanghai Potstickers | 4 | Brush a non-stick pan with oil, arrange potstickers, and pan-fry over medium heat for 2 minutes until the bottom is golden. | 竹蒸笼中摆满生锅贴坯 | 不符 | 生坯摆笼 | https://jimmyta0899.github.io/wokmaster-steps/steps/shanghai-potstickers/s4.jpg |
-| 827 | Shanghai Potstickers | 5 | Pour half a small bowl of water along the side of the pan, cover, and steam for 5 minutes. (Be sure to cover after adding water; use the steam to cook the filling.) | 白盘三只煎好的锅贴，底部金黄 | 不符 | 第6步成品 | https://jimmyta0899.github.io/wokmaster-steps/steps/shanghai-potstickers/s5.jpg |
-| 827 | Shanghai Potstickers | 6 | Once the water has evaporated, sprinkle with 5g white sesame seeds and green onions, and pan-fry for another 1 minute to make the bottom crispier. | 蚝油、红烧老抽、金标生抽、白芝麻商品图 | 不符 | 调料商品图 | https://jimmyta0899.github.io/wokmaster-steps/steps/shanghai-potstickers/s6.jpg |
-| 828 | Shanghai Scallion Oil Noodles | 1 | Wash and dry 60g of scallions. Cut the white parts into segments and the green parts into long segments. | 蚝油、红烧老抽、金标生抽、白芝麻商品图（与 827 s6 画面相同，md5 不同） | 不符 | 调料商品图 | https://jimmyta0899.github.io/wokmaster-steps/steps/shanghai-scallion-oil-noodles-2/s1.jpg |
+| 827 | Shanghai Potstickers | 4 | Brush a non-stick pan with oil, arrange potstickers, and pan-fry over medium heat for 2 minutes until the bottom is golden. | 不锈钢盆中调好的肉馅 | 不符 | 第1步拌馅 | https://jimmyta0899.github.io/wokmaster-steps/steps/shanghai-potstickers/s4.jpg |
+| 827 | Shanghai Potstickers | 5 | Pour half a small bowl of water along the side of the pan, cover, and steam for 5 minutes. (Be sure to cover after adding water; use the steam to cook the filling.) | 黑色托盘上一排生的已捏好褶的锅贴坯 | 不符 | 第3步包制 | https://jimmyta0899.github.io/wokmaster-steps/steps/shanghai-potstickers/s5.jpg |
+| 827 | Shanghai Potstickers | 6 | Once the water has evaporated, sprinkle with 5g white sesame seeds and green onions, and pan-fry for another 1 minute to make the bottom crispier. | 白盘三只煎好的锅贴，底部金黄；未见芝麻、葱花 | 存疑 | 第6步完成状态（缺撒料） | https://jimmyta0899.github.io/wokmaster-steps/steps/shanghai-potstickers/s6.jpg |
+| 828 | Shanghai Scallion Oil Noodles | 1 | Wash and dry 60g of scallions. Cut the white parts into segments and the green parts into long segments. | 蚝油、红烧老抽、金标生抽、白芝麻商品图 | 不符 | 调料商品图 | https://jimmyta0899.github.io/wokmaster-steps/steps/shanghai-scallion-oil-noodles-2/s1.jpg |
 | 828 | Shanghai Scallion Oil Noodles | 2 | Add oil and 10g of lard to the pot. Add the scallion whites to cold oil and slow-cook on low heat for 10 minutes. (It is essential to start with cold oil and keep the heat low; high heat will make the scallions bitter.) After the whites turn yellow, add the green parts and continue cooking for 5 minutes until all scallions are fragrant and caramelized. | 黑锅中葱白葱绿在油中熬至金黄 | 符合 | — | https://jimmyta0899.github.io/wokmaster-steps/steps/shanghai-scallion-oil-noodles-2/s2.jpg |
 | 828 | Shanghai Scallion Oil Noodles | 3 | Remove the scallion segments, keeping the infused oil. Set aside as scallion oil. | 黑锅中葱段仍在油里，未见捞出 | 存疑 | — | https://jimmyta0899.github.io/wokmaster-steps/steps/shanghai-scallion-oil-noodles-2/s3.jpg |
 | 828 | Shanghai Scallion Oil Noodles | 4 | In a bowl, place 20ml of light soy sauce, 5ml of dark soy sauce, and 8g of white sugar. Ladle in two scoops of the scallion oil and mix well. | 白碗深色酱汁，金属勺；未见葱油 | 存疑 | — | https://jimmyta0899.github.io/wokmaster-steps/steps/shanghai-scallion-oil-noodles-2/s4.jpg |
@@ -40,8 +40,8 @@
 
 - 总步数：29；实际看图 29 张，未看 0 张；缺图 0 步。
 - 符合：8（27.6%）
-- 不符：17（58.6%）
-- 存疑：4（13.8%）
+- 不符：16（55.2%）
+- 存疑：5（17.2%）
 - 缺失：0（0.0%）
-- 不符率：17/29 = 58.6%（分母为总步）。
+- 不符率：16/29 = 55.2%（分母为总步）。
 - md5：29 个实际文件，唯一 29 个，重复组 0。
