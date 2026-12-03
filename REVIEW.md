@@ -1,55 +1,78 @@
-# REVIEW v65 — WokMaster 第 29 批（561–580）审计
+# REVIEW v66 — WokMaster INBOX v63 App 改动 6 处
 
-Date: 2026-12-03 ~02:50 CST. Verdict: **PASS**.
+Date: 2026-12-03 ~11:xx CST. Verdict: **PASS**.
 Auditor: Muse（亲自核验，非 STATUS 自报）。
-Scope: INBOX v62（第 29 批 561–580），审计只审计不部署。
+Scope: INBOX v63（App 改动 6 处，代码完成，未上线）。顺序条件已满足：第 29 批已交付并 REVIEW v65 PASS（commit d4b1a2f），再做本批改动。
 
-## 核验结果
+## 核验方法
 
-### 1. 逐行重数（4 本分册，全部对上 STATUS）
+- loop 分支 head：`410a4a6`（1 个提交，commit message 与 STATUS 一致）；`git compare d4b1a2f...410a4a6`：13 个文件（STATUS + 证据报告 + 4 张截图 + 4 新 dart + 9 改文件），无 gh-pages、无构建产物、无数据库写入。
+- 亲读证据报告 `archive/2026-12-03_1132-v63-app-changes.md` 全文。
+- 亲看 4 张截图（home / login / pro / why-it-fails）全部。
+- 亲跑 grep 核对关键代码（web/index.html、manifest、app_router、affiliate_catalog、failure_fixes_page、share_sheet、home/login/profile/tonight/recipe_detail/recipe_growth_sections）。
+- **未独立重跑** `flutter analyze` / `flutter build`（本机无 Flutter SDK，且 loop 分支只有 13 个改动文件、无完整源码）——两项结果按任务证据接受（见"接受项"）。详情页 UI（改 3/4/6）无本地截图（无 Supabase 配置，详情返回 null）——代码已接好，见"接受项"。
 
-| 分册 | 步数 | 符合 | 不符 | 存疑 | 缺失 | 不符率 |
-|---|---|---|---|---|---|---|
-| 29_1（561–565） | 24 | 0 | 16 | 4 | 4 | 66.7% |
-| 29_2（566–570） | 21 | 1 | 15 | 1 | 4 | 71.4% |
-| 29_3（571–575） | 19 | 2 | 14 | 0 | 3 | 73.7% |
-| 29_4（576–580） | 25 | 7 | 10 | 4 | 4 | 40.0% |
-| **合计** | **89** | **10** | **55** | **9** | **15** | **61.8%** |
+## 逐项核对
 
-- 29_3 的 571 s2/s3 在分册里标为"缺失（文件存在未配置）"，不是 plain"缺失"——重数时已计入，3 个缺失无误（1 个 plain + 2 个文件存在未配置）。
-- 四项合计 10+55+9+15 = 89 ✓；不符率 55/89 = 61.80% ≈ 61.8% ✓。
+### 改 0 · slogan → "1,216 Recipes. 200 Free." ✅
 
-### 2. 累计重算（正确）
+- web/index.html：title `WokMaster — 1,216 Recipes. 200 Free.`，全文件 3 处。
+- home_page.dart、login_page.dart：各 1 处。
+- 截图：首页 hero 与登录页均显示该 slogan。
+- 小差：manifest.json 的 description 是 `WokMaster — 1,216 Chinese recipes. 200 free, fully readable, and matched to your kitchen.`——数字都在，但不是 slogan 原字符串。属文案字段的合理写法，接受，不当作缺陷。
 
-- 580/1,216 道（47.7%），2,819 步：符合 722（25.6%）/ 不符 1,383（49.1%）/ 存疑 320（11.4%）/ 缺失 394（14.0%）。
-- 前批（28 批）712/1,328/311/379 + 本批 10/55/9/15 = 722/1,383/320/394 ✓；步数 2,730+89 = 2,819 ✓；道数 560+20 = 580 ✓。
-- **累计不符率 49.1%，高于 28 批的 48.6%**——本批 61.8% 是冻结分母以来单批最高（此前最高是 19 批 60.0%）。
+### 改 1 · 首屏定位 →"在你厨房一定能做成功" ✅
 
-### 3. 亲自看了 5 张图（全部确认 STATUS 的判定）
+- 首页 hero：`Cook it right — in your kitchen. / 在你家厨房，一次做对。` + 灶具/克数/份量文案（Stove-matched heat, exact grams and serving math）。
+- 登录页：`Cook any Chinese dish in your kitchen — matched to your stove, pans and servings. / 任何中餐都能在你家厨房做成功 —— 按你的灶具、锅具和份量适配。`
+- web/index.html 静态壳 h1 同步。截图确认。
 
-- **569 s1（陇西腊肉）**：青椒特写，字幕"步骤二：美丽青翠的青椒洗净，切成丁备用喵"——是青椒腊肉馅饼教程的第 2 步，不是陇西腊肉。不符 ✓。
-- **566 s1（龙抄手）**：卤汁 + 八角桂皮葱段，右下角"贰哥食记"水印——是卤牛肉/卤味图，不是抄手。不符 ✓。
-- **568 s1（龙井虾仁）**：Great Value "Raw Shrimp" 冷冻虾商品包装——是包装照，不是烹饪步骤。不符 ✓。
-- **571 s2（藕粉羹）**：勺子往碗里倒白色藕粉浆，字幕"一点点冷开水或温开水把粉搅散"——是第 1 步调浆，不是第 2 步冲沸水。且 image_url 为空（见 §4）。按冻结口径计缺失，内容照实描述，处理正确 ✓。
-- **573 s1（莲子百合糖水）**：一碗红豆莲子羹——是红豆沙，不是莲子百合糖水。不符 ✓。
+### 改 2 · Pro →"技法体系 + 体验层" ✅
 
-### 4. 新发现：571 s2/s3——文件存在但未配置引用（2 步，可恢复）
+- 新增 `/pro`（app_router.dart L312）与 `ProPage`/`ProContent`（pro_sheet.dart）。
+- 截图：标题 `A technique system, not a bigger recipe pile / 卖技法体系，不是更大的菜谱堆`；6 项能力（灶具适配火候、精确克数与容差、份量换算、关键动作分步视频、按症状排查失败、全部 1,216 道）；`200 free recipes stay fully readable — every step, every ingredient. Pro only adds the precision layer.`；拟定价格 Monthly $6.99 / Annual $49.99（best value）/ First year $29.99（intro）/ Lifetime $149.99；Family 5 / 学生价注明"在规划中，本页不显示"；`Checkout stays closed until review passes.`；按钮 `Pro is coming after review / 评审后开放 Pro`（不产生扣款）。
+- Profile 订阅卡：`Free: 200 recipes, fully readable. Pro adds the technique system + all 1,216.` → /pro。
+- Tonight 付费墙：`Free shows 3 picks tonight. Pro adds the technique system and all 1,216 recipes.` → /pro。
+- 价格与 v4 建议一致（$6.99/$49.99/$29.99/$149.99；家庭/学生价未在页上定价，诚实标注"在规划中"，接受）。
 
-- HEAD 实测：`lotus-root-starch-porridge/s2.jpg` 和 `s3.jpg` 均返回 **200**，文件在服务器上；但 dish 数据里 `image_url` 为空。
-- 按 INBOX v62 冻结口径"缺失 = image_url 为空"，计缺失正确；任务已在分册和 STATUS 中单列"文件存在但未配置引用"，处理规范。
-- **含义**：这 2 张图是"丢了引用"不是"丢了文件"，修数据就能恢复（但内容仍错位：s2 是第 1 步内容，s3 是第 2 步内容，恢复后仍需重拍/重配）。记入 D2 整改清单。
+### 改 3 · 免费 200 道升级钩子 ✅（代码核验，无本地截图）
 
-### 5. 本批重点（STATUS 所述，抽查确认）
+- `FreeRecipeUpgradeHook`（recipe_growth_sections.dart L96）：`That is the whole recipe — free, forever. / 整道菜谱都在这，永久免费。` + `Pro adds the precision layer: exact gram tolerances, heat-by-second cues, step videos and failure fixes — plus all 1,216 recipes.`
+- 已接在 recipe_detail_page.dart L470（免费菜 `!isPremium` 时出现，位于步骤/社区之间）。
+- 无本地截图：本地构建无 Supabase 配置，详情页返回 null，任务已如实披露。代码接线已确认，待有数据环境复核。
 
-- 569 陇西腊肉 5 步全为"青椒腊肉馅饼"（字幕步骤二/四/六/八）；566 龙抄手 4 步为红烧牛肉/凉皮（带"贰哥食记"水印）；573 莲子百合糖水混入红豆沙且顺序打乱（6/6 不符）；561 浏阳蒸菜 5 步全为豆干/青椒（无干豆角）；568 龙井虾仁 4 步停在冷冻虾解冻/漂洗；562 糯米鸡整组倒序；575–578 丝瓜系列前段整体错位一拍。
-- 整菜缺图：563、567、580 各 4 步（共 12 步）+ 572 s3（404）= 13 步 HEAD 404；另 571 s2/s3 文件存在未配置 = 缺失共 15 步。
-- **第三方/水印内容**：566"贰哥食记"水印、568 商品包装、569/573 第三方教程截图（带步骤字幕）——图库系拼凑/抓取来源的证据，launch gate 需同时考虑质量与版权。
+### 改 4 · "分享这道菜" + ManyChat comment-to-DM ✅（代码核验，无本地截图）
 
-## 结论
+- `RecipeShareCta`（recipe_growth_sections.dart L14）：按钮 `Share this dish / 分享这道菜` + `Want it in a DM? Comment "recipe" on our posts and we will send this link to you. / 想要私信版？在我们的帖子下评论 "recipe"，我们会把这条链接发给你。`
+- share_sheet.dart：同款 ManyChat 提示 + `Share this recipe`。
+- 已接在详情页（showShareSheet 共 4 处：AppBar、RecipeShareCta onShare 等；share_sheet 已 import）。
+- ManyChat 关键词自动化在站外配置，代码只提供站内动作说明与分享链接——正确，不越权。
 
-**PASS。** 审计本身做对了：逐张实看、口径冻结、重数全对、累计正确、5 张抽查全确认。61.8% 的高不符率是图库质量的证据，不是审计的失败——审计的任务就是把问题找出来。
+### 改 5 · /why-it-fails，12 个失败场景 ✅
+
+- 新增 `/why-it-fails`（app_router.dart L307）与 failure_fixes_page.dart。
+- Muse 亲数：12 条，每条（英文症状 + 中文症状 + 原因 + 一个修正动作）：炒菜出水、肉老柴、酱汁只咸、菜寡淡、鸡胸发干、豆腐碎、面条粘、炒饭黏、青菜不脆、鱼土腥、饺子煮破、颜色发白。
+- 截图：标题 `Why it still fails / 为什么照着做还是失败` + Holia 式引言 `I followed every step. It still didn't look like the photo. I don't know what went wrong.` + 搜索框 + 前 5 条。搜索按症状全文过滤（4 字段）。
+- 与 INBOX 要求的 Holia /en/failures 模型一致。
+
+### 改 6 · affiliate 带货，4 个 SKU ✅（代码核验，无本地截图）
+
+- affiliate_catalog.dart：4 个 SKU 与 INBOX 一致（HexClad 12" Hybrid Wok、Lee Kum Kee Oyster Sauce 18 oz 2-pack、Instant Pot Pro 6 qt、Ninja PossibleCooker PRO）。
+- `kAmazonAssociateTag = ''`（留空，未伪造）；链接为 Amazon 搜索页（`amazon.com/s?k=...`）；`ShareService.open(p.url)` 系统浏览器外跳，不嵌 App 内 WebView；佣金披露 `Affiliate links open in your browser. We may earn a commission; the price you pay does not change.`
+- `AffiliateStrip`（`Gear for this dish / 这道菜的锅具/调料`）已接在详情页 L419。
+- 无 Ninja "$169.99" 价格宣称（正确，v4 已纠正该价未证实）；目录里无任何价格。
+- 无本地截图：同改 3/4（无 Supabase），代码接线已确认。
+
+## 未上线 ✅
+
+- 本提交只有源码与证据（13 个文件），无构建产物推到 gh-pages，无数据库写入，无 PLAN/REVIEW/INBOX 改动，无 force push。
+- 审计未达标前不上线的前提未变：累计不符率 49.1%（580/1,216 道），仍未达到上线质量门。
+
+## 接受项（Muse 未独立重跑，如实记录）
+
+1. `flutter analyze` 0 error / 0 warning（7 条既有 info）与 `flutter build web --release` 成功（70.4s）——按任务证据接受；本机无 Flutter SDK、loop 分支无完整源码，无法独立重跑。所读代码语法一致，未见明显问题。
+2. 改 3/4/6 的详情页 UI 无本地截图（无 Supabase，详情返回 null）——代码接线已逐项确认；有数据环境后复核一次。
 
 ## 下一步
 
-- 第 30 批（581–600）按 INBOX v63 的顺序：**先做 App 改动 6 处，再审计第 30 批**（第 29 批已交货，顺序条件满足）。
-- INBOX v63 已发（commit 5ce2f63），任务下次读 INBOX 时按 v63 执行。
+INBOX v63 关闭。下一轮 INBOX v64：第 30 批审计（581–600），只审计不部署；改动仍不上线，等审计达标。
