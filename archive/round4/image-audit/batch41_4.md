@@ -1,4 +1,4 @@
-﻿# 查图第41批 分册 41_4（序号 816–820）步骤图核对
+# 查图第41批 分册 41_4（序号 816–820）步骤图核对
 
 核对对象：Supabase published 菜谱 offset 800 / limit 20（按 slug 升序），本册 31 步；有图逐张 ViewImage 实看，缺图单列。
 
@@ -14,7 +14,7 @@
 | 816 | Shanghai Braised Pork Belly | 6 | Add 3 spoons of light soy sauce, 1 spoon of dark soy sauce, 2 spoons of cooking wine, rock sugar, green onion, ginger, star anise, cinnamon stick, and an appropriate amount of clear water to the bowl. | 木板上五花肉切厚片特写，皮色焦黄；非碗中加调料 | 不符 | 切片（非调味） | https://jimmyta0899.github.io/wokmaster-steps/steps/shanghai-braised-pork-belly/s6.jpg |
 | 816 | Shanghai Braised Pork Belly | 7 | Place in a steamer. Bring to a boil over high heat, then reduce to medium heat and steam for 1 hour until the meat is tender and flavorful. Remove, drain the broth into a pot, and invert the meat onto a plate. Thicken the broth in the pot and pour it over the meat. | 碗中五花肉厚片浸在深色汤汁里，筷子夹取；未见蒸制/倒扣 | 存疑 | — | https://jimmyta0899.github.io/wokmaster-steps/steps/shanghai-braised-pork-belly/s7.jpg |
 | 817 | Shanghai Style Braised Pork Intestines | 1 | Wash 500g pork intestines repeatedly with salt and flour 3 times. Flip inside out and tear off excess fat membranes. Rinse until the water runs clear. | 木板上整块生五花肉；非猪大肠清洗 | 不符 | 五花肉备料 | https://jimmyta0899.github.io/wokmaster-steps/steps/shanghai-braised-pork-intestines/s1.jpg |
-| 817 | Shanghai Style Braised Pork Intestines | 2 | Place intestines in cold water with ginger slices and 20ml cooking wine. Boil for 20 minutes, then remove. | 锅中整块五花肉在沸水中煮，葱段浮动；非猪肠焯煮 | 不符 | 五花肉焯煮 | https://jimmyta0899.github.io/wokmaster-steps/steps/shanghai-braised-pork-intestines/s2.jpg |
+| 817 | Shanghai Style Braised Pork Intestines | 2 | Place intestines in cold water with ginger slices and 20ml cooking wine. Boil for 20 minutes, then remove. | 锅中整块猪肘/蹄膀在沸水中煮，葱段浮动；非猪肠焯煮 | 不符 | 五花肉焯煮 | https://jimmyta0899.github.io/wokmaster-steps/steps/shanghai-braised-pork-intestines/s2.jpg |
 | 817 | Shanghai Style Braised Pork Intestines | 3 | Cut the intestines into 2cm-wide rings. | 白盘中桂皮、八角、干辣椒、姜片、葱段、香叶、花椒，旁冰糖；非切肠圈 | 不符 | 香料备料 | https://jimmyta0899.github.io/wokmaster-steps/steps/shanghai-braised-pork-intestines/s3.jpg |
 | 817 | Shanghai Style Braised Pork Intestines | 4 | Heat a small amount of oil in a wok. Add 20g rock sugar and melt it over low heat to form a caramel-colored syrup. | 炒锅中整块五花肉皮朝上，周围姜片、八角、干辣椒；非炒糖色 | 不符 | 五花肉煎制 | https://jimmyta0899.github.io/wokmaster-steps/steps/shanghai-braised-pork-intestines/s4.jpg |
 | 817 | Shanghai Style Braised Pork Intestines | 5 | Add the intestine rings and stir-fry to coat evenly with the caramel. Add 20ml light soy sauce, 5ml dark soy sauce, and 20ml cooking wine. Stir-fry until colored. | 炒锅中整块五花肉/肘子在深色酱汁中红烧 | 不符 | 红烧五花肉/肘子 | https://jimmyta0899.github.io/wokmaster-steps/steps/shanghai-braised-pork-intestines/s5.jpg |
@@ -35,7 +35,7 @@
 | 820 | Shanghai Crispy Fried Noodles | 2 | Heat oil in a non-stick pan. Spread the 150g noodles into a round pancake shape. Pan-fry over medium heat for 5 minutes until the bottom is golden and crispy. (Ensure noodles are well-drained, or the bottom won't get crispy.) Flip and cook for another 3 minutes until both sides are golden. Plate. | 不粘锅中一层油，锅底花纹可见，无面条 | 不符 | 空锅热油 | https://jimmyta0899.github.io/wokmaster-steps/steps/shanghai-crispy-fried-noodles/s2.jpg |
 | 820 | Shanghai Crispy Fried Noodles | 3 | Heat oil in a pan. Add shredded pork and stir-fry until separated. Add shredded bamboo shoots and shredded shiitake mushrooms. Stir-fry for 1 minute. | 不粘锅中面条摊成圆饼，煎至金黄 | 不符 | 第2步煎面饼 | https://jimmyta0899.github.io/wokmaster-steps/steps/shanghai-crispy-fried-noodles/s3.jpg |
 | 820 | Shanghai Crispy Fried Noodles | 4 | Add 50g shrimp and stir-fry until they change color. Season with 10ml light soy sauce and salt. | 不粘锅中虾仁翻炒，木铲；虾仁已变色 | 符合 | — | https://jimmyta0899.github.io/wokmaster-steps/steps/shanghai-crispy-fried-noodles/s4.jpg |
-| 820 | Shanghai Crispy Fried Noodles | 5 | Add 30g garlic chives and stir-fry for 30 seconds. Add half a bowl of water and bring to a boil. | 白碗中一把木勺，碗内空；非加韭菜/水 | 不符 | 空碗 | https://jimmyta0899.github.io/wokmaster-steps/steps/shanghai-crispy-fried-noodles/s5.jpg |
+| 820 | Shanghai Crispy Fried Noodles | 5 | Add 30g garlic chives and stir-fry for 30 seconds. Add half a bowl of water and bring to a boil. | 白碗中一把木勺，碗底有少量乳白液体；非加韭菜/水 | 不符 | 空碗 | https://jimmyta0899.github.io/wokmaster-steps/steps/shanghai-crispy-fried-noodles/s5.jpg |
 | 820 | Shanghai Crispy Fried Noodles | 6 | Pour the topping and its sauce over the crispy noodles. Serve immediately while crispy. | 花碗中虾仁、玉米粒、青豆、胡萝卜丁；非浇在脆面上 | 不符 | 虾仁玉米豌豆（非脆面浇头） | https://jimmyta0899.github.io/wokmaster-steps/steps/shanghai-crispy-fried-noodles/s6.jpg |
 
 ## 统计

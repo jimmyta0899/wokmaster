@@ -1,0 +1,53 @@
+# 查图第42批 分册 42_3（序号 831–835）步骤图核对
+
+核对对象：Supabase published 菜谱 offset 820 / limit 20（按 slug 升序），本册 35 步；有图逐张 ViewImage 实看，缺图单列。
+
+判定口径：不符率 = 不符 ÷ 总步（分母冻结 35），四项未舍入合计 100%；缺失 = image_url 为空且回构 `/sN.jpg` HEAD 404（png/webp/jpeg 同测）。步骤文字为 Supabase 英文原文，未改写。缺图行证据列不印回构路径。
+
+| 序号 | 菜名 | 步骤号 | 步骤文字 | 图片实际内容 | 判定 | 实为第K步 | 证据URL |
+|---|---|---|---|---|---|---|---|
+| 831 | Shanghai Soy Sauce Duck | 1 | Clean the duck and pat dry. Brush the entire skin with 20ml dark soy sauce. | 粉色篮中整只光鸭 | 存疑 | — | https://jimmyta0899.github.io/wokmaster-steps/steps/shanghai-soy-sauce-duck/s1.jpg |
+| 831 | Shanghai Soy Sauce Duck | 2 | Heat oil in a pan. Place the duck skin-side down and fry for 4 minutes until the skin is golden brown (this renders out some of the fat). | 黑锅中姜片、葱段在油中 | 不符 | 第3步煸香料 | https://jimmyta0899.github.io/wokmaster-steps/steps/shanghai-soy-sauce-duck/s2.jpg |
+| 831 | Shanghai Soy Sauce Duck | 3 | Add ginger slices, scallion segments, 2 star anise, and cinnamon bark, and stir-fry until fragrant. | 黑锅中整鸭，锅铲 | 不符 | 第2步煎鸭 | https://jimmyta0899.github.io/wokmaster-steps/steps/shanghai-soy-sauce-duck/s3.jpg |
+| 831 | Shanghai Soy Sauce Duck | 4 | Pour in 100ml Huangjiu (yellow wine), 80ml soy sauce, 40g rock sugar, and enough water to reach halfway up the duck. | 黑锅中整鸭，手持桂皮 | 不符 | 第3步下香料 | https://jimmyta0899.github.io/wokmaster-steps/steps/shanghai-soy-sauce-duck/s4.jpg |
+| 831 | Shanghai Soy Sauce Duck | 5 | Bring to a boil over high heat, then reduce to low heat and braise for 60 minutes, flipping the duck twice during cooking. | 手持冰糖置于鸭身上方，锅中有酱汁 | 不符 | 第4步下冰糖 | https://jimmyta0899.github.io/wokmaster-steps/steps/shanghai-soy-sauce-duck/s5.jpg |
+| 831 | Shanghai Soy Sauce Duck | 6 | Remove the lid and reduce the sauce, continuously basting the duck with the thickened sauce until it becomes glossy and deep reddish-brown. (Continuous basting is essential for the skin's glossy finish). | 黑锅中整鸭红亮收汁 | 符合 | — | https://jimmyta0899.github.io/wokmaster-steps/steps/shanghai-soy-sauce-duck/s6.jpg |
+| 831 | Shanghai Soy Sauce Duck | 7 | Let the duck cool, cut into pieces, and drizzle with the remaining sauce. | 青花盘整只酱鸭，未斩块 | 存疑 | — | https://jimmyta0899.github.io/wokmaster-steps/steps/shanghai-soy-sauce-duck/s7.jpg |
+| 832 | Shanghai Spicy Minced Pork Noodles | 1 | Mix 150g ground pork with 15ml cooking wine and 20ml light soy sauce. Marinate for 10 minutes. | 超市托盘包装梅花肉，标签「冰鲜梅花肉」 | 不符 | 商品肉 | https://jimmyta0899.github.io/wokmaster-steps/steps/shanghai-spicy-minced-pork-noodles/s1.jpg |
+| 832 | Shanghai Spicy Minced Pork Noodles | 2 | Heat oil in a pan. Add minced ginger and stir-fry until fragrant. Add the ground pork and stir-fry over medium heat until broken apart. | 木砧板切好的肉丁 | 不符 | 切肉备料 | https://jimmyta0899.github.io/wokmaster-steps/steps/shanghai-spicy-minced-pork-noodles/s2.jpg |
+| 832 | Shanghai Spicy Minced Pork Noodles | 3 | Stir-fry until the pork releases some oil and becomes slightly dry. Add 30g chili sauce and stir-fry until red oil appears. | 白碗肉丁加姜末、淀粉、油 | 不符 | 第1步腌制 | https://jimmyta0899.github.io/wokmaster-steps/steps/shanghai-spicy-minced-pork-noodles/s3.jpg |
+| 832 | Shanghai Spicy Minced Pork Noodles | 4 | Add 20ml light soy sauce, 5ml dark soy sauce, and 10g sugar. Stir to combine, add half a bowl of water, and simmer for 5 minutes. | 黑锅中肉丁煸炒出油 | 不符 | 第2–3步炒肉 | https://jimmyta0899.github.io/wokmaster-steps/steps/shanghai-spicy-minced-pork-noodles/s4.jpg |
+| 832 | Shanghai Spicy Minced Pork Noodles | 5 | Reduce the sauce until thick and syrupy to create a spicy pork topping. Remove from heat and set aside. | 黑锅中肉丁裹红油酱汁 | 符合 | — | https://jimmyta0899.github.io/wokmaster-steps/steps/shanghai-spicy-minced-pork-noodles/s5.jpg |
+| 832 | Shanghai Spicy Minced Pork Noodles | 6 | Bring 400ml broth to a boil and season with a little light soy sauce (20ml) to make the noodle soup base. | 黑锅中红油酱汁沸腾 | 不符 | 第5步收汁 | https://jimmyta0899.github.io/wokmaster-steps/steps/shanghai-spicy-minced-pork-noodles/s6.jpg |
+| 832 | Shanghai Spicy Minced Pork Noodles | 7 | Boil 200g noodles until cooked and drain. Place noodles in a bowl, ladle the seasoned broth over them, add a large spoonful of the spicy pork topping, and sprinkle with green onions. | 白盘辣肉浇头浸红油，无面条 | 不符 | 浇头（无面） | https://jimmyta0899.github.io/wokmaster-steps/steps/shanghai-spicy-minced-pork-noodles/s7.jpg |
+| 833 | Shanghai-Style Stuffed Eight-Treasure Duck | 1 | Make an incision at the back of the duck's neck to debone it whole or remove the innards and clean it. Rub the inside and outside evenly with 40ml cooking wine and salt, then marinate for 30 minutes. | 粉篮中整只光鸭，腹腔敞开 | 存疑 | — | https://jimmyta0899.github.io/wokmaster-steps/steps/shanghai-stuffed-eight-treasure-duck/s1.jpg |
+| 833 | Shanghai-Style Stuffed Eight-Treasure Duck | 2 | Soak 150g glutinous rice for 2 hours. Rehydrate 20g each of shiitake mushrooms and dried scallops, then dice them. Dice 30g ham and chestnuts. Soak lotus seeds and remove the cores. | 粉篮中整只光鸭，鸭身立起 | 不符 | 光鸭备料 | https://jimmyta0899.github.io/wokmaster-steps/steps/shanghai-stuffed-eight-treasure-duck/s2.jpg |
+| 833 | Shanghai-Style Stuffed Eight-Treasure Duck | 3 | Heat oil in a pan and stir-fry the prepared ingredients (excluding the 150g glutinous rice) until fragrant. Add 40ml light soy sauce and mix well. | 蓝白盘整鸭，鸭皮上铺蒜片 | 不符 | 鸭身抹料备料 | https://jimmyta0899.github.io/wokmaster-steps/steps/shanghai-stuffed-eight-treasure-duck/s3.jpg |
+| 833 | Shanghai-Style Stuffed Eight-Treasure Duck | 4 | Toss in the drained 150g glutinous rice to form the Eight-Treasure filling. | 红篮中泡好的糯米 | 存疑 | — | https://jimmyta0899.github.io/wokmaster-steps/steps/shanghai-stuffed-eight-treasure-duck/s4.jpg |
+| 833 | Shanghai-Style Stuffed Eight-Treasure Duck | 5 | Stuff the filling into the duck cavity, filling it about 70% full. Seal the opening with bamboo skewers. | 木砧板香菇丁、胡萝卜丁、肉丁、荸荠丁 | 不符 | 第2步切配料 | https://jimmyta0899.github.io/wokmaster-steps/steps/shanghai-stuffed-eight-treasure-duck/s5.jpg |
+| 833 | Shanghai-Style Stuffed Eight-Treasure Duck | 6 | Place the duck in a clay pot. Add 40ml light soy sauce, 15ml dark soy sauce, 40ml cooking wine, rock sugar, ginger, scallions, and enough water to submerge the duck. | 玻璃杯中花生/豆 | 不符 | 配料备料 | https://jimmyta0899.github.io/wokmaster-steps/steps/shanghai-stuffed-eight-treasure-duck/s6.jpg |
+| 833 | Shanghai-Style Stuffed Eight-Treasure Duck | 7 | Bring to a boil over high heat, then reduce to low heat and braise for 120 minutes, turning the duck once midway. | 钢盆糯米、花生、胡萝卜丁等八宝馅，勺 | 不符 | 第4步拌馅 | https://jimmyta0899.github.io/wokmaster-steps/steps/shanghai-stuffed-eight-treasure-duck/s7.jpg |
+| 833 | Shanghai-Style Stuffed Eight-Treasure Duck | 8 | Reduce the sauce and plate the dish, cutting open the duck's belly to reveal the Eight-Treasure rice. | 蓝白盘生鸭腹腔塞满糯米，未蒸 | 不符 | 第5步填馅 | https://jimmyta0899.github.io/wokmaster-steps/steps/shanghai-stuffed-eight-treasure-duck/s8.jpg |
+| 834 | Shanghai-Style Pork Chop Noodles | 1 | Use the flat side of a knife to tenderize both sides of the pork chops. Make a few cuts along the edges to prevent curling. | 木砧板拍松的猪排与肉锤 | 符合 | — | https://jimmyta0899.github.io/wokmaster-steps/steps/shanghai-style-pork-chop-noodles/s1.jpg |
+| 834 | Shanghai-Style Pork Chop Noodles | 2 | Marinate with 20ml cooking wine, 30ml light soy sauce, and ginger slices for 20 minutes. | 粉盘淀粉、花碗蛋液 | 不符 | 第3步拍粉蘸蛋 | https://jimmyta0899.github.io/wokmaster-steps/steps/shanghai-style-pork-chop-noodles/s2.jpg |
+| 834 | Shanghai-Style Pork Chop Noodles | 3 | Dredge the pork chops in 20g starch, then dip in egg wash. | 花碗蛋液中蘸猪排 | 符合 | — | https://jimmyta0899.github.io/wokmaster-steps/steps/shanghai-style-pork-chop-noodles/s3.jpg |
+| 834 | Shanghai-Style Pork Chop Noodles | 4 | Heat oil in a pan. Pan-fry the pork chops over medium heat for 3 minutes per side until golden brown. (Note: A light dusting of starch before frying helps lock in the juices.) | 四格：猪排拍粉、下锅煎、翻面、炸好堆叠 | 符合 | — | https://jimmyta0899.github.io/wokmaster-steps/steps/shanghai-style-pork-chop-noodles/s4.jpg |
+| 834 | Shanghai-Style Pork Chop Noodles | 5 | Add 30ml light soy sauce, 10ml dark soy sauce, 10g rock sugar, scallion segments, and half a bowl of water. Cover and simmer for 10 minutes. | 双格：两瓶酱油/料酒与锅中排骨焖煮 | 符合 | — | https://jimmyta0899.github.io/wokmaster-steps/steps/shanghai-style-pork-chop-noodles/s5.jpg |
+| 834 | Shanghai-Style Pork Chop Noodles | 6 | Increase heat to reduce the sauce. Serve the pork chops sliced or whole, left in the sauce. | 锅中排骨裹浓稠酱汁 | 符合 | — | https://jimmyta0899.github.io/wokmaster-steps/steps/shanghai-style-pork-chop-noodles/s6.jpg |
+| 834 | Shanghai-Style Pork Chop Noodles | 7 | Cook 200g noodles until done and place in a bowl. Pour over 400ml broth, arrange the pork chops on top, and drizzle with the sauce. | 白碗排骨面，清汤面条、炸猪排、葱花 | 符合 | — | https://jimmyta0899.github.io/wokmaster-steps/steps/shanghai-style-pork-chop-noodles/s7.jpg |
+| 835 | Shanghai Sweet and Sour Pork Ribs | 1 | Chop 500g pork ribs into 3cm pieces; blanch in cold water, skimming the foam, then remove. | 白盘焯水排骨块与姜片 | 符合 | — | https://jimmyta0899.github.io/wokmaster-steps/steps/shanghai-sweet-and-sour-pork-ribs/s1.jpg |
+| 835 | Shanghai Sweet and Sour Pork Ribs | 2 | Heat oil in a pan, stir-fry ginger slices and scallion sections until fragrant; add the ribs and toss over high heat 3 minutes until lightly browned. | 不锈钢碗焯好的排骨、姜片，叉子 | 存疑 | — | https://jimmyta0899.github.io/wokmaster-steps/steps/shanghai-sweet-and-sour-pork-ribs/s2.jpg |
+| 835 | Shanghai Sweet and Sour Pork Ribs | 3 | Add cooking wine, 25ml light soy sauce, 8ml dark soy sauce and half of the 60ml black vinegar. | 不锈钢碗排骨、姜片、葱段，少量汤汁 | 存疑 | — | https://jimmyta0899.github.io/wokmaster-steps/steps/shanghai-sweet-and-sour-pork-ribs/s3.jpg |
+| 835 | Shanghai Sweet and Sour Pork Ribs | 4 | Pour in boiling water to cover and simmer over low heat for 30 minutes. | 不锈钢碗中焦糖色油脂与锅铲 | 不符 | 炒糖色/收汁 | https://jimmyta0899.github.io/wokmaster-steps/steps/shanghai-sweet-and-sour-pork-ribs/s4.jpg |
+| 835 | Shanghai Sweet and Sour Pork Ribs | 5 | Add 50g sugar and reduce over high heat until the sauce thickens and coats the ribs. | 不锈钢碗排骨裹深色浓汁 | 符合 | — | https://jimmyta0899.github.io/wokmaster-steps/steps/shanghai-sweet-and-sour-pork-ribs/s5.jpg |
+| 835 | Shanghai Sweet and Sour Pork Ribs | 6 | Off the heat, stir in the remaining vinegar and sprinkle with 5g white sesame seeds (the vinegar goes in twice so the aroma survives). | 不锈钢碗排骨在酱汁中滚煮 | 不符 | 第5步收汁 | https://jimmyta0899.github.io/wokmaster-steps/steps/shanghai-sweet-and-sour-pork-ribs/s6.jpg |
+
+## 统计
+
+- 总步数：35；实际看图 35 张，未看 0 张；缺图 0 步。
+- 符合：10（28.6%）
+- 不符：19（54.3%）
+- 存疑：6（17.1%）
+- 缺失：0（0.0%）
+- 不符率：19/35 = 54.3%（分母为总步）。
+- md5：35 个实际文件，唯一 35 个，重复组 0。

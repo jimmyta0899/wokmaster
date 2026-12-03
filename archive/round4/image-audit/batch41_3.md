@@ -1,4 +1,4 @@
-﻿# 查图第41批 分册 41_3（序号 811–815）步骤图核对
+# 查图第41批 分册 41_3（序号 811–815）步骤图核对
 
 核对对象：Supabase published 菜谱 offset 800 / limit 20（按 slug 升序），本册 23 步；有图逐张 ViewImage 实看，缺图单列。
 
@@ -16,7 +16,7 @@
 | 812 | Shandong-Style Tomato Egg Drop Soup | 3 | Add 800ml water, bring to a boil, and cook for 3 minutes. | 炒锅中番茄汤已淋入蛋液成蛋花；非仅加水煮开 | 不符 | 第4步淋蛋 | https://jimmyta0899.github.io/wokmaster-steps/steps/shandong-tomato-egg-soup/s3.jpg |
 | 812 | Shandong-Style Tomato Egg Drop Soup | 4 | Reduce heat to low. While stirring continuously, drizzle in the beaten egg to form egg ribbons. (Drizzle the egg at low heat and stir while pouring to create fine ribbons.) Add salt and sugar, drizzle with sesame oil, sprinkle with chopped green onions, and serve. | 白碗中葱花与香油；非番茄蛋汤成品 | 不符 | 葱花/香油备料 | https://jimmyta0899.github.io/wokmaster-steps/steps/shandong-tomato-egg-soup/s4.jpg |
 | 813 | Shandong-Style Vinegar-Glazed Cabbage | 1 | Slice 400g of napa cabbage stems thinly on a diagonal (the larger surface area absorbs flavor better). | 左右拼图：切好的白菜帮叶、深褐色调味汁；汁非本步 | 存疑 | — | https://jimmyta0899.github.io/wokmaster-steps/steps/shandong-vinegar-glazed-cabbage/s1.jpg |
-| 813 | Shandong-Style Vinegar-Glazed Cabbage | 2 | Cut 5 dried chili peppers into segments. Slice garlic. | 木板上蒜片与干辣椒段 | 符合 | — | https://jimmyta0899.github.io/wokmaster-steps/steps/shandong-vinegar-glazed-cabbage/s2.jpg |
+| 813 | Shandong-Style Vinegar-Glazed Cabbage | 2 | Cut 5 dried chili peppers into segments. Slice garlic. | 油锅中蒜片与干辣椒段 | 符合 | — | https://jimmyta0899.github.io/wokmaster-steps/steps/shandong-vinegar-glazed-cabbage/s2.jpg |
 | 813 | Shandong-Style Vinegar-Glazed Cabbage | 3 | Mix 30ml of aged vinegar, 15ml of soy sauce, 10g of sugar, salt, and a little cornstarch with a small amount of water to create the sauce. | 左右拼图：两堆切好的白菜帮叶；非调碗汁 | 不符 | 白菜备料 | https://jimmyta0899.github.io/wokmaster-steps/steps/shandong-vinegar-glazed-cabbage/s3.jpg |
 | 813 | Shandong-Style Vinegar-Glazed Cabbage | 4 | Heat wok until smoking, add oil, and stir-fry 5 dried chili peppers and garlic slices until fragrant. Add 400g of cabbage stems and stir-fry over high heat for 2 minutes. (Keep heat high and cook quickly to maintain crispness.) | 炒锅中白菜帮与干辣椒、蒜片、酱汁大火翻炒 | 符合 | — | https://jimmyta0899.github.io/wokmaster-steps/steps/shandong-vinegar-glazed-cabbage/s4.jpg |
 | 813 | Shandong-Style Vinegar-Glazed Cabbage | 5 | Pour the prepared sauce along the side of the pan. | 炒锅中白菜裹上油亮酱汁，红辣椒点缀；未见淋汁动作 | 符合 | — | https://jimmyta0899.github.io/wokmaster-steps/steps/shandong-vinegar-glazed-cabbage/s5.jpg |

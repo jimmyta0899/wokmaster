@@ -1,4 +1,4 @@
-﻿# 查图第41批 分册 41_2（序号 806–810）步骤图核对
+# 查图第41批 分册 41_2（序号 806–810）步骤图核对
 
 核对对象：Supabase published 菜谱 offset 800 / limit 20（按 slug 升序），本册 27 步；有图逐张 ViewImage 实看，缺图单列。
 
@@ -8,7 +8,7 @@
 |---|---|---|---|---|---|---|---|
 | 806 | Shandong Fermented Fish Slices | 1 | Slice 300g of pollack fillets diagonally into 0.5cm thick slices. Place in a bowl, add a pinch of salt, 1 spoon of cooking wine, 1 egg white, and cornstarch. Mix well to coat and marinate for 10 minutes. | 白碗中切好的生鱼片，表面湿润；未见蛋清/淀粉腌制 | 存疑 | — | https://jimmyta0899.github.io/wokmaster-steps/steps/shandong-fermented-fish-slices/s1.jpg |
 | 806 | Shandong Fermented Fish Slices | 2 | Tear 30g of wood ear mushrooms into small pieces. Wash mustard greens (qingcai xin) and cut in half. Blanch both separately, then remove, rinse in cold water, and drain. | 锅中鱼片在沸水中汆煮；非木耳/青菜焯水 | 不符 | 第4步汆鱼片 | https://jimmyta0899.github.io/wokmaster-steps/steps/shandong-fermented-fish-slices/s2.jpg |
-| 806 | Shandong Fermented Fish Slices | 3 | In a small bowl, mix 3 spoons of fermented rice wine brine (zhaohu), salt, white sugar, white pepper, a little cornstarch, and appropriate amount of water to create a sauce. | 白盘中泡发黑木耳；非小碗调糟卤汁 | 不符 | 木耳备料 | https://jimmyta0899.github.io/wokmaster-steps/steps/shandong-fermented-fish-slices/s3.jpg |
+| 806 | Shandong Fermented Fish Slices | 3 | In a small bowl, mix 3 spoons of fermented rice wine brine (zhaohu), salt, white sugar, white pepper, a little cornstarch, and appropriate amount of water to create a sauce. | 深色锅中泡发黑木耳；非小碗调糟卤汁 | 不符 | 木耳备料 | https://jimmyta0899.github.io/wokmaster-steps/steps/shandong-fermented-fish-slices/s3.jpg |
 | 806 | Shandong Fermented Fish Slices | 4 | Bring water to a boil in a pot, then reduce to low heat. Gently slide the marinated fish slices into the water one by one. Once the fish turns white and floats, remove and drain. | 白盘中黑木耳；非鱼片下热水 | 不符 | 木耳备料 | https://jimmyta0899.github.io/wokmaster-steps/steps/shandong-fermented-fish-slices/s4.jpg |
 | 806 | Shandong Fermented Fish Slices | 5 | Heat a wok with a little cooking oil. Add 30g of wood ear mushrooms and mustard greens, and stir-fry briefly. | 白碗中深褐色糟卤汁，旁「宝鼎天鱼 糟卤」包装袋；非炒木耳青菜 | 不符 | 第3步调糟卤汁 | https://jimmyta0899.github.io/wokmaster-steps/steps/shandong-fermented-fish-slices/s5.jpg |
 | 806 | Shandong Fermented Fish Slices | 6 | Pour in the prepared sauce and simmer on low heat until it starts to bubble slightly. | 炒锅中鱼片在浅褐汤汁里，木铲翻动；非仅煮汁 | 不符 | 第7步鱼片裹汁 | https://jimmyta0899.github.io/wokmaster-steps/steps/shandong-fermented-fish-slices/s6.jpg |
