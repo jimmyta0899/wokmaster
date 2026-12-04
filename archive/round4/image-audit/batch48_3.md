@@ -6,7 +6,7 @@
 
 | 序号 | 菜名 | 步骤号 | 步骤文字 | 图片实际内容 | 判定 | 实为第K步 | 证据URL |
 |---|---|---|---|---|---|---|---|
-| 951 | Steamed Lamb with Rice Flour | 1 | Cut the lamb into thick slices. Marinate with light soy sauce, cooking wine, sugar, five-spice powder, and ginger slices for 30 minutes. | 左右拼图：左为油中大量花椒粒，右为砧板上切好的生羊肉片；带「烟火间 出品」水印 | 存疑 | 只见切肉与花椒油，未见腌拌 | https://jimmyta0899.github.io/wokmaster-steps/steps/steamed-lamb-rice-flour/s1.jpg |
+| 951 | Steamed Lamb with Rice Flour | 1 | Cut the lamb into thick slices. Marinate with light soy sauce, cooking wine, sugar, five-spice powder, and ginger slices for 30 minutes. | 左右拼图：左为油中大量花椒粒，右为砧板上切好的生羊肉片；带「烟火间 出品」水印 | 存疑 | 只见切肉与花椒粒油，未见腌拌 | https://jimmyta0899.github.io/wokmaster-steps/steps/steamed-lamb-rice-flour/s1.jpg |
 | 951 | Steamed Lamb with Rice Flour | 2 | Coat the lamb evenly with steaming meat powder. (Choose lamb with a mix of fat and lean meat for a tender result.) | 左右拼图：左为砧板上的羊肉片，右为碗中泡在水里的羊肉 | 不符 | 泡血水，非裹蒸肉粉 | https://jimmyta0899.github.io/wokmaster-steps/steps/steamed-lamb-rice-flour/s2.jpg |
 | 951 | Steamed Lamb with Rice Flour | 3 | Cut the potatoes into chunks and place them at the bottom of the steaming dish, then arrange the lamb on top. | 左右拼图：左为碗中羊肉、蒸肉粉、洋葱与红调料，右为拌好的红褐色羊肉 | 不符 | 第2步裹粉，非土豆垫底 | https://jimmyta0899.github.io/wokmaster-steps/steps/steamed-lamb-rice-flour/s3.jpg |
 | 951 | Steamed Lamb with Rice Flour | 4 | Place in a steamer over boiling water and steam on high heat for 50 minutes. | 左右拼图：左为碗中肉上撒白色蒸肉粉，右为裹好粉的肉 | 不符 | 第2步裹粉，非蒸制 | https://jimmyta0899.github.io/wokmaster-steps/steps/steamed-lamb-rice-flour/s4.jpg |
