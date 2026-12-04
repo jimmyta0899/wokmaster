@@ -1,0 +1,527 @@
+﻿[
+    {
+        "slug":  "stir-fried-okra-with-eggs",
+        "title":  "Stir-Fried Okra with Eggs",
+        "recipe_steps":  [
+                             {
+                                 "image_url":  "",
+                                 "instruction":  "Return the eggs to the pan, add salt, stir-fry to combine, and serve.",
+                                 "step_number":  3
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-okra-with-eggs/s2.jpg",
+                                 "instruction":  "Scramble the beaten eggs until set, then remove. Stir-fry garlic slices until fragrant, add okra and stir-fry for 1 minute.",
+                                 "step_number":  2
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-okra-with-eggs/s1.jpg",
+                                 "instruction":  "Blanch the okra for 1 minute, then remove and cut into segments. (Blanching removes slime for a cleaner texture.)",
+                                 "step_number":  1
+                             }
+                         ]
+    },
+    {
+        "slug":  "stir-fried-pea-shoots",
+        "title":  "Stir-Fried Pea Shoots",
+        "recipe_steps":  [
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-pea-shoots/s1.jpg",
+                                 "instruction":  "Remove tough stems from the pea shoots, wash, and drain.",
+                                 "step_number":  1
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-pea-shoots/s2.jpg",
+                                 "instruction":  "Heat the wok until it lightly smokes, add oil, and stir-fry minced garlic until fragrant.",
+                                 "step_number":  2
+                             },
+                             {
+                                 "image_url":  null,
+                                 "instruction":  "Season with salt, stir to combine, and remove from heat immediately.",
+                                 "step_number":  4
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-pea-shoots/s3.jpg",
+                                 "instruction":  "Add the pea shoots and stir-fry on high heat for 15 seconds.",
+                                 "step_number":  3
+                             }
+                         ]
+    },
+    {
+        "slug":  "stir-fried-pork-carrots",
+        "title":  "Stir-Fried Pork with Carrots",
+        "recipe_steps":  [
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-pork-carrots/s2.jpg",
+                                 "instruction":  "Peel and julienne 200g of carrots (match the thickness of the meat strips for even cooking). Julienne 30g of green peppers. Smash 2 cloves of garlic. Cut 10g of scallions into sections.",
+                                 "step_number":  2
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-pork-carrots/s3.jpg",
+                                 "instruction":  "Heat the wok with 10ml oil. When the oil is at 50% heat, add the minced garlic. Add the pork strips and stir-fry over high heat until they change color, then immediately remove.",
+                                 "step_number":  3
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-pork-carrots/s4.jpg",
+                                 "instruction":  "Add the remaining 10ml oil to the wok. Stir-fry the carrot strips over medium heat for 2 minutes until the edges soften and sweetness is released.",
+                                 "step_number":  4
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-pork-carrots/s6.jpg",
+                                 "instruction":  "Sprinkle in the scallion sections and remaining minced garlic. Toss to combine and serve immediately.",
+                                 "step_number":  6
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-pork-carrots/s5.jpg",
+                                 "instruction":  "Return the pork and green pepper strips to the wok. Add 5ml soy sauce and 2g salt. Stir-fry over high heat for 30 seconds.",
+                                 "step_number":  5
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-pork-carrots/s1.jpg",
+                                 "instruction":  "Marinate: Cut 150g of pork tenderloin into thin strips following the grain. Add 10ml soy sauce, 5g cornstarch, and a few drops of water. Mix well and let rest for 10 minutes.",
+                                 "step_number":  1
+                             }
+                         ]
+    },
+    {
+        "slug":  "stir-fried-pork-celtuce",
+        "title":  "Stir-Fried Pork With Celtuce",
+        "recipe_steps":  [
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-pork-celtuce/s2.jpg",
+                                 "instruction":  "Heat oil in a wok and stir-fry the sliced pork until it changes color, then remove from the wok.",
+                                 "step_number":  2
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-pork-celtuce/s3.jpg",
+                                 "instruction":  "Add minced garlic and lettuce slices to the wok and stir-fry on high heat for 1 minute.",
+                                 "step_number":  3
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-pork-celtuce/s4.jpg",
+                                 "instruction":  "Return the pork to the wok, add light soy sauce and salt, stir-fry until evenly mixed, and serve.",
+                                 "step_number":  4
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-pork-celtuce/s1.jpg",
+                                 "instruction":  "Peel the lettuce (celtuce), slice it thinly, sprinkle with salt, marinate for 5 minutes, then squeeze out the water; slice the pork tenderloin and marinate for 10 minutes.",
+                                 "step_number":  1
+                             }
+                         ]
+    },
+    {
+        "slug":  "stir-fried-pork-garlic-scapes",
+        "title":  "Stir-Fried Pork with Garlic Scapes",
+        "recipe_steps":  [
+                             {
+                                 "image_url":  "",
+                                 "instruction":  "Add light soy sauce and salt, stir-fry until well combined, and serve.",
+                                 "step_number":  3
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-pork-garlic-scapes/s1.jpg",
+                                 "instruction":  "Trim the tough ends from the garlic scapes and cut them into segments. Blanch in boiling water for 40 seconds. Slice the pork belly thinly.",
+                                 "step_number":  1
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-pork-garlic-scapes/s2.jpg",
+                                 "instruction":  "Heat a pan, add the pork belly slices, and stir-fry over medium heat until the fat renders and the meat turns slightly golden. Add the garlic scapes and stir-fry over high heat for 1.5 minutes.",
+                                 "step_number":  2
+                             }
+                         ]
+    },
+    {
+        "slug":  "stir-fried-pork-jowl-fish-mint",
+        "title":  "Stir-Fried Pork Jowl with Fish Mint (Zhe\u0027ergen)",
+        "recipe_steps":  [
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-pork-jowl-fish-mint/s4.jpg",
+                                 "instruction":  "Add minced garlic and 6 dried chili segments, stir-fry until fragrant. Add 200g Houttuynia cordata and stir-fry on high heat for 40 seconds. Add 15ml light soy sauce, stir to combine, and remove from heat.",
+                                 "step_number":  4
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-pork-jowl-fish-mint/s2.jpg",
+                                 "instruction":  "Wash 200g Houttuynia cordata (fish mint) and cut into segments, keeping both the tender leaves and stems.",
+                                 "step_number":  2
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-pork-jowl-fish-mint/s3.jpg",
+                                 "instruction":  "Place 150g of the cured meat in a dry pan without oil. Fry until the fat renders and the edges are slightly curled.",
+                                 "step_number":  3
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-pork-jowl-fish-mint/s1.jpg",
+                                 "instruction":  "Cut 150g cured meat into thin slices. Blanch in cold water for 5 minutes to reduce saltiness and soften, then remove.",
+                                 "step_number":  1
+                             }
+                         ]
+    },
+    {
+        "slug":  "stir-fried-pork-liver",
+        "title":  "Stir-Fried Pork Liver",
+        "recipe_steps":  [
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-pork-liver/s2.jpg",
+                                 "instruction":  "Add 15ml of cooking wine, 2g of salt, and 10g of cornstarch to the pork liver. Mix well and marinate for 10 minutes.",
+                                 "step_number":  2
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-pork-liver/s6.jpg",
+                                 "instruction":  "Return the liver slices to the wok. Pour in the sauce and stir-fry quickly over high heat for 10 seconds. As soon as the sauce thickens, sprinkle with green onion segments and remove from heat. (Ensure the pork liver is rinsed until the water runs clear to prevent gaminess. Use high heat and cook quickly throughout; overcooking will make it tough and dry.)",
+                                 "step_number":  6
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-pork-liver/s1.jpg",
+                                 "instruction":  "Prepare the pork liver: Slice 300g of pork liver into 3mm thick slices. Rinse repeatedly with clear water until the water runs clear (this removes blood and prevents gaminess). Drain well.",
+                                 "step_number":  1
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-pork-liver/s3.jpg",
+                                 "instruction":  "Soak 15g of black fungus and tear into small pieces. Slice 50g of green pepper. Slice 4 cloves of garlic and mince 10g of ginger. Cut 10g of green onion into segments. In a separate bowl, mix 15ml of light soy sauce, 5ml of aged vinegar, 5g of cornstarch, and 30ml of water to make the sauce.",
+                                 "step_number":  3
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-pork-liver/s4.jpg",
+                                 "instruction":  "Heat 20ml of oil in the wok until 70% hot. Add the liver slices and stir-fry quickly over high heat until the surface turns white (about 40 seconds). Immediately remove and set aside.",
+                                 "step_number":  4
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-pork-liver/s5.jpg",
+                                 "instruction":  "In the remaining oil in the wok, stir-fry the ginger and garlic until fragrant. Add the black fungus and green pepper and stir-fry for 1 minute.",
+                                 "step_number":  5
+                             }
+                         ]
+    },
+    {
+        "slug":  "stir-fried-pork-lotus-root",
+        "title":  "Stir-Fried Pork With Lotus Root",
+        "recipe_steps":  [
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-pork-lotus-root/s2.jpg",
+                                 "instruction":  "Heat oil in a pan, slide in the pork slices, and stir-fry until the color changes. Remove from the pan.",
+                                 "step_number":  2
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-pork-lotus-root/s4.jpg",
+                                 "instruction":  "Add green peppers, return the pork slices to the pan, add light soy sauce, salt, and vinegar, stir-fry until well combined, and serve.",
+                                 "step_number":  4
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-pork-lotus-root/s3.jpg",
+                                 "instruction":  "Add minced garlic and lotus root slices to the pan and stir-fry over high heat for 1.5 minutes.",
+                                 "step_number":  3
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-pork-lotus-root/s1.jpg",
+                                 "instruction":  "Slice the lotus root thinly and soak in vinegar water. Slice the pork tenderloin and marinate for 10 minutes.",
+                                 "step_number":  1
+                             }
+                         ]
+    },
+    {
+        "slug":  "stir-fried-pork-pickled-mustard",
+        "title":  "Stir-fried Shredded Pork with Pickled Mustard",
+        "recipe_steps":  [
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-pork-pickled-mustard/s2.jpg",
+                                 "instruction":  "Heat oil in a wok, stir-fry the pork shreds until they change color, then remove and set aside.",
+                                 "step_number":  2
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-pork-pickled-mustard/s4.jpg",
+                                 "instruction":  "Return the pork shreds to the wok, add soy sauce and sugar, stir to combine, and serve.",
+                                 "step_number":  4
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-pork-pickled-mustard/s3.jpg",
+                                 "instruction":  "Add minced garlic, preserved mustard tuber strips, and green pepper strips, and stir-fry for 1.5 minutes.",
+                                 "step_number":  3
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-pork-pickled-mustard/s1.jpg",
+                                 "instruction":  "Cut the preserved mustard tuber into thin strips, soak in water for 5 minutes to remove excess salt, then squeeze dry; cut the pork tenderloin into shreds and marinate for 10 minutes.",
+                                 "step_number":  1
+                             }
+                         ]
+    },
+    {
+        "slug":  "stir-fried-pork-with-chinese-yam",
+        "title":  "Stir-Fried Sliced Pork with Chinese Yam",
+        "recipe_steps":  [
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-pork-with-chinese-yam/s2.jpg",
+                                 "instruction":  "Blanch the yam and wood ear mushrooms separately in boiling water for 20 seconds each.",
+                                 "step_number":  2
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-pork-with-chinese-yam/s3.jpg",
+                                 "instruction":  "Heat oil in a pan, slide in the pork slices, and stir-fry until the color changes. Remove from the pan.",
+                                 "step_number":  3
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-pork-with-chinese-yam/s4.jpg",
+                                 "instruction":  "Add minced garlic, yam, and wood ear mushrooms to the pan and stir-fry for 1 minute. Return the pork slices, add salt, stir-fry until well combined, and serve.",
+                                 "step_number":  4
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-pork-with-chinese-yam/s1.jpg",
+                                 "instruction":  "Slice the pork tenderloin and marinate with light soy sauce and cornstarch for 10 minutes. Peel the yam, slice it, and soak in vinegar water. Soak the wood ear mushrooms and tear them into small pieces.",
+                                 "step_number":  1
+                             }
+                         ]
+    },
+    {
+        "slug":  "stir-fried-pork-with-corn-and-carrots",
+        "title":  "Stir-Fried Pork with Corn and Carrots",
+        "recipe_steps":  [
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-pork-with-corn-and-carrots/s3.jpg",
+                                 "instruction":  "Garnish with chopped green onions and serve.",
+                                 "step_number":  3
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-pork-with-corn-and-carrots/s1.jpg",
+                                 "instruction":  "Blanch 150g corn kernels and 100g diced carrots in boiling water for 3 minutes, then drain. Mince garlic and chop 10g green onions.",
+                                 "step_number":  1
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-pork-with-corn-and-carrots/s2.jpg",
+                                 "instruction":  "Heat oil in a wok. Add 80g minced pork and stir-fry until broken up and slightly dry/aromatic. Add minced garlic and stir-fry until fragrant. Add the blanched 150g corn and 100g carrots, stir-fry over high heat for 2 minutes. Season with 10ml light soy sauce and salt.",
+                                 "step_number":  2
+                             }
+                         ]
+    },
+    {
+        "slug":  "stir-fried-pork-with-green-pepper",
+        "title":  "Stir-Fried Pork With Green Pepper",
+        "recipe_steps":  [
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-pork-with-green-pepper/s3.jpg",
+                                 "instruction":  "Heat the wok with cold oil, add the meat shreds, and stir-fry over medium heat until they change color. Remove and set aside. In the remaining oil, stir-fry garlic slices until fragrant, then add the green pepper shreds.",
+                                 "step_number":  3
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-pork-with-green-pepper/s4.jpg",
+                                 "instruction":  "Stir-fry over high heat until just cooked but still crisp. (High heat and quick stir-frying keep the peppers crunchy.) Return the meat to the wok, add salt and a little soy sauce, stir-fry to combine, and serve.",
+                                 "step_number":  4
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-pork-with-green-pepper/s2.jpg",
+                                 "instruction":  "Mix well and marinate for 10 minutes. Cut the green peppers into shreds.",
+                                 "step_number":  2
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-pork-with-green-pepper/s1.jpg",
+                                 "instruction":  "Cut the tenderloin into shreds. Add cooking wine, soy sauce, and cornstarch.",
+                                 "step_number":  1
+                             }
+                         ]
+    },
+    {
+        "slug":  "stir-fried-pork-with-mushrooms",
+        "title":  "Stir-Fried Pork with Mushrooms",
+        "recipe_steps":  [
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-pork-with-mushrooms/s4.jpg",
+                                 "instruction":  "Return the pork slices to the pan, add oyster sauce, stir-fry until the sauce thickens, and serve.",
+                                 "step_number":  4
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-pork-with-mushrooms/s1.jpg",
+                                 "instruction":  "Remove the stems from the shiitake mushrooms and slice them. Slice the pork tenderloin and marinate with cornstarch and light soy sauce for 10 minutes.",
+                                 "step_number":  1
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-pork-with-mushrooms/s2.jpg",
+                                 "instruction":  "Heat oil in a pan, slide in the pork slices, and stir-fry until the color changes. Remove from the pan.",
+                                 "step_number":  2
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-pork-with-mushrooms/s3.jpg",
+                                 "instruction":  "Add minced garlic and shiitake mushroom slices to the pan and stir-fry over medium heat for 2 minutes until fragrant and juices are released.",
+                                 "step_number":  3
+                             }
+                         ]
+    },
+    {
+        "slug":  "stir-fried-pork-yellow-chives",
+        "title":  "Stir-Fried Shredded Pork with Yellow Chives",
+        "recipe_steps":  [
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-pork-yellow-chives/s2.jpg",
+                                 "instruction":  "Heat oil in a wok, stir-fry the pork shreds until they change color, then remove and set aside.",
+                                 "step_number":  2
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-pork-yellow-chives/s3.jpg",
+                                 "instruction":  "Add the yellow chives and stir-fry over high heat for 30 seconds.",
+                                 "step_number":  3
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-pork-yellow-chives/s4.jpg",
+                                 "instruction":  "Return the pork shreds to the wok, add salt, stir to combine, and immediately remove from heat.",
+                                 "step_number":  4
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-pork-yellow-chives/s1.jpg",
+                                 "instruction":  "Wash the yellow chives and cut into segments; cut the pork tenderloin into shreds, add soy sauce and cornstarch, and marinate for 10 minutes.",
+                                 "step_number":  1
+                             }
+                         ]
+    },
+    {
+        "slug":  "stir-fried-pumpkin",
+        "title":  "Stir-Fried Shredded Pumpkin",
+        "recipe_steps":  [
+                             {
+                                 "image_url":  null,
+                                 "instruction":  "Peel the pumpkin, remove the seeds, and cut into thin shreds (about 3mm).",
+                                 "step_number":  1
+                             },
+                             {
+                                 "image_url":  null,
+                                 "instruction":  "Heat oil in a wok and stir-fry minced garlic until fragrant.",
+                                 "step_number":  2
+                             },
+                             {
+                                 "image_url":  null,
+                                 "instruction":  "Add the pumpkin shreds and stir-fry over medium-high heat for 1.5 minutes until slightly softened.",
+                                 "step_number":  3
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-pumpkin/s4.jpg",
+                                 "instruction":  "Season with salt, mix well, and remove from heat.",
+                                 "step_number":  4
+                             }
+                         ]
+    },
+    {
+        "slug":  "stir-fried-rice-noodles",
+        "title":  "Stir-Fried Rice Noodles",
+        "recipe_steps":  [
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-rice-noodles/s4.jpg",
+                                 "instruction":  "Add more oil to the wok. Stir-fry 60g bean sprouts for 30 seconds. Add 150g rice noodles, 15ml soy sauce, 3ml dark soy sauce, and oyster sauce. Use a spatula to push from the bottom up; do not chop back and forth to avoid breaking the noodles.",
+                                 "step_number":  4
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-rice-noodles/s5.jpg",
+                                 "instruction":  "Add the beef slices back in (80g) and 30g chive segments. Stir-fry over high heat for 10 seconds.",
+                                 "step_number":  5
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-rice-noodles/s2.jpg",
+                                 "instruction":  "Gently shake 150g rice noodles to separate them by hand. Do not wash with water.",
+                                 "step_number":  2
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-rice-noodles/s3.jpg",
+                                 "instruction":  "Heat the wok until very hot, add oil to coat (velvet the pan), then stir-fry the 80g beef slices over high heat until they change color. Remove immediately. (Stir-fry quickly over high heat; if the heat is too low, the rice noodles will release oil and become sticky.)",
+                                 "step_number":  3
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-rice-noodles/s6.jpg",
+                                 "instruction":  "Sprinkle with chopped green onions and serve.",
+                                 "step_number":  6
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-rice-noodles/s1.jpg",
+                                 "instruction":  "Add 80g beef slices, 15ml soy sauce, 5g cornstarch, and a little oil to a bowl. Mix well and marinate for 10 minutes.",
+                                 "step_number":  1
+                             }
+                         ]
+    },
+    {
+        "slug":  "stir-fried-river-shrimp-chives",
+        "title":  "Stir-Fried River Shrimp with Chinese Chives",
+        "recipe_steps":  [
+                             {
+                                 "image_url":  "",
+                                 "instruction":  "Heat oil in a pan and sauté ginger slices until fragrant. Add river shrimp and stir-fry over high heat until the color changes.",
+                                 "step_number":  3
+                             },
+                             {
+                                 "image_url":  "",
+                                 "instruction":  "Splash in cooking wine, add leek sections, and stir-fry on high heat for 30 seconds. Add salt, mix well, and remove from heat immediately.",
+                                 "step_number":  4
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-river-shrimp-chives/s1.jpg",
+                                 "instruction":  "Trim the whiskers of river shrimp, wash, and drain thoroughly.",
+                                 "step_number":  1
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-river-shrimp-chives/s2.jpg",
+                                 "instruction":  "Cut leeks into sections.",
+                                 "step_number":  2
+                             }
+                         ]
+    },
+    {
+        "slug":  "stir-fried-seasonal-veg",
+        "title":  "Stir-Fried Seasonal Vegetables",
+        "recipe_steps":  [
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-seasonal-veg/s3.jpg",
+                                 "instruction":  "Plate immediately.",
+                                 "step_number":  3
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-seasonal-veg/s1.jpg",
+                                 "instruction":  "Break 300g Shanghai bok choy into leaves, wash and drain well; halve the large ones lengthwise; slice the garlic.",
+                                 "step_number":  1
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-seasonal-veg/s2.jpg",
+                                 "instruction":  "Heat the pan until smoking, add oil and sizzle the garlic; add the stems first and stir-fry 30 seconds, then the leaves; season with salt and 5ml light soy sauce and stir-fry over high heat for 1 minute until the leaves just wilt (high heat throughout - longer and they yellow and weep water).",
+                                 "step_number":  2
+                             }
+                         ]
+    },
+    {
+        "slug":  "stir-fried-shredded-eel",
+        "title":  "Stir-Fried Shredded Eel",
+        "recipe_steps":  [
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-shredded-eel/s3.jpg",
+                                 "instruction":  "Before serving, sprinkle with white pepper powder and chopped scallions.",
+                                 "step_number":  3
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-shredded-eel/s2.jpg",
+                                 "instruction":  "Heat oil and sauté minced garlic and ginger until fragrant. Add the eel shreds and stir-fry over high heat for 2 minutes until curled. (Stir-frying quickly over high heat keeps the eel tender.) Add light soy sauce, dark soy sauce, sugar, and cooking wine to mix evenly, then add a cornstarch slurry to thicken the sauce.",
+                                 "step_number":  2
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-shredded-eel/s1.jpg",
+                                 "instruction":  "Debone the eel and cut it into shreds. Marinate with cooking wine for 10 minutes.",
+                                 "step_number":  1
+                             }
+                         ]
+    },
+    {
+        "slug":  "stir-fried-shredded-turnip",
+        "title":  "Stir-Fried Shredded Turnip",
+        "recipe_steps":  [
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-shredded-turnip/s2.jpg",
+                                 "instruction":  "Heat oil in a wok and stir-fry minced garlic until fragrant.",
+                                 "step_number":  2
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-shredded-turnip/s4.jpg",
+                                 "instruction":  "Season with salt and white pepper powder, mix well, garnish with chopped scallions, and serve.",
+                                 "step_number":  4
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-shredded-turnip/s1.jpg",
+                                 "instruction":  "Peel the white radish and cut into thin shreds. Sprinkle with 1g of salt and marinate for 5 minutes, then squeeze out the water.",
+                                 "step_number":  1
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-shredded-turnip/s3.jpg",
+                                 "instruction":  "Add the radish shreds and stir-fry over high heat for 1.5 minutes until semi-transparent.",
+                                 "step_number":  3
+                             }
+                         ]
+    }
+]

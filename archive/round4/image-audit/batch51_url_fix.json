@@ -1,0 +1,66 @@
+﻿{
+    "batch":  51,
+    "review":  "v88",
+    "note":  "REVIEW v88 task0 (7 data fixes) applied to the audit source snapshot (batch51_recipes.json) and to batch51_manifest.json db_url; production Supabase was not written, per the standing no-DB-write red line. No verdict or count changed.",
+    "snapshot":  "batch51_recipes.json",
+    "snapshot_sha256":  "d94bb02e860d05dbf761b9b34866fc5571a28f3c08c0416b86cd31721ddc0167",
+    "fixes":  [
+                  {
+                      "index":  1005,
+                      "slug":  "stir-fried-pork-garlic-scapes",
+                      "step":  2,
+                      "from":  "",
+                      "to":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-pork-garlic-scapes/s2.jpg",
+                      "evidence":  "image_url empty; real s2.jpg HEAD 200"
+                  },
+                  {
+                      "index":  1012,
+                      "slug":  "stir-fried-pork-with-green-pepper",
+                      "step":  2,
+                      "from":  "",
+                      "to":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-pork-with-green-pepper/s2.jpg",
+                      "evidence":  "image_url empty; real s2.jpg HEAD 200"
+                  },
+                  {
+                      "index":  1012,
+                      "slug":  "stir-fried-pork-with-green-pepper",
+                      "step":  4,
+                      "from":  "",
+                      "to":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-pork-with-green-pepper/s4.jpg",
+                      "evidence":  "image_url empty; real s4.jpg HEAD 200"
+                  },
+                  {
+                      "index":  1017,
+                      "slug":  "stir-fried-river-shrimp-chives",
+                      "step":  2,
+                      "from":  "",
+                      "to":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-river-shrimp-chives/s2.jpg",
+                      "evidence":  "image_url empty; real s2.jpg HEAD 200"
+                  },
+                  {
+                      "index":  1012,
+                      "slug":  "stir-fried-pork-with-green-pepper",
+                      "step":  3,
+                      "from":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-pork-with-green-pepper/s2.jpg",
+                      "to":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-pork-with-green-pepper/s3.jpg",
+                      "evidence":  "pointed at s2.jpg; real s3.jpg HEAD 200, md5 differs from s2"
+                  },
+                  {
+                      "index":  1005,
+                      "slug":  "stir-fried-pork-garlic-scapes",
+                      "step":  3,
+                      "from":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-pork-garlic-scapes/s2.jpg",
+                      "to":  "",
+                      "evidence":  "pointed at s2.jpg; real s3.jpg 404 (jpg/png/webp/jpeg); clear to empty, do NOT reuse s2"
+                  },
+                  {
+                      "index":  1017,
+                      "slug":  "stir-fried-river-shrimp-chives",
+                      "step":  3,
+                      "from":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-river-shrimp-chives/s2.jpg",
+                      "to":  "",
+                      "evidence":  "pointed at s2.jpg; real s3.jpg 404 (jpg/png/webp/jpeg); clear to empty, do NOT reuse s2"
+                  }
+              ],
+    "committed_snapshot":  "archive/round4/image-audit/batch51_recipes_after_fix.json"
+}
