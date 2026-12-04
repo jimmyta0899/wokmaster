@@ -6,7 +6,7 @@
 
 | 序号 | 菜名 | 步骤号 | 步骤文字 | 图片实际内容 | 判定 | 实为第K步 | 证据URL |
 |---|---|---|---|---|---|---|---|
-| 951 | Steamed Lamb with Rice Flour | 1 | Cut the lamb into thick slices. Marinate with light soy sauce, cooking wine, sugar, five-spice powder, and ginger slices for 30 minutes. | 左右拼图：左为花椒油，右为砧板上切好的生羊肉片；带「烟火间 出品」水印 | 存疑 | 只见切肉与花椒油，未见腌拌 | https://jimmyta0899.github.io/wokmaster-steps/steps/steamed-lamb-rice-flour/s1.jpg |
+| 951 | Steamed Lamb with Rice Flour | 1 | Cut the lamb into thick slices. Marinate with light soy sauce, cooking wine, sugar, five-spice powder, and ginger slices for 30 minutes. | 左右拼图：左为油中大量花椒粒，右为砧板上切好的生羊肉片；带「烟火间 出品」水印 | 存疑 | 只见切肉与花椒油，未见腌拌 | https://jimmyta0899.github.io/wokmaster-steps/steps/steamed-lamb-rice-flour/s1.jpg |
 | 951 | Steamed Lamb with Rice Flour | 2 | Coat the lamb evenly with steaming meat powder. (Choose lamb with a mix of fat and lean meat for a tender result.) | 左右拼图：左为砧板上的羊肉片，右为碗中泡在水里的羊肉 | 不符 | 泡血水，非裹蒸肉粉 | https://jimmyta0899.github.io/wokmaster-steps/steps/steamed-lamb-rice-flour/s2.jpg |
 | 951 | Steamed Lamb with Rice Flour | 3 | Cut the potatoes into chunks and place them at the bottom of the steaming dish, then arrange the lamb on top. | 左右拼图：左为碗中羊肉、蒸肉粉、洋葱与红调料，右为拌好的红褐色羊肉 | 不符 | 第2步裹粉，非土豆垫底 | https://jimmyta0899.github.io/wokmaster-steps/steps/steamed-lamb-rice-flour/s3.jpg |
 | 951 | Steamed Lamb with Rice Flour | 4 | Place in a steamer over boiling water and steam on high heat for 50 minutes. | 左右拼图：左为碗中肉上撒白色蒸肉粉，右为裹好粉的肉 | 不符 | 第2步裹粉，非蒸制 | https://jimmyta0899.github.io/wokmaster-steps/steps/steamed-lamb-rice-flour/s4.jpg |
@@ -20,12 +20,12 @@
 | 953 | Steamed Leavened Cake | 3 | Pour the batter into a steaming bowl brushed with oil, and arrange a few red dates on top. | 手拿一块切开的黄色多孔蒸糕，右上叠字「DARE FOR MORE」；与 s2 同 md5 | 不符 | 第2步同一图（成品蛋糕） | https://jimmyta0899.github.io/wokmaster-steps/steps/steamed-leavened-cake/s2.jpg |
 | 953 | Steamed Leavened Cake | 4 | (Do not open the lid midway through steaming.) Once the water is boiling, place the bowl in the steamer and steam on high heat for 25 minutes. Turn off the heat and let it rest for 5 minutes before opening the lid. | （回构路径，非 image_url） | 缺失 | — | （回构路径，非 image_url） |
 | 954 | Steamed Lotus Root with Rice Flour | 1 | Peel the lotus root and cut into chunky pieces. Toss with salt, light soy sauce, and five-spice powder, then marinate for 10 minutes. | 白碗中带皮五花肉块，肥瘦相间 | 不符 | 五花肉，非莲藕 | https://jimmyta0899.github.io/wokmaster-steps/steps/steamed-lotus-root-rice-flour/s1.jpg |
-| 954 | Steamed Lotus Root with Rice Flour | 2 | Coat the lotus root pieces with steaming pork powder. (Select firm lotus root for a crisp-yet-soft texture after steaming.) Brush a steaming bowl with oil, arrange the lotus root pieces inside, and steam over high heat for 30 minutes once the water is boiling. | 白碗中五花肉块撒满蒸肉粉，另有一勺豆瓣酱 | 不符 | 肉裹蒸肉粉，非莲藕 | https://jimmyta0899.github.io/wokmaster-steps/steps/steamed-lotus-root-rice-flour/s2.jpg |
-| 954 | Steamed Lotus Root with Rice Flour | 3 | Garnish with chopped green onions before serving. | 白碗中五花肉块、蒸肉粉与豆瓣酱，金属勺 | 不符 | 同第2步，非撒葱花成品 | https://jimmyta0899.github.io/wokmaster-steps/steps/steamed-lotus-root-rice-flour/s3.jpg |
+| 954 | Steamed Lotus Root with Rice Flour | 2 | Coat the lotus root pieces with steaming pork powder. (Select firm lotus root for a crisp-yet-soft texture after steaming.) Brush a steaming bowl with oil, arrange the lotus root pieces inside, and steam over high heat for 30 minutes once the water is boiling. | 白碗中五花肉块撒满蒸肉粉，另有一勺红褐色辣酱 | 不符 | 肉裹蒸肉粉，非莲藕 | https://jimmyta0899.github.io/wokmaster-steps/steps/steamed-lotus-root-rice-flour/s2.jpg |
+| 954 | Steamed Lotus Root with Rice Flour | 3 | Garnish with chopped green onions before serving. | 白碗中五花肉块、蒸肉粉与红褐色辣酱，金属勺 | 不符 | 同第2步，非撒葱花成品 | https://jimmyta0899.github.io/wokmaster-steps/steps/steamed-lotus-root-rice-flour/s3.jpg |
 | 955 | Steamed Luffa with Garlic Sauce | 1 | Peel the loofah, leaving a little green skin for crispness, and cut into chunks using a rolling cut. | 白碗中一大堆切好的蒜末 | 不符 | 蒜末，非切丝瓜 | https://jimmyta0899.github.io/wokmaster-steps/steps/steamed-luffa-garlic-sauce/s1.jpg |
 | 955 | Steamed Luffa with Garlic Sauce | 2 | Mince the garlic. When the oil is hot, stir-fry half of the minced garlic on low heat until fragrant. | 黑色炒锅中一层热油，未见蒜末 | 存疑 | 只见油锅，未见蒜末下锅 | https://jimmyta0899.github.io/wokmaster-steps/steps/steamed-luffa-garlic-sauce/s2.jpg |
 | 955 | Steamed Luffa with Garlic Sauce | 3 | Add the loofah and stir-fry on high heat for 1.5 minutes; it will naturally release water. | 木砧板上多个青绿色瓜段，中心挖空露出瓜瓤与籽 | 不符 | 切好的瓜段，非下锅炒 | https://jimmyta0899.github.io/wokmaster-steps/steps/steamed-luffa-garlic-sauce/s3.jpg |
-| 955 | Steamed Luffa with Garlic Sauce | 4 | Add salt, sprinkle the remaining raw minced garlic, stir well to combine, and serve. | 蒸锅中摆着填入肉馅的青瓜段 | 不符 | 蒸酿瓜，非加盐拌生蒜末 | https://jimmyta0899.github.io/wokmaster-steps/steps/steamed-luffa-garlic-sauce/s4.jpg |
+| 955 | Steamed Luffa with Garlic Sauce | 4 | Add salt, sprinkle the remaining raw minced garlic, stir well to combine, and serve. | 蒸锅中摆着填入褐色馅料的青瓜段 | 不符 | 蒸酿瓜，非加盐拌生蒜末 | https://jimmyta0899.github.io/wokmaster-steps/steps/steamed-luffa-garlic-sauce/s4.jpg |
 
 ## 统计
 
@@ -36,8 +36,8 @@
 - 缺失：1（5.0%）
 - 合计：1 + 14 + 4 + 1 = 20；四项未舍入 5.00% + 70.00% + 20.00% + 5.00% = 100.0%。
 - 有图 19 张中不符 14 张，有图不符率 73.7%。
-- 951 为「烟火间」拼图教程：s1 切肉与花椒油、s2 泡血水、s3/s4 裹粉，仅 s5 成品对上。
+- 951 为「烟火间」拼图教程：s1 切肉与花椒粒油、s2 泡血水、s3/s4 裹粉，仅 s5 成品对上。
 - 952 仅见面团/面片/抹油/铺枣，无蒸熟切块。
 - 953 s1 为酱油、s2/s3 为同一块成品蒸糕；s3 的 image_url 指向 s2.jpg，见 §二。
-- 954 三步全是五花肉裹蒸肉粉加豆瓣酱，与莲藕无关。
+- 954 三步全是五花肉裹蒸肉粉加红褐色辣酱，与莲藕无关。
 - 955 s1 蒜末、s2 空油锅、s3 切瓜段、s4 蒸酿瓜，均未对上本步。
