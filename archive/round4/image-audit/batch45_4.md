@@ -19,7 +19,7 @@
 | 898 | Sizzling Double Crisp | 2 | Wash both ingredients with salt and 20ml cooking wine twice. Mix with 15g starch to coat evenly and marinate for 10 minutes. | 石臼中姜、葱、蒜被捣碎 | 不符 | 捣姜葱蒜 | https://jimmyta0899.github.io/wokmaster-steps/steps/sizzling-double-crisp/s2.jpg |
 | 898 | Sizzling Double Crisp | 3 | Slice 60g winter bamboo shoots. Soak 15g wood ear mushrooms and tear into small pieces. Slice ginger and garlic. | 黑锅油中干辣椒、花椒、姜蒜炸香 | 不符 | 炒香料 | https://jimmyta0899.github.io/wokmaster-steps/steps/sizzling-double-crisp/s3.jpg |
 | 898 | Sizzling Double Crisp | 4 | In a bowl, mix 15ml light soy sauce, 8ml fragrant vinegar, a pinch of salt, 15g starch, and 2 tablespoons of water until smooth. | 黑锅中红椒、葱段与浅色片状料同炒 | 不符 | 下主料翻炒 | https://jimmyta0899.github.io/wokmaster-steps/steps/sizzling-double-crisp/s4.jpg |
-| 898 | Sizzling Double Crisp | 5 | Bring water to a boil, then blanch the stomach and gizzards (total 150g) for 8 seconds. Immediately remove and drain. | 黑锅中浅色片状料（黄喉/螺片）与锅铲 | 存疑 | 主料翻炒，非 8 秒焯水 | https://jimmyta0899.github.io/wokmaster-steps/steps/sizzling-double-crisp/s5.jpg |
+| 898 | Sizzling Double Crisp | 5 | Bring water to a boil, then blanch the stomach and gizzards (total 150g) for 8 seconds. Immediately remove and drain. | 黑锅中浅色片状料（黄喉/螺片）与锅铲，干锅翻炒、锅中无水，冒蒸汽 | 不符 | 第 6 步大火快炒（非第 5 步焯水） | https://jimmyta0899.github.io/wokmaster-steps/steps/sizzling-double-crisp/s5.jpg |
 | 898 | Sizzling Double Crisp | 6 | Heat the wok until smoking, add oil, and stir-fry ginger and garlic until fragrant. Add the 'double crisp' ingredients and 15g of bamboo shoot slices, and stir-fry over high heat for 15 seconds. | 白盘盛浅色片状料，配香菜、红辣椒、酱汁 | 不符 | 成品为黄喉/螺片，非猪肚头/鸡胗 | https://jimmyta0899.github.io/wokmaster-steps/steps/sizzling-double-crisp/s6.jpg |
 | 898 | Sizzling Double Crisp | 7 | Pour in the prepared sauce, toss to coat evenly, sprinkle with 10g cilantro, and serve within 10 seconds. | 筷子夹起一片浅色半透明片料特写 | 存疑 | 成品特写，非泼汁装盘 | https://jimmyta0899.github.io/wokmaster-steps/steps/sizzling-double-crisp/s7.jpg |
 | 899 | Sizzling Eel Paste | 1 | Blanch 250g of eel, then shred it into strips. Rinse off the slime and cut into segments. | 左右两圆图：左为盆中活鳝，右为人把鳝倒入热水盆焯烫 | 符合 | — | https://jimmyta0899.github.io/wokmaster-steps/steps/sizzling-eel-paste/s1.jpg |
@@ -36,10 +36,10 @@
 
 - 总步数：25；实际看图 20 张，未看 0 张；缺图 5 步。
 - 符合：1（4.0%）
-- 不符：16（64.0%）
-- 存疑：3（12.0%）
+- 不符：17（68.0%）
+- 存疑：2（8.0%）
 - 缺失：5（20.0%）
-- 不符率：16/25 = 64.0%（分母为总步）。
+- 不符率：17/25 = 68.0%（分母为总步）。
 - md5：20 个实际文件，唯一 20 个，重复组 0。
 - 缺图：896 s1、896 s2、896 s3、896 s4、900 s3。
 - URL 说明：897 s1/s2 的 `image_url` 分别为 `http://test/x1.jpg`、`http://test/x2.jpg`（主机不可解析），回构 `siu-mai-bao/s1.jpg`、`s2.jpg` 均存在并已下载实看，证据列给的是实际查看的回构 URL；897 s3/s4/s5 的 `image_url` 为空但 `s3–s5.jpg` 存在，同按回构图判定。以上 5 步属可数据修复（改 URL），不计缺失。
