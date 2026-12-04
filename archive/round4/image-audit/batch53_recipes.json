@@ -1,0 +1,567 @@
+﻿[
+    {
+        "slug":  "suzhou-squirrel-mandarin-fish",
+        "title":  "Suzhou-Style Squirrel Mandarin Fish",
+        "recipe_steps":  [
+                             {
+                                 "image_url":  null,
+                                 "instruction":  "Clean 750g grass carp. Butterfly it from the back and remove the large bones. Score the flesh in a diamond pattern without cutting through the skin.",
+                                 "step_number":  1
+                             },
+                             {
+                                 "image_url":  null,
+                                 "instruction":  "In a separate pan, combine 50g ketchup, 70g sugar, 45ml rice vinegar, and a small bowl of water. Simmer to create a thick sauce.",
+                                 "step_number":  4
+                             },
+                             {
+                                 "image_url":  null,
+                                 "instruction":  "Pour the sauce over the fish. Garnish with 30g fried pine nuts.",
+                                 "step_number":  6
+                             },
+                             {
+                                 "image_url":  null,
+                                 "instruction":  "Marinate with 20ml cooking wine and salt for 10 minutes. Pat dry, then coat evenly with 100g dry starch.",
+                                 "step_number":  2
+                             },
+                             {
+                                 "image_url":  null,
+                                 "instruction":  "Heat oil to 180°C. Hold the fish tail and lower it into the oil, frying for 3 minutes to set the shape. Then, deep-fry again for 40 seconds until the crust is hard and crispy. Arrange on a plate.",
+                                 "step_number":  3
+                             },
+                             {
+                                 "image_url":  null,
+                                 "instruction":  "Add 50g shrimp and 30g green peas to the sauce and boil for 1 minute. Thicken with a light cornstarch slurry.",
+                                 "step_number":  5
+                             }
+                         ]
+    },
+    {
+        "slug":  "suzhou-style-large-wontons",
+        "title":  "Suzhou Style Large Wontons",
+        "recipe_steps":  [
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/suzhou-style-large-wontons/s3.jpg",
+                                 "instruction":  "In a large bowl, combine the minced meat, shrimp cubes, and 100g chopped shepherd\u0027s purse. Crack in 1 egg and add sesame oil. Stir well in one direction to form a three-fresh (san xian) filling. Take one wonton wrapper out of 30 total. Place an appropriate amount of filling in the center, fold it in half to form a rectangle, then pinch the two opposite corners together to create an ingot shape.",
+                                 "step_number":  3
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/suzhou-style-large-wontons/s6.jpg",
+                                 "instruction":  "Bring a pot of water to a boil. Add the wontons and gently push them to prevent sticking to the bottom.",
+                                 "step_number":  6
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/suzhou-style-large-wontons/s4.jpg",
+                                 "instruction":  "Wrap all the wontons in the same manner. Place them on a plate dusted with dry flour to prevent sticking.",
+                                 "step_number":  4
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/suzhou-style-large-wontons/s5.jpg",
+                                 "instruction":  "In the bottom of a serving bowl, place seaweed, shredded egg crepe, chopped scallions, a little salt, and white pepper. Pour in the hot soup from boiling the wontons.",
+                                 "step_number":  5
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/suzhou-style-large-wontons/s2.jpg",
+                                 "instruction":  "Clean 100g shepherd\u0027s purse, blanch it, squeeze out excess water, and chop into fine pieces.",
+                                 "step_number":  2
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/suzhou-style-large-wontons/s1.jpg",
+                                 "instruction":  "Grind 200g pork shoulder into minced meat. Add salt, 1 spoonful of soy sauce, white pepper, and a little water. Stir in one direction until the mixture becomes sticky and elastic. Peel and devein fresh shrimp, then chop into small cubes, saving a few whole shrimp for garnish.",
+                                 "step_number":  1
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/suzhou-style-large-wontons/s7.jpg",
+                                 "instruction":  "Once the water boils again, add a little cold water. Bring back to a boil and cook for another 2 minutes, until the wontons float and the wrappers become translucent. Remove and place in the soup bowl to serve.",
+                                 "step_number":  7
+                             }
+                         ]
+    },
+    {
+        "slug":  "suzhou-style-pastries",
+        "title":  "Suzhou-Style Pastries",
+        "recipe_steps":  [
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/suzhou-style-pastries/s4.jpg",
+                                 "instruction":  "Wrap 200g of red bean paste filling in each wrapper. Press into small round cakes with the seam side down. Brush the surface with water, sprinkle with sesame seeds, and use chopsticks to make a small red dot in the center.",
+                                 "step_number":  4
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/suzhou-style-pastries/s2.jpg",
+                                 "instruction":  "Wrap the oil paste inside the dough. Roll it out, roll it up into a log, and repeat this process twice.",
+                                 "step_number":  2
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/suzhou-style-pastries/s3.jpg",
+                                 "instruction":  "Divide the dough into small portions. Flatten each piece and roll it into a round wrapper.",
+                                 "step_number":  3
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/suzhou-style-pastries/s5.jpg",
+                                 "instruction":  "Bake in an oven preheated to 180 degrees for 25 minutes, or until the crust becomes flaky and layered.",
+                                 "step_number":  5
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/suzhou-style-pastries/s1.jpg",
+                                 "instruction":  "Knead flour with 100ml of warm water to make the dough. In a separate bowl, rub 80g of lard into flour to make the oil paste. Let both rest for 30 minutes.",
+                                 "step_number":  1
+                             }
+                         ]
+    },
+    {
+        "slug":  "sweet-and-sour-lotus-root",
+        "title":  "Sweet and Sour Lotus Root",
+        "recipe_steps":  [
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/sweet-and-sour-lotus-root/s2.jpg",
+                                 "instruction":  "When water boils, blanch lotus root slices for 1 minute, then remove.",
+                                 "step_number":  2
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/sweet-and-sour-lotus-root/s1.jpg",
+                                 "instruction":  "Peel lotus root and slice thinly. Soak in clear water.",
+                                 "step_number":  1
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/sweet-and-sour-lotus-root/s3.jpg",
+                                 "instruction":  "Stir-fry garlic slices and dried chilies in a hot wok until fragrant. Add lotus root slices and stir-fry over high heat. Add vinegar, sugar, and light soy sauce, stir-fry until evenly coated, and serve.",
+                                 "step_number":  3
+                             }
+                         ]
+    },
+    {
+        "slug":  "sweet-chili-shrimp-fried-noodles",
+        "title":  "Sweet Chili Shrimp Fried Noodles",
+        "recipe_steps":  [
+                             {
+                                 "image_url":  null,
+                                 "instruction":  "Add noodles, egg, sweet chili sauce, toss.",
+                                 "step_number":  3
+                             },
+                             {
+                                 "image_url":  null,
+                                 "instruction":  "Boil noodles until just tender, drain.",
+                                 "step_number":  1
+                             },
+                             {
+                                 "image_url":  null,
+                                 "instruction":  "Stir-fry shrimp and vegetables over high heat.",
+                                 "step_number":  2
+                             }
+                         ]
+    },
+    {
+        "slug":  "sweet-fermented-rice-ball-soup",
+        "title":  "Sweet Fermented Rice Ball Soup",
+        "recipe_steps":  [
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/sweet-fermented-rice-ball-soup/s3.jpg",
+                                 "instruction":  "Beat an egg and drizzle it into the pot to form egg ribbons.",
+                                 "step_number":  3
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/sweet-fermented-rice-ball-soup/s4.jpg",
+                                 "instruction":  "Garnish with goji berries and sugar Osmanthus syrup. Serve.",
+                                 "step_number":  4
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/sweet-fermented-rice-ball-soup/s1.jpg",
+                                 "instruction":  "Mix glutinous rice flour with warm water to form a dough. Roll into small round balls.",
+                                 "step_number":  1
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/sweet-fermented-rice-ball-soup/s2.jpg",
+                                 "instruction":  "Add the balls to boiling water and cook until they float. Add fermented rice wine (jiuniang) and white sugar, and boil for 2 minutes.",
+                                 "step_number":  2
+                             }
+                         ]
+    },
+    {
+        "slug":  "sweet-fermented-rice-osmanthus",
+        "title":  "Sweet Fermented Rice with Osmanthus",
+        "recipe_steps":  [
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/sweet-fermented-rice-osmanthus/s1.jpg",
+                                 "instruction":  "Ingredients: Measure out 3g of dried osmanthus flowers and set aside with the fermented rice wine.",
+                                 "step_number":  1
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/sweet-fermented-rice-osmanthus/s2.jpg",
+                                 "instruction":  "Add the fermented rice wine to water and bring to a boil over low heat. Skim off any foam that forms.",
+                                 "step_number":  2
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/sweet-fermented-rice-osmanthus/s3.jpg",
+                                 "instruction":  "Seasoning: Sprinkle in 3g of dried osmanthus flowers and 20g of sugar. Turn off the heat and let it steep for 2 minutes.",
+                                 "step_number":  3
+                             }
+                         ]
+    },
+    {
+        "slug":  "sweet-fried-lotus-root-rolls",
+        "title":  "Sweet Fried Lotus Root Rolls",
+        "recipe_steps":  [
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/sweet-fried-lotus-root-rolls/s2.jpg",
+                                 "instruction":  "Remove pits from 100g red dates and chop finely. Mix with the yam puree, 30g rock sugar, and 50g flour until well combined and kneaded into a dough.",
+                                 "step_number":  2
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/sweet-fried-lotus-root-rolls/s3.jpg",
+                                 "instruction":  "Roll the dough into long strips with a diameter of 3cm.",
+                                 "step_number":  3
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/sweet-fried-lotus-root-rolls/s4.jpg",
+                                 "instruction":  "Mix oil skin dough with water to form a thin batter. Coat the strips evenly with the batter.",
+                                 "step_number":  4
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/sweet-fried-lotus-root-rolls/s5.jpg",
+                                 "instruction":  "Steam for 20 minutes until set. Remove and let cool.",
+                                 "step_number":  5
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/sweet-fried-lotus-root-rolls/s6.jpg",
+                                 "instruction":  "Slice into 1cm thick pieces. Fry in oil heated to 60% heat (medium) for 2 minutes until the surface becomes crispy and hard. Remove and sprinkle with white sugar.",
+                                 "step_number":  6
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/sweet-fried-lotus-root-rolls/s1.jpg",
+                                 "instruction":  "Peel 100g Chinese yam, cut into segments, and steam for 15 minutes until soft. Mash into a puree while still hot.",
+                                 "step_number":  1
+                             }
+                         ]
+    },
+    {
+        "slug":  "sweet-potato-congee",
+        "title":  "Sweet Potato Congee",
+        "recipe_steps":  [
+                             {
+                                 "image_url":  null,
+                                 "instruction":  "Rinse the rice. Peel the sweet potatoes and cut into chunky pieces.",
+                                 "step_number":  1
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/sweet-potato-congee/s2.jpg",
+                                 "instruction":  "Bring 1300ml of water to a boil in a pot and add the rice.",
+                                 "step_number":  2
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/sweet-potato-congee/s3.jpg",
+                                 "instruction":  "Simmer over low heat for 20 minutes, stirring occasionally to prevent sticking. Add the sweet potato pieces and cook for another 12 minutes until the porridge is thick.",
+                                 "step_number":  3
+                             }
+                         ]
+    },
+    {
+        "slug":  "sweet-red-bean-soup",
+        "title":  "Sweet Red Bean Soup",
+        "recipe_steps":  [
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/sweet-red-bean-soup/s3.jpg",
+                                 "instruction":  "Press part of the beans with the back of a spoon to thicken the soup, leaving some whole for texture.",
+                                 "step_number":  3
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/sweet-red-bean-soup/s5.jpg",
+                                 "instruction":  "Turn off the heat; serve warm or chilled.",
+                                 "step_number":  5
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/sweet-red-bean-soup/s1.jpg",
+                                 "instruction":  "Soak 200g adzuki beans for 4 hours (soft enough to crush between finger and thumb). Soften 3g dried tangerine peel in water and scrape off the white pith (it turns bitter otherwise).",
+                                 "step_number":  1
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/sweet-red-bean-soup/s2.jpg",
+                                 "instruction":  "Put the beans and tangerine peel in a pot with water, bring to a boil, then simmer over low heat for 60 minutes until the beans start to split open.",
+                                 "step_number":  2
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/sweet-red-bean-soup/s4.jpg",
+                                 "instruction":  "Add 60g rock sugar and simmer 10 more minutes until dissolved and the broth turns syrupy; add 20g lotus seeds and 15g lily bulbs and cook another 10 minutes.",
+                                 "step_number":  4
+                             }
+                         ]
+    },
+    {
+        "slug":  "sweet-sour-chicken",
+        "title":  "Sweet and Sour Chicken",
+        "recipe_steps":  [
+                             {
+                                 "image_url":  null,
+                                 "instruction":  "Cut chicken into chunks, coat with egg and cornstarch.",
+                                 "step_number":  1
+                             },
+                             {
+                                 "image_url":  null,
+                                 "instruction":  "Add chicken, toss to coat, serve.",
+                                 "step_number":  4
+                             },
+                             {
+                                 "image_url":  null,
+                                 "instruction":  "Stir-fry pepper, add ketchup, vinegar, sugar, pineapple.",
+                                 "step_number":  3
+                             },
+                             {
+                                 "image_url":  null,
+                                 "instruction":  "Deep fry at 350°F until golden, drain.",
+                                 "step_number":  2
+                             }
+                         ]
+    },
+    {
+        "slug":  "sweet-sour-pork-pineapple",
+        "title":  "Sweet and Sour Pork with Pineapple",
+        "recipe_steps":  [
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/sweet-sour-pork-pineapple/s7.jpg",
+                                 "instruction":  "Turn off the heat, add the fried meat pieces, and quickly toss to coat evenly with the sauce.",
+                                 "step_number":  7
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/sweet-sour-pork-pineapple/s5.jpg",
+                                 "instruction":  "In a pan, combine 50g tomato ketchup, 30g sugar, 20ml white vinegar, and half a small bowl of water. Simmer until the sauce becomes thick and glossy.",
+                                 "step_number":  5
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/sweet-sour-pork-pineapple/s6.jpg",
+                                 "instruction":  "Add 200g pineapple chunks and green/red bell pepper pieces to the pan, stir-frying for 1 minute.",
+                                 "step_number":  6
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/sweet-sour-pork-pineapple/s2.jpg",
+                                 "instruction":  "Coat the meat pieces with 60g dry cornstarch, shaking off any excess.",
+                                 "step_number":  2
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/sweet-sour-pork-pineapple/s3.jpg",
+                                 "instruction":  "Cut 200g pineapple into chunks and soak in light salt water for 10 minutes. Cut green and red bell peppers into chunks.",
+                                 "step_number":  3
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/sweet-sour-pork-pineapple/s1.jpg",
+                                 "instruction":  "Cut tenderloin into pieces. Add salt and 15ml cooking wine, marinate for 15 minutes, then add egg wash and mix well.",
+                                 "step_number":  1
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/sweet-sour-pork-pineapple/s4.jpg",
+                                 "instruction":  "Heat oil to 170°C. Fry the meat pieces for 3 minutes until golden, then remove. Increase oil temperature to 190°C and deep fry again for 30 seconds.",
+                                 "step_number":  4
+                             }
+                         ]
+    },
+    {
+        "slug":  "sweet-soy-milk",
+        "title":  "Sweet Soy Milk",
+        "recipe_steps":  [
+                             {
+                                 "image_url":  "",
+                                 "instruction":  "and stir until dissolved. Serve hot.",
+                                 "step_number":  3
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/sweet-soy-milk/s1.jpg",
+                                 "instruction":  "Soak 60g of soybeans, blend them into soy milk, and boil it thoroughly.",
+                                 "step_number":  1
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/sweet-soy-milk/s2.jpg",
+                                 "instruction":  "Strain out the soy pulp, add 10g of white sugar,",
+                                 "step_number":  2
+                             }
+                         ]
+    },
+    {
+        "slug":  "sweet-taro-with-osmanthus",
+        "title":  "Sweet Taro with Osmanthus",
+        "recipe_steps":  [
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/sweet-taro-with-osmanthus/s2.jpg",
+                                 "instruction":  "Add water and brown sugar to the pot, then add the taro chunks and cook for 5 minutes.",
+                                 "step_number":  2
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/sweet-taro-with-osmanthus/s1.jpg",
+                                 "instruction":  "Peel small taro roots, cut them into chunks, and steam or boil until cooked.",
+                                 "step_number":  1
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/sweet-taro-with-osmanthus/s3.jpg",
+                                 "instruction":  "Dissolve lotus root starch in cold water, then drizzle it into the pot while stirring to create a thin glaze.",
+                                 "step_number":  3
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/sweet-taro-with-osmanthus/s4.jpg",
+                                 "instruction":  "Garnish with osmanthus sugar before serving.",
+                                 "step_number":  4
+                             }
+                         ]
+    },
+    {
+        "slug":  "taiwanese-egg-pancake",
+        "title":  "Taiwanese Egg Pancake",
+        "recipe_steps":  [
+                             {
+                                 "image_url":  "",
+                                 "instruction":  "Once the egg sets, flip and fry briefly. Roll up, cut into segments, and drizzle with savory sauce. (Ensure the skin remains tender, not crispy.)",
+                                 "step_number":  3
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/taiwanese-egg-pancake/s2.jpg",
+                                 "instruction":  "Heat a small amount of oil in a non-stick pan. Pour in the egg mixture, place an egg crepe skin on top.",
+                                 "step_number":  2
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/taiwanese-egg-pancake/s1.jpg",
+                                 "instruction":  "Beat eggs with chopped scallions.",
+                                 "step_number":  1
+                             }
+                         ]
+    },
+    {
+        "slug":  "taiwanese-gua-bao",
+        "title":  "Taiwanese Gua Bao (Pig-in-a-Bun)",
+        "recipe_steps":  [
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/taiwanese-gua-bao/s2.jpg",
+                                 "instruction":  "Steam the刈包 (刈包/steamed burger buns) until hot, then split them open like hamburgers.",
+                                 "step_number":  2
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/taiwanese-gua-bao/s3.jpg",
+                                 "instruction":  "Layer the braised pork and sauerkraut inside the buns. Sprinkle with peanut powder, sugar, and cilantro.",
+                                 "step_number":  3
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/taiwanese-gua-bao/s1.jpg",
+                                 "instruction":  "Braise the pork belly until tender and soft, then slice it into thick pieces. Stir-fry the sauerkraut until fragrant.",
+                                 "step_number":  1
+                             }
+                         ]
+    },
+    {
+        "slug":  "taizhou-shredded-tofu",
+        "title":  "Taizhou Shredded Tofu",
+        "recipe_steps":  [
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/taizhou-shredded-tofu/s1.jpg",
+                                 "instruction":  "Cut 300g dried tofu into thin slices, then julienne. Blanch twice in boiling water to remove the beany smell, then drain.",
+                                 "step_number":  1
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/taizhou-shredded-tofu/s3.jpg",
+                                 "instruction":  "Heat 15ml lard in a pot. Add 15g shredded ginger and 20g ham shreds; stir-fry until fragrant.",
+                                 "step_number":  3
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/taizhou-shredded-tofu/s6.jpg",
+                                 "instruction":  "Season with salt and garnish with chopped green onions before serving.",
+                                 "step_number":  6
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/taizhou-shredded-tofu/s4.jpg",
+                                 "instruction":  "Pour in 600ml high stock and the water used to soak the dried shrimp. Bring to a boil.",
+                                 "step_number":  4
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/taizhou-shredded-tofu/s5.jpg",
+                                 "instruction":  "Simmer",
+                                 "step_number":  5
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/taizhou-shredded-tofu/s2.jpg",
+                                 "instruction":  "Soak 15g dried shrimp in 600ml high stock for 10 minutes. Cut 20g ham into fine shreds.",
+                                 "step_number":  2
+                             }
+                         ]
+    },
+    {
+        "slug":  "tamarind-juice",
+        "title":  "Tamarind Juice",
+        "recipe_steps":  [
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/tamarind-juice/s2.jpg",
+                                 "instruction":  "Extract flesh: Peel the shell and remove fibers, keeping only the fruit pulp.",
+                                 "step_number":  2
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/tamarind-juice/s1.jpg",
+                                 "instruction":  "Soak: Soak 80g of dried tamarind in warm water for 30 minutes.",
+                                 "step_number":  1
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/tamarind-juice/s3.jpg",
+                                 "instruction":  "Boil for drink: Boil the pulp in water for 10 minutes, add 30g rock sugar until dissolved. Serve hot or cold.",
+                                 "step_number":  3
+                             }
+                         ]
+    },
+    {
+        "slug":  "tandoor-grilled-lamb",
+        "title":  "Tandoor-Grilled Lamb (Nang Keng Meat)",
+        "recipe_steps":  [
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/tandoor-grilled-lamb/s2.jpg",
+                                 "instruction":  "Crack in 2 eggs. Add 30g flour, 1 spoon cumin powder, chili powder, salt, black pepper, and minced ginger.",
+                                 "step_number":  2
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/tandoor-grilled-lamb/s4.jpg",
+                                 "instruction":  "Heat the tandoor to about 200°C. Hang the meat on iron hooks.",
+                                 "step_number":  4
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/tandoor-grilled-lamb/s5.jpg",
+                                 "instruction":  "Place inside the tandoor and seal to bake for 40 minutes. (If you don\u0027t have a tandoor at home, use an oven: bake at 200°C for 40-50 minutes, until the surface is golden and crispy, and the inside is fully cooked.)",
+                                 "step_number":  5
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/tandoor-grilled-lamb/s6.jpg",
+                                 "instruction":  "Remove and plate. Serve with 1 sliced onion and cumin-chili powder for dipping.",
+                                 "step_number":  6
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/tandoor-grilled-lamb/s1.jpg",
+                                 "instruction":  "Wash and dry 500g lamb chops and lamb chunks. Add 1 shredded onion and toss to combine.",
+                                 "step_number":  1
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/tandoor-grilled-lamb/s3.jpg",
+                                 "instruction":  "Mix thoroughly to ensure every piece of meat is coated with the marinade. Marinate for at least 2 hours (the longer, the more flavorful).",
+                                 "step_number":  3
+                             }
+                         ]
+    },
+    {
+        "slug":  "tanghulu",
+        "title":  "Tanghulu",
+        "recipe_steps":  [
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/tanghulu/s5.jpg",
+                                 "instruction":  "Lay the coated skewers flat on a sheet of parchment paper or a lightly oiled plate. Do not let them touch each other. Leave undisturbed for 2–3 minutes until the sugar shell turns completely transparent and snaps when tapped. Serve immediately — the shell softens if left too long at room temperature.",
+                                 "step_number":  5
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/tanghulu/s3.jpg",
+                                 "instruction":  "Combine sugar and water in a small saucepan over medium heat. Do not stir once it begins to boil. Cook for 8–10 minutes until the syrup turns pale amber and reads 150°C (300°F). Test readiness: dip a chopstick into the syrup then immediately into cold water — if the sugar snaps crisp like glass, it is ready. Remove from heat immediately.",
+                                 "step_number":  3
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/tanghulu/s1.jpg",
+                                 "instruction":  "Rinse the hawthorn berries under cold water and dry each one thoroughly with paper towels — any surface moisture will prevent the sugar from sticking. Using a small knife or skewer tip, remove the stem and hollow out the seed core from both ends of each berry.",
+                                 "step_number":  1
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/tanghulu/s2.jpg",
+                                 "instruction":  "Thread 3–5 hawthorn berries onto each bamboo skewer, pushing firmly through the centre so they are snug and will not rotate or fall off when dipped in syrup. Prepare all skewers before starting the syrup.",
+                                 "step_number":  2
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/tanghulu/s4.jpg",
+                                 "instruction":  "Working quickly, tilt the saucepan to pool the syrup at one side. Dip each skewer into the syrup at a slight angle, rotating it once to coat all sides in a thin, even layer. Lift out and let excess syrup drip off for 2 seconds before moving to the cooling surface. Coat all skewers within 2–3 minutes before the syrup cools too much.",
+                                 "step_number":  4
+                             }
+                         ]
+    }
+]
