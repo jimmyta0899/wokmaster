@@ -1,0 +1,21 @@
+{
+  "batch": 50,
+  "review": "v87",
+  "note": "REVIEW v87 task0 items 7-8 applied to the audit source snapshot (batch50_recipes.json / batch50_manifest.json); production Supabase was not written, per the standing no-DB-write red line",
+  "fixes": [
+    {
+      "index": 998,
+      "slug": "stir-fried-lotus-root",
+      "step": 2,
+      "from": "",
+      "to": "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-lotus-root/s2.jpg"
+    },
+    {
+      "index": 998,
+      "slug": "stir-fried-lotus-root",
+      "step": 3,
+      "from": "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-lotus-root/s2.jpg",
+      "to": "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-lotus-root/s3.jpg"
+    }
+  ]
+}

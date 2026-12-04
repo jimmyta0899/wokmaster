@@ -27,8 +27,8 @@
 | 984 | Stir-Fried Chinese Sausage with Garlic Chives | 6 | Remove from heat as soon as the green leaves soften. | 白盘上成堆的腊肉炒青蒜，中央白色水印「爱吃的萧小米椒」 | 符合 | — | https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-chinese-sausage-garlic-chives/s6.jpg |
 | 985 | Stir-Fried Chinese Yam | 1 | Peel 300g of yam (wear gloves or apply vinegar to your hands to prevent itching), slice it, and immediately soak it in water with a few drops of white vinegar to prevent oxidation. | 玻璃碗中泡在水里的白色山药斜片 | 符合 | — | https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-chinese-yam/s1.jpg |
 | 985 | Stir-Fried Chinese Yam | 2 | Soak 20g of wood ear mushrooms and tear into small pieces. Cut 30g of green pepper into diamond shapes. Slice 3 cloves of garlic. Cut 10g of scallions into sections. | 黑色炒锅中一层油，无配料 | 不符 | 空锅下油，非备木耳/青椒/蒜葱 | https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-chinese-yam/s2.jpg |
-| 985 | Stir-Fried Chinese Yam | 3 | Blanching: Once the water boils, add the yam slices and wood ear mushrooms and blanch for 1 minute. Remove and rinse in cold water, then drain well. | 炒锅中白色山药片与蒜片同炒，无木耳 | 不符 | 实为第4步山药蒜片下锅 | https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-chinese-yam/s3.jpg |
-| 985 | Stir-Fried Chinese Yam | 4 | Stir-frying: Heat 20ml of oil in a hot wok. Add garlic slices and stir-fry until fragrant. Add the yam and wood ear mushrooms and stir-fry quickly over high heat for 1 minute. | 炒锅中山药片与蒜片，中央淋入深色酱汁，无木耳/青椒 | 存疑 | 只见山药蒜片淋酱，未见木耳与青椒 | https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-chinese-yam/s4.jpg |
+| 985 | Stir-Fried Chinese Yam | 3 | Blanching: Once the water boils, add the yam slices and wood ear mushrooms and blanch for 1 minute. Remove and rinse in cold water, then drain well. | 炒锅中白色山药片，无木耳 | 不符 | 实为第4步山药下锅 | https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-chinese-yam/s3.jpg |
+| 985 | Stir-Fried Chinese Yam | 4 | Stir-frying: Heat 20ml of oil in a hot wok. Add garlic slices and stir-fry until fragrant. Add the yam and wood ear mushrooms and stir-fry quickly over high heat for 1 minute. | 炒锅中山药片，中央淋入深色酱汁，无木耳/青椒 | 存疑 | 只见山药片淋酱，未见木耳与青椒 | https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-chinese-yam/s4.jpg |
 | 985 | Stir-Fried Chinese Yam | 5 | Seasoning: Add 2g of salt and the green pepper slices. Drizzle 5ml of white vinegar along the side of the wok and stir-fry quickly over high heat to combine. | 白花盘上码放的山药片，撒大量葱花，无青椒 | 不符 | 实为第6步装盘撒葱花 | https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-chinese-yam/s5.jpg |
 | 985 | Stir-Fried Chinese Yam | 6 | Plating: Garnish with scallion sections, stir to combine, and serve. | image_url 为空；回构 `sN.jpg` HEAD 404；png/webp/jpeg 同 404 | 缺失 | — | （回构路径，非 image_url） |
 
@@ -47,5 +47,5 @@
 - 982：s3 炒软小白菜符合；s1 辣椒蒜姜备料、s2 洗净小白菜（第1步），均不符。
 - 983：s1 泡洗切段符合；s2 辣椒油、s3 焯好菜段装碗，均不符；s4 缺图。
 - 984：s4 加姜蒜干辣椒、s5 下青蒜、s6 成品符合；s1 只见切好腊肉与配料（存疑）、s2 煸炒腊肉（第3步）、s3 已加姜蒜辣椒（第4步），均不符。
-- 985：s1 山药泡水符合；s2 空锅油、s3 山药蒜片下锅、s5 成品装盘均不符；s4 淋酱存疑；s6 缺图。
+- 985：s1 山药泡水符合；s2 空锅油、s3 山药片下锅、s5 成品装盘均不符；s4 淋酱存疑；s6 缺图。
 - 近重复组：无；981 s4–s5、984 s3–s4、985 s3–s4 为连续下料/翻炒瞬间，不计组。

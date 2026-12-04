@@ -6,7 +6,7 @@
 
 | 序号 | 菜名 | 步骤号 | 步骤文字 | 图片实际内容 | 判定 | 实为第K步 | 证据URL |
 |---|---|---|---|---|---|---|---|
-| 991 | Stir-Fried Cucumber With Sliced Pork | 1 | Slice 300g cucumber thinly on a bias; slice pork belly thinly. | 四格拼图：左上腌肉、右上黄瓜片撒盐、左下炒肉、右下加蒜末小米椒；字幕「肉片加入半勺老抽、一勺料酒、玉米淀粉、胡椒粉腌制10分钟」「青瓜切片加入少量盐杀出水分沥干」「腌制好的肉片油热下锅炒制变熟」「加入适量蒜末跟小米椒继续翻炒」 | 不符 | 四格展示腌肉/炒肉/加蒜等后续步骤，非单纯切片 | https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-cucumber-with-sliced-pork/s1.jpg |
+| 991 | Stir-Fried Cucumber With Sliced Pork | 1 | Slice 300g cucumber thinly on a bias; slice pork belly thinly. | 六格拼图：上左腌肉、上右黄瓜片撒盐、中左炒肉、中右加蒜末小米椒，下两格为无字幕成品近景；字幕「肉片加入半勺老抽、一勺料酒、玉米淀粉、胡椒粉腌制10分钟」「青瓜切片加入少量盐杀出水分沥干」「腌制好的肉片油热下锅炒制变熟」「加入适量蒜末跟小米椒继续翻炒」 | 不符 | 六格展示腌肉/炒肉/加蒜等后续步骤，非单纯切片 | https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-cucumber-with-sliced-pork/s1.jpg |
 | 991 | Stir-Fried Cucumber With Sliced Pork | 2 | Mix pork slices with 20ml light soy sauce and a little cornstarch. Marinate for 10 minutes. | 筷子夹起一片酱色五花肉，下方黄瓜片，成品近景 | 不符 | 成品菜，非腌肉10分钟 | https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-cucumber-with-sliced-pork/s2.jpg |
 | 991 | Stir-Fried Cucumber With Sliced Pork | 3 | Heat the wok until smoking, add oil, then add pork slices. Stir-fry over high heat for 40 seconds until color changes. (Keep heat high; if it's too low, the cucumber will release water.) | 筷子夹起五花肉与黄瓜片，成品近景 | 不符 | 成品菜，非下锅炒肉40秒 | https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-cucumber-with-sliced-pork/s3.jpg |
 | 991 | Stir-Fried Cucumber With Sliced Pork | 4 | Add garlic slices and stir-fry until fragrant. Add 300g cucumber slices and stir-fry quickly over high heat for 30 seconds. | 花盘上黄瓜炒肉片成品 | 不符 | 成品装盘，非下黄瓜翻炒 | https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-cucumber-with-sliced-pork/s4.jpg |
@@ -43,7 +43,7 @@
 - 不符率：14/25 = 56.0%（分母为总步）；有图 22 张中不符 14 张 = 63.6%。
 - md5：22 个实际文件，唯一 22 个，重复组 0。
 - 缺图：991 s5、991 s6、994 s1。
-- 991：四格拼图与三张成品近景均不符；s5/s6 缺图，整菜 0/6。
+- 991：六格拼图与三张成品近景均不符；s5/s6 缺图，整菜 0/6。
 - 992：s2 冷水鳗鱼段符合；s1 白色细条焯煮、s3 调酱、s4 鳗段下锅均不符。
 - 993：s1 切韭菜、s3 炒蛋、s5 蛋韭同炒、s6 装盘符合；s2 清水碗、s4 已同炒（第5步）不符。
 - 994：s2 掰蛏子符合；s3 挤捋蛏肉、s4 调味字幕不符；s5 只见沸水、s6 只见热油存疑；s1 缺图。
