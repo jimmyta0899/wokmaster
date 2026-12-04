@@ -22,16 +22,16 @@
 | 849 | Shredded Potato With Green Pepper | 3 | Add the shredded green peppers (2) and salt, continue stir-frying for 1 minute. | 黑锅中土豆丝，手持「鲁花自然鲜」酱油瓶往锅中倒 | 不符 | 加酱油（非第3步加青椒） | https://jimmyta0899.github.io/wokmaster-steps/steps/shredded-potato-with-green-pepper/s3.jpg |
 | 849 | Shredded Potato With Green Pepper | 4 | Drizzle 10ml of fragrant vinegar along the edge of the wok and toss twice. | 黑锅中土豆丝上铺满青椒丝 | 不符 | 第3步加青椒丝 | https://jimmyta0899.github.io/wokmaster-steps/steps/shredded-potato-with-green-pepper/s4.jpg |
 | 849 | Shredded Potato With Green Pepper | 5 | Sprinkle with green onion and remove from heat. | 白盘土豆丝炒青椒，成品，未见葱花 | 存疑 | — | https://jimmyta0899.github.io/wokmaster-steps/steps/shredded-potato-with-green-pepper/s5.jpg |
-| 850 | Shredded Potato Wraps | 1 | Scald the flour with hot water to form a soft dough, then cook it into thin spring pancake wrappers. | 双手在不锈钢盆中揉白面团 | 符合 | — | https://jimmyta0899.github.io/wokmaster-steps/steps/shredded-potato-wraps/s1.jpg |
+| 850 | Shredded Potato Wraps | 1 | Scald the flour with hot water to form a soft dough, then cook it into thin spring pancake wrappers. | 双手在不锈钢盆中揉一个白面团；只见面团状态，未见热水烫面，也无薄春饼皮 | 存疑 | 第 1 步前半段（揉面），关键结果（薄饼皮）缺失 | https://jimmyta0899.github.io/wokmaster-steps/steps/shredded-potato-wraps/s1.jpg |
 | 850 | Shredded Potato Wraps | 2 | Julienne the potatoes, carrots, and green peppers. Stir-fry quickly in a hot wok, adding vinegar to maintain crispness. | 平底锅中烙一张薄饼 | 不符 | 第1步烙饼 | https://jimmyta0899.github.io/wokmaster-steps/steps/shredded-potato-wraps/s2.jpg |
 | 850 | Shredded Potato Wraps | 3 | Roll the stir-fried sour and spicy potato shreds inside the thin pancake wrappers. | 卷好的土豆丝卷饼三只，画面叠加「丝缤纷土卷饼 庚子年」大字与花朵贴纸 | 符合 | — | https://jimmyta0899.github.io/wokmaster-steps/steps/shredded-potato-wraps/s3.jpg |
 
 ## 统计
 
 - 总步数：19；实际看图 15 张，未看 0 张；缺图 4 步。
-- 符合：4（21.1%）
+- 符合：3（15.8%）
 - 不符：5（26.3%）
-- 存疑：6（31.6%）
+- 存疑：7（36.8%）
 - 缺失：4（21.1%）
 - 不符率：5/19 = 26.3%（分母为总步）。
 - md5：15 个实际文件，唯一 15 个，重复组 0。

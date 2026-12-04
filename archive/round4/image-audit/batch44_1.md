@@ -15,7 +15,7 @@
 | 862 | Sichuan Broad Bean Paste Fish | 1 | Scale and gut the grass carp. Make three slashes on each side. Marinate with 15ml cooking wine and salt for 15 minutes. | 砧板上一条整条草鱼，鱼身未见改刀刀口 | 存疑 | 备料，未见改刀与腌制 | https://jimmyta0899.github.io/wokmaster-steps/steps/sichuan-broad-bean-paste-fish/s1.jpg |
 | 862 | Sichuan Broad Bean Paste Fish | 2 | Heat oil in a pan. Pan-fry the fish, 3 minutes on each side, until lightly golden. Remove and set aside. | 砧板上整鱼两面拍满白色淀粉 | 不符 | 煎前拍粉 | https://jimmyta0899.github.io/wokmaster-steps/steps/sichuan-broad-bean-paste-fish/s2.jpg |
 | 862 | Sichuan Broad Bean Paste Fish | 3 | In the same pan, add 10g minced ginger, 15g minced garlic, 15g pickled peppers, and doubanjiang (broad bean paste). Stir-fry on low heat until red oil appears. (Stir-fry doubanjiang on low heat to release red oil; high heat will make it bitter.) Add 15ml light soy sauce, 8g sugar, and a small bowl of water. Bring to a boil. | 黑锅中整鱼单面煎至微黄，锅铲在旁 | 不符 | 第2步煎鱼 | https://jimmyta0899.github.io/wokmaster-steps/steps/sichuan-broad-bean-paste-fish/s3.jpg |
-| 862 | Sichuan Broad Bean Paste Fish | 4 | Return the fish to the pot. Simmer on low heat for 10 minutes, spooning the sauce over the fish twice during cooking. (Do not flip the fish; let the sauce infuse the flavor.) | 黑锅中豆瓣酱、姜蒜末与泡椒炒出红油 | 符合 | — | https://jimmyta0899.github.io/wokmaster-steps/steps/sichuan-broad-bean-paste-fish/s4.jpg |
+| 862 | Sichuan Broad Bean Paste Fish | 4 | Return the fish to the pot. Simmer on low heat for 10 minutes, spooning the sauce over the fish twice during cooking. (Do not flip the fish; let the sauce infuse the flavor.) | 黑锅中豆瓣酱、姜蒜末与泡椒炒出红油，锅中无鱼 | 不符 | 第3步炒豆瓣酱 | https://jimmyta0899.github.io/wokmaster-steps/steps/sichuan-broad-bean-paste-fish/s4.jpg |
 | 862 | Sichuan Broad Bean Paste Fish | 5 | Remove the fish and place it on a serving plate. Thicken the remaining sauce in the pan with a slurry. | 黑锅中红褐色汤汁（无鱼），表面浮辣椒碎 | 存疑 | 鱼已取出，汤汁未收稠 | https://jimmyta0899.github.io/wokmaster-steps/steps/sichuan-broad-bean-paste-fish/s5.jpg |
 | 862 | Sichuan Broad Bean Paste Fish | 6 | Drizzle with vinegar, sprinkle with chopped green onions, and pour the thickened sauce over the fish. | 长盘整鱼浇红汤汁，撒香菜，盘边摆粉色花朵装饰 | 符合 | — | https://jimmyta0899.github.io/wokmaster-steps/steps/sichuan-broad-bean-paste-fish/s6.jpg |
 | 863 | Sichuan Chili-Shredded Napa Cabbage | 1 | Cut the baby cabbage lengthwise into quarters, wash, and drain. Mince the garlic, and slice 10g of millet chili into rings. | 木桌上娃娃菜整棵、酱油瓶、剁椒碗、蒜与豆腐盒 | 存疑 | 备料展示，未见切配 | https://jimmyta0899.github.io/wokmaster-steps/steps/sichuan-chili-shredded-napa-cabbage/s1.jpg |
@@ -38,10 +38,10 @@
 ## 统计
 
 - 总步数：28；实际看图 26 张，未看 0 张；缺图 2 步。
-- 符合：11（39.3%）
-- 不符：10（35.7%）
+- 符合：10（35.7%）
+- 不符：11（39.3%）
 - 存疑：5（17.9%）
 - 缺失：2（7.1%）
-- 不符率：10/28 = 35.7%（分母为总步）。
+- 不符率：11/28 = 39.3%（分母为总步）。
 - md5：26 个实际文件，唯一 26 个，重复组 0。
 - 缺图：865 s5、865 s6。
