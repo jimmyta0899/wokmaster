@@ -27,7 +27,7 @@
 | 880 | Sichuan Sliced Pork with Garlic Sauce | 2 | Remove and let cool, then refrigerate 20 minutes; slice into very thin large slices while cold (the thinner the better). | 玻璃碗中红油辣椒酱汁，勺子舀起 | 不符 | 第4步蒜泥红油汁 | https://jimmyta0899.github.io/wokmaster-steps/steps/sichuan-sliced-pork-garlic/s2.jpg |
 | 880 | Sichuan Sliced Pork with Garlic Sauce | 3 | Slice 1 cucumber and line the plate; arrange the pork slices neatly on top. | 滤网上摊着切好的白煮肉薄片 | 存疑 | 肉片已切，未见黄瓜垫底摆盘 | https://jimmyta0899.github.io/wokmaster-steps/steps/sichuan-sliced-pork-garlic/s3.jpg |
 | 880 | Sichuan Sliced Pork with Garlic Sauce | 4 | Pound the garlic into a paste and mix with 30ml light soy sauce, 30ml aromatic vinegar, sugar, salt, 30ml chili oil and sesame oil into a garlic sauce. | 白盘白肉片淋红油蒜泥，撒花生碎、葱花，画面带「蓝色美味厨房」水印 | 不符 | 第5步浇汁成品 | https://jimmyta0899.github.io/wokmaster-steps/steps/sichuan-sliced-pork-garlic/s4.jpg |
-| 880 | Sichuan Sliced Pork with Garlic Sauce | 5 | Pour the garlic sauce over the pork just before eating and toss to coat. | 两瓶调料特写（CHIN-SU 辣椒酱、蒜蓉辣椒酱） | 不符 | 商品调料瓶 | https://jimmyta0899.github.io/wokmaster-steps/steps/sichuan-sliced-pork-garlic/s5.jpg |
+| 880 | Sichuan Sliced Pork with Garlic Sauce | 5 | Pour the garlic sauce over the pork just before eating and toss to coat. | 两瓶调料特写（CHIN-SU 是拉差香甜辣椒酱、蒜蓉辣椒酱） | 不符 | 商品调料瓶 | https://jimmyta0899.github.io/wokmaster-steps/steps/sichuan-sliced-pork-garlic/s5.jpg |
 
 ## 统计
 
