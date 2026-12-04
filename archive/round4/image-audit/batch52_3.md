@@ -17,8 +17,8 @@
 | 1032 | Stir-Fried Tri-Order (Halal) | 2 | Add 15ml of cooking wine, salt, and 10g of cornstarch to the three ingredients. Mix well and marinate for 10 minutes. | 白色砧板上木耳、黄瓜片、姜末、蒜片与淡黄色条状配料 | 不符 | 实为第3步配菜；黄瓜不在菜谱内 | https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-tri-order/s2.jpg |
 | 1032 | Stir-Fried Tri-Order (Halal) | 3 | Cut 1 green pepper into diamond-shaped pieces. Slice the garlic and mince the ginger. | 木砧板上菜刀切半只腰子，可见白色腰臊 | 不符 | 实为第1步处理腰子 | https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-tri-order/s3.jpg |
 | 1032 | Stir-Fried Tri-Order (Halal) | 4 | Prepare the sauce: Mix 15ml of light soy sauce, salt, 10g of cornstarch, and two spoonfuls of water until smooth. | 木砧板上菜刀将长条肝/肉切成条，已切数条 | 不符 | 实为第1步切肝 | https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-tri-order/s4.jpg |
-| 1032 | Stir-Fried Tri-Order (Halal) | 5 | Heat the wok until very hot, add oil, and stir-fry the ginger and garlic until fragrant. Add the three marinated ingredients and stir-fry quickly over high heat for 30 seconds. (Keep the heat high throughout; do not exceed 1 minute from adding to removing the ingredients.) | 不锈钢盆中肉料，红色勺子在盆中拌腌 | 不符 | 实为第2步腌制 | https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-tri-order/s5.jpg |
-| 1032 | Stir-Fried Tri-Order (Halal) | 6 | Add the 1 green pepper piece and stir-fry for 20 seconds. Pour in the sauce, stir-fry quickly to coat evenly, and immediately remove from heat. | 两只不锈钢盆各盛一份腌好的肉料 | 不符 | 实为第2步腌制 | https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-tri-order/s6.jpg |
+| 1032 | Stir-Fried Tri-Order (Halal) | 5 | Heat the wok until very hot, add oil, and stir-fry the ginger and garlic until fragrant. Add the three marinated ingredients and stir-fry quickly over high heat for 30 seconds. (Keep the heat high throughout; do not exceed 1 minute from adding to removing the ingredients.) | 不锈钢盆中肉料，红色勺子在盆中拌腌；底部边缘红色条幅被截断，仅见字顶，内容不可辨 | 不符 | 实为第2步腌制 | https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-tri-order/s5.jpg |
+| 1032 | Stir-Fried Tri-Order (Halal) | 6 | Add the 1 green pepper piece and stir-fry for 20 seconds. Pour in the sauce, stir-fry quickly to coat evenly, and immediately remove from heat. | 两只不锈钢盆各盛一份腌好的肉料；底部边缘红色条幅被截断，仅见字顶，内容不可辨 | 不符 | 实为第2步腌制 | https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-tri-order/s6.jpg |
 | 1033 | Stir-Fried Water Bamboo | 1 | Peel the wild bamboo shoots, trim away any tough outer layers, and cut them into rolling-cut chunks. Blanch in boiling water for 30 seconds to remove any bitterness, then drain. | image_url 为空；回构 sN.jpg HEAD 404；png/webp/jpeg 同 404 | 缺失 | — | （回构路径，非 image_url） |
 | 1033 | Stir-Fried Water Bamboo | 2 | Heat the wok, add oil, and stir-fry the minced garlic until fragrant. | image_url 为空；回构 sN.jpg HEAD 404；png/webp/jpeg 同 404 | 缺失 | — | （回构路径，非 image_url） |
 | 1033 | Stir-Fried Water Bamboo | 3 | Add the wild bamboo shoots and green pepper strips, and stir-fry over high heat for 1 and a half minutes. | image_url 为空；回构 sN.jpg HEAD 404；png/webp/jpeg 同 404 | 缺失 | — | （回构路径，非 image_url） |
@@ -46,8 +46,8 @@
 
 ## 小结
 
-- 1031 里脊丝 0/5：s1 切丝（存疑）；s2 腌肉（第1步）、s3 淀粉水碗、s4 滑油（第3步）、s5 肉丝青椒回锅（第6步）不符；s6/s7 缺图；全菜无木耳。
-- 1032 爆三样 0/6：s1 生料入盆（存疑）；s2 配菜（第3步）、s3 切腰（第1步）、s4 切肝（第1步）、s5/s6 腌制（第2步）不符；画面是另一道黄瓜配菜的家常版本。
+- 1031 里脊丝 0/7（0 符合：1 存疑、4 不符、2 缺失）：s1 切丝（存疑）；s2 腌肉（第1步）、s3 淀粉水碗、s4 滑油（第3步）、s5 肉丝青椒回锅（第6步）不符；s6/s7 缺图；全菜无木耳。
+- 1032 爆三样 0/6：s1 生料入盆（存疑）；s2 配菜（第3步）、s3 切腰（第1步）、s4 切肝（第1步）、s5/s6 腌制（第2步）不符；s5/s6 底部边缘红色字条被截断，仅见字顶不可辨；画面是另一道黄瓜配菜的家常版本。
 - 1033 水竹笋 0/4：四步全缺图。
 - 1034 空心菜梗 0/3：s1 只见青椒圈（存疑）；s2 干辣椒段、s3 青红椒碎无菜梗，均不符。
 - 1035 黄牛肉 2/5：s1 加酱油（第2步）、s3 爆香（第4步）、s4 牛肉回锅（第5步）不符；s2 撒淀粉、s5 夹起成菜符合。

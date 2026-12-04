@@ -1,21 +1,29 @@
 {
-  "batch": 50,
-  "review": "v87",
-  "note": "REVIEW v87 task0 items 7-8 applied to the audit source snapshot (batch50_recipes.json / batch50_manifest.json); production Supabase was not written, per the standing no-DB-write red line",
-  "fixes": [
-    {
-      "index": 998,
-      "slug": "stir-fried-lotus-root",
-      "step": 2,
-      "from": "",
-      "to": "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-lotus-root/s2.jpg"
-    },
-    {
-      "index": 998,
-      "slug": "stir-fried-lotus-root",
-      "step": 3,
-      "from": "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-lotus-root/s2.jpg",
-      "to": "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-lotus-root/s3.jpg"
-    }
-  ]
+    "batch":  50,
+    "review":  "v89 (carry-forward of REVIEW v87 task0 items 7-8)",
+    "note":  "The 998 s2/s3 image_url fixes were applied to the audit source snapshot (batch50_recipes.json) and to batch50_manifest.json db_url during batch 51; production Supabase was not written, per the standing no-DB-write red line. No verdict or count changed. The pre-fix snapshot bytes were not kept; the from values below are the ones documented in the batch-51 report task0 items 7-8. This file is committed now so the branch can be audited independently.",
+    "snapshot":  "batch50_recipes.json",
+    "snapshot_sha256":  "f4134c8d0cb7a1ac3ff009f0833d96d1f18dd3fa34c0672a73d9f4d5b0e5ba74",
+    "manifest":  "batch50_manifest.json",
+    "manifest_sha256":  "618ea899e501e5fec9696aaafb3ef8435c40a1854983555937a2309d666ebef2",
+    "fixes":  [
+                  {
+                      "index":  998,
+                      "slug":  "stir-fried-lotus-root",
+                      "step":  2,
+                      "action":  "fill",
+                      "from":  "",
+                      "to":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-lotus-root/s2.jpg",
+                      "evidence":  "image_url was empty; real s2.jpg HEAD 200, 97005 bytes"
+                  },
+                  {
+                      "index":  998,
+                      "slug":  "stir-fried-lotus-root",
+                      "step":  3,
+                      "action":  "correct_wrong_file",
+                      "from":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-lotus-root/s2.jpg",
+                      "to":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-lotus-root/s3.jpg",
+                      "evidence":  "was pointing at s2.jpg; real s3.jpg HEAD 200, 70936 bytes and was downloaded separately for the verdict"
+                  }
+              ]
 }

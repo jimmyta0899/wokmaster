@@ -1,0 +1,542 @@
+﻿[
+    {
+        "slug":  "stir-fried-shredded-vegetables",
+        "title":  "Stir-Fried Shredded Vegetables",
+        "recipe_steps":  [
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-shredded-vegetables/s3.jpg",
+                                 "instruction":  "Add salt and white vinegar, mix well, and serve.",
+                                 "step_number":  3
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-shredded-vegetables/s1.jpg",
+                                 "instruction":  "Julienne potatoes and carrots. Remove seeds from green peppers and julienne. Rinse potato strips with clear water to remove starch.",
+                                 "step_number":  1
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-shredded-vegetables/s2.jpg",
+                                 "instruction":  "Heat oil in a pan. First add carrot strips and stir-fry for 30 seconds. Add potato strips and stir-fry on high heat for 1 minute, then add green pepper strips.",
+                                 "step_number":  2
+                             }
+                         ]
+    },
+    {
+        "slug":  "stir-fried-shrimp-celery",
+        "title":  "Stir-Fried Shrimp with Celery and Lily Bulb",
+        "recipe_steps":  [
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-shrimp-celery/s3.jpg",
+                                 "instruction":  "Blanch: Add a few drops of oil and a little salt to boiling water. Blanch celery for 40 seconds, then remove and cool under cold water. Blanch lily bulbs for 10 seconds and remove immediately.",
+                                 "step_number":  3
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-shrimp-celery/s4.jpg",
+                                 "instruction":  "Slip-fry Shrimp: Heat a wok with 15ml oil. Add shrimp and stir-fry on high heat for 40 seconds until they turn pink and curl up. Remove and set aside.",
+                                 "step_number":  4
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-shrimp-celery/s6.jpg",
+                                 "instruction":  "Season and Serve: Return shrimp to the pan, add 2g salt and 5ml light soy sauce, toss to combine, and remove from heat immediately.",
+                                 "step_number":  6
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-shrimp-celery/s5.jpg",
+                                 "instruction":  "Combine: Leave oil in the pan, add garlic slices and stir-fry until fragrant. Add celery and lily bulbs and stir-fry on high heat for 30 seconds.",
+                                 "step_number":  5
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-shrimp-celery/s2.jpg",
+                                 "instruction":  "Prep: Remove tough strings from 200g celery and cut into diagonal segments. Separate and wash 50g lily bulbs. Slice 2 cloves of garlic.",
+                                 "step_number":  2
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-shrimp-celery/s1.jpg",
+                                 "instruction":  "Prepare 150g shrimp by removing the veins. Toss with 1g salt, 5g cornstarch, 5ml cooking wine, and a pinch of white pepper. Marinate in the refrigerator for 15 minutes.",
+                                 "step_number":  1
+                             }
+                         ]
+    },
+    {
+        "slug":  "stir-fried-smoked-tofu-celery",
+        "title":  "Stir-Fried Smoked Tofu with Celery",
+        "recipe_steps":  [
+                             {
+                                 "image_url":  "",
+                                 "instruction":  "Heat the pan with oil and sauté garlic slices until fragrant.",
+                                 "step_number":  3
+                             },
+                             {
+                                 "image_url":  "",
+                                 "instruction":  "Pan-fry the smoked tofu until slightly golden, add the celery, and stir-fry over high heat for 2 minutes. Add light soy sauce and salt, mix well, and serve.",
+                                 "step_number":  4
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-smoked-tofu-celery/s1.jpg",
+                                 "instruction":  "Cut the smoked tofu into strips",
+                                 "step_number":  1
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-smoked-tofu-celery/s2.jpg",
+                                 "instruction":  "and the celery into segments.",
+                                 "step_number":  2
+                             }
+                         ]
+    },
+    {
+        "slug":  "stir-fried-smoked-tofu-chives",
+        "title":  "Stir-Fried Smoked Tofu with Chinese Chives",
+        "recipe_steps":  [
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-smoked-tofu-chives/s3.jpg",
+                                 "instruction":  "Add salt and light soy sauce, stir-fry on high heat until evenly cooked, and serve.",
+                                 "step_number":  3
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-smoked-tofu-chives/s1.jpg",
+                                 "instruction":  "Wash chives and cut into sections, separating stems and leaves. Cut dried tofu into strips.",
+                                 "step_number":  1
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-smoked-tofu-chives/s2.jpg",
+                                 "instruction":  "Heat oil in a pan. Add dried tofu strips and stir-fry on medium heat for 1 minute until edges are slightly charred. Add chive stems and stir-fry for 20 seconds, then add chive leaves.",
+                                 "step_number":  2
+                             }
+                         ]
+    },
+    {
+        "slug":  "stir-fried-snow-peas",
+        "title":  "Stir-Fried Snow Peas",
+        "recipe_steps":  [
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-snow-peas/s2.jpg",
+                                 "instruction":  "Blanch in boiling water with a little salt for 20 seconds. Remove and rinse in cold water to keep them green.",
+                                 "step_number":  2
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-snow-peas/s1.jpg",
+                                 "instruction":  "Remove the strings from both sides of the snow peas, wash, and drain.",
+                                 "step_number":  1
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-snow-peas/s3.jpg",
+                                 "instruction":  "Heat oil in a wok and stir-fry minced garlic until fragrant. Add the snow peas; stir-fry quickly over high heat for 30 seconds, season with salt, mix well, and remove from heat.",
+                                 "step_number":  3
+                             }
+                         ]
+    },
+    {
+        "slug":  "stir-fried-soybean-sprouts",
+        "title":  "Stir-Fried Soybean Sprouts",
+        "recipe_steps":  [
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-soybean-sprouts/s1.jpg",
+                                 "instruction":  "Trim roots and wash soybean sprouts. Julienne green peppers.",
+                                 "step_number":  1
+                             },
+                             {
+                                 "image_url":  "",
+                                 "instruction":  "Heat oil in a pan and fry minced garlic until fragrant. Add soybean sprouts and stir-fry on high heat for 1 minute.",
+                                 "step_number":  3
+                             },
+                             {
+                                 "image_url":  "",
+                                 "instruction":  "Add green pepper strips, salt, and fragrant vinegar, mix well, and serve.",
+                                 "step_number":  4
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-soybean-sprouts/s2.jpg",
+                                 "instruction":  "Blanch in boiling water for 1 minute to remove bean odor, then remove and drain.",
+                                 "step_number":  2
+                             }
+                         ]
+    },
+    {
+        "slug":  "stir-fried-soybean-sprouts-with-vermicelli",
+        "title":  "Stir-Fried Soybean Sprouts With Vermicelli",
+        "recipe_steps":  [
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-soybean-sprouts-with-vermicelli/s1.jpg",
+                                 "instruction":  "Soak the glass noodles in warm water until soft, then cut into sections. Wash the soybean sprouts and mince the garlic.",
+                                 "step_number":  1
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-soybean-sprouts-with-vermicelli/s3.jpg",
+                                 "instruction":  "Garnish with green onions and serve.",
+                                 "step_number":  3
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-soybean-sprouts-with-vermicelli/s2.jpg",
+                                 "instruction":  "Heat oil and stir-fry the minced garlic until fragrant. Add the soybean sprouts and stir-fry over high heat for 2 minutes. Add the glass noodles, light soy sauce, dark soy sauce, salt, and 3 tablespoons of water. Stir-fry until the noodles absorb the sauce and become soft.",
+                                 "step_number":  2
+                             }
+                         ]
+    },
+    {
+        "slug":  "stir-fried-spinach",
+        "title":  "Stir-Fried Spinach",
+        "recipe_steps":  [
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-spinach/s1.jpg",
+                                 "instruction":  "Remove roots from spinach, wash, and cut into two sections.",
+                                 "step_number":  1
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-spinach/s2.jpg",
+                                 "instruction":  "Heat oil in a wok, stir-fry minced garlic until fragrant.",
+                                 "step_number":  3
+                             },
+                             {
+                                 "image_url":  "",
+                                 "instruction":  "Add spinach and stir-fry quickly on high heat for 20 seconds. Add salt, stir well, and remove from heat.",
+                                 "step_number":  4
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-spinach/s2.jpg",
+                                 "instruction":  "Blanch in boiling water for 10 seconds, cool in water, and drain well (to remove oxalic acid).",
+                                 "step_number":  2
+                             }
+                         ]
+    },
+    {
+        "slug":  "stir-fried-squid-rings-cilantro",
+        "title":  "Sichuan-Style Stir-Fried Squid Rings with Cilantro",
+        "recipe_steps":  [
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-squid-rings-cilantro/s3.jpg",
+                                 "instruction":  "In a small bowl, mix salt, white pepper, a splash of cooking wine, sesame oil, and 1 spoonful of water to create a sauce.",
+                                 "step_number":  3
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-squid-rings-cilantro/s4.jpg",
+                                 "instruction":  "Heat oil in a wok. When the oil reaches 70% heat, add scallions, ginger, and garlic and stir-fry until fragrant. Add the blanched squid rolls (300g) and stir-fry quickly over high heat. Add 100g of cilantro pieces, pour in the prepared sauce, stir-fry quickly to combine, and serve.",
+                                 "step_number":  4
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-squid-rings-cilantro/s2.jpg",
+                                 "instruction":  "Bring a pot of water to a boil. Add 1 spoonful of cooking wine. Quickly blanch 300g of squid strips until they curl into a wheat-ear shape, then immediately remove and transfer to cold water. Drain well and set aside.",
+                                 "step_number":  2
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-squid-rings-cilantro/s1.jpg",
+                                 "instruction":  "Remove the innards and cartilage from 300g of fresh squid, peel off the outer black membrane, and rinse. Score the inner side in a cross-hatch pattern, cutting to four-fifths of the thickness without cutting through, then cut into strips about 4cm wide. Wash 100g of cilantro and cut into 3cm pieces. Slice scallions into shreds, garlic into slices, and ginger into shreds.",
+                                 "step_number":  1
+                             }
+                         ]
+    },
+    {
+        "slug":  "stir-fried-sweet-potato-greens",
+        "title":  "Stir-Fried Sweet Potato Greens",
+        "recipe_steps":  [
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-sweet-potato-greens/s2.jpg",
+                                 "instruction":  "Heat oil in a wok and stir-fry minced garlic until fragrant.",
+                                 "step_number":  2
+                             },
+                             {
+                                 "image_url":  null,
+                                 "instruction":  "Season with salt, mix well, and remove from heat.",
+                                 "step_number":  4
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-sweet-potato-greens/s1.jpg",
+                                 "instruction":  "Pick the tender leaves and stems from the sweet potato greens, discard the tough stems, wash, and drain.",
+                                 "step_number":  1
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-sweet-potato-greens/s3.jpg",
+                                 "instruction":  "Add the tender stems first and stir-fry for 20 seconds, then add the leaves and stir-fry for 30 seconds until wilted.",
+                                 "step_number":  3
+                             }
+                         ]
+    },
+    {
+        "slug":  "stir-fried-tenderloin-shreds",
+        "title":  "Stir-Fried Tenderloin Shreds",
+        "recipe_steps":  [
+                             {
+                                 "image_url":  null,
+                                 "instruction":  "Return the meat strips to the pan and add salt.",
+                                 "step_number":  6
+                             },
+                             {
+                                 "image_url":  null,
+                                 "instruction":  "Stir-fry over high heat for 20 seconds, then serve.",
+                                 "step_number":  7
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-tenderloin-shreds/s5.jpg",
+                                 "instruction":  "Add the 20g wood ear mushroom strips and 1 green pepper strip. Stir-fry for 1 minute.",
+                                 "step_number":  5
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-tenderloin-shreds/s4.jpg",
+                                 "instruction":  "Add ginger and garlic to the pan and stir-fry until fragrant.",
+                                 "step_number":  4
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-tenderloin-shreds/s3.jpg",
+                                 "instruction":  "Heat the pan until smoking, add oil, and stir-fry the meat strips quickly with chopsticks to separate them. Cook for 40 seconds until white, then remove.",
+                                 "step_number":  3
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-tenderloin-shreds/s2.jpg",
+                                 "instruction":  "Soak 20g wood ear mushrooms and cut into strips. Cut 1 green pepper into strips.",
+                                 "step_number":  2
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-tenderloin-shreds/s1.jpg",
+                                 "instruction":  "Cut the pork tenderloin against the grain into thin strips. Add 1 egg white, 10g cornstarch, salt, and 15ml cooking wine. Mix well and marinate for 15 minutes.",
+                                 "step_number":  1
+                             }
+                         ]
+    },
+    {
+        "slug":  "stir-fried-tri-order",
+        "title":  "Stir-Fried Tri-Order (Halal)",
+        "recipe_steps":  [
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-tri-order/s6.jpg",
+                                 "instruction":  "Add the 1 green pepper piece and stir-fry for 20 seconds. Pour in the sauce, stir-fry quickly to coat evenly, and immediately remove from heat.",
+                                 "step_number":  6
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-tri-order/s3.jpg",
+                                 "instruction":  "Cut 1 green pepper into diamond-shaped pieces. Slice the garlic and mince the ginger.",
+                                 "step_number":  3
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-tri-order/s4.jpg",
+                                 "instruction":  "Prepare the sauce: Mix 15ml of light soy sauce, salt, 10g of cornstarch, and two spoonfuls of water until smooth.",
+                                 "step_number":  4
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-tri-order/s1.jpg",
+                                 "instruction":  "Cut 100g of lamb kidneys in half and remove the white kidney fat. Slice 100g of lamb liver and 100g of lamb heart into thin slices.",
+                                 "step_number":  1
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-tri-order/s2.jpg",
+                                 "instruction":  "Add 15ml of cooking wine, salt, and 10g of cornstarch to the three ingredients. Mix well and marinate for 10 minutes.",
+                                 "step_number":  2
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-tri-order/s5.jpg",
+                                 "instruction":  "Heat the wok until very hot, add oil, and stir-fry the ginger and garlic until fragrant. Add the three marinated ingredients and stir-fry quickly over high heat for 30 seconds. (Keep the heat high throughout; do not exceed 1 minute from adding to removing the ingredients.)",
+                                 "step_number":  5
+                             }
+                         ]
+    },
+    {
+        "slug":  "stir-fried-water-bamboo",
+        "title":  "Stir-Fried Water Bamboo",
+        "recipe_steps":  [
+                             {
+                                 "image_url":  null,
+                                 "instruction":  "Heat the wok, add oil, and stir-fry the minced garlic until fragrant.",
+                                 "step_number":  2
+                             },
+                             {
+                                 "image_url":  null,
+                                 "instruction":  "Add the wild bamboo shoots and green pepper strips, and stir-fry over high heat for 1 and a half minutes.",
+                                 "step_number":  3
+                             },
+                             {
+                                 "image_url":  null,
+                                 "instruction":  "Add salt, stir to combine, and remove from heat to serve.",
+                                 "step_number":  4
+                             },
+                             {
+                                 "image_url":  null,
+                                 "instruction":  "Peel the wild bamboo shoots, trim away any tough outer layers, and cut them into rolling-cut chunks. Blanch in boiling water for 30 seconds to remove any bitterness, then drain.",
+                                 "step_number":  1
+                             }
+                         ]
+    },
+    {
+        "slug":  "stir-fried-water-spinach-stems",
+        "title":  "Stir-Fried Water Spinach Stems with Chili",
+        "recipe_steps":  [
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-water-spinach-stems/s3.jpg",
+                                 "instruction":  "Heat oil in a pan until 70% hot. Add garlic slices and fermented black beans to fragrant. Add the water spinach stems and pepper strips, then stir-fry quickly over high heat. Drizzle in a little light soy sauce. Adjust salt if needed. Stir-fry for about 1 minute until the stems are cooked through but still crisp, then serve.",
+                                 "step_number":  3
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-water-spinach-stems/s1.jpg",
+                                 "instruction":  "Wash 300g water spinach stems, removing tough stems and leaves (save leaves for other uses). Flatten the thicker stems with the flat side of a knife, then cut into 3cm segments. Seed and slice green and red peppers into strips. Slice 3 cloves of garlic. Briefly soak fermented black beans in water.",
+                                 "step_number":  1
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-water-spinach-stems/s2.jpg",
+                                 "instruction":  "Sprinkle a little salt over the 300g water spinach stems, mix by hand, and marinate for 5 minutes to draw out moisture. Squeeze dry before cooking for extra crispness.",
+                                 "step_number":  2
+                             }
+                         ]
+    },
+    {
+        "slug":  "stir-fried-yellow-beef",
+        "title":  "Stir-Fried Yellow Beef",
+        "recipe_steps":  [
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-yellow-beef/s3.jpg",
+                                 "instruction":  "Prepare: Slice 100g chili peppers diagonally into rings, slice 8 small red chilies into rings, slice 5 cloves of garlic, shred 15g ginger, and chop 10g perilla leaves.",
+                                 "step_number":  3
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-yellow-beef/s1.jpg",
+                                 "instruction":  "Slice 300g beef against the grain into thin slices.",
+                                 "step_number":  1
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-yellow-beef/s5.jpg",
+                                 "instruction":  "Return the beef to the wok, add 3ml dark soy sauce and 2g salt. Toss rapidly over high heat with chopped perilla leaves for 15 seconds, then serve.",
+                                 "step_number":  5
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-yellow-beef/s2.jpg",
+                                 "instruction":  "Add 10ml cooking wine, 10ml light soy sauce, 5g starch, and a little oil to the beef slices. Mix well and marinate for 15 minutes.",
+                                 "step_number":  2
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-yellow-beef/s4.jpg",
+                                 "instruction":  "Stir-fry: Heat the wok until smoking, add 30ml oil, and stir-fry the beef slices over high heat for 30 seconds until they change color. Remove immediately. In the same pan with remaining oil, stir-fry ginger and garlic until fragrant. Add the chili peppers and small red chilies, stir-fry on high heat for 1 minute until blistered (tiger-skin effect).",
+                                 "step_number":  4
+                             }
+                         ]
+    },
+    {
+        "slug":  "stir-fried-zucchini",
+        "title":  "Stir-Fried Zucchini",
+        "recipe_steps":  [
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-zucchini/s4.jpg",
+                                 "instruction":  "Add salt, mix well, and serve.",
+                                 "step_number":  4
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-zucchini/s2.jpg",
+                                 "instruction":  "Heat oil in a pan and fry minced garlic until fragrant.",
+                                 "step_number":  2
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-zucchini/s3.jpg",
+                                 "instruction":  "Add zucchini slices and stir-fry on high heat for 1 minute.",
+                                 "step_number":  3
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-zucchini/s1.jpg",
+                                 "instruction":  "Scoop out seeds from zucchini and slice thinly. Sprinkle with 1g salt and marinate for 5 minutes, then squeeze out excess water.",
+                                 "step_number":  1
+                             }
+                         ]
+    },
+    {
+        "slug":  "stir-fried-zucchini-eggs",
+        "title":  "Stir-Fried Zucchini and Eggs",
+        "recipe_steps":  [
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-zucchini-eggs/s3.jpg",
+                                 "instruction":  "Add the zucchini to the pan and stir-fry over high heat for 1 minute.",
+                                 "step_number":  3
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-zucchini-eggs/s1.jpg",
+                                 "instruction":  "Slice the zucchini thinly, sprinkle with salt, and let sit for 5 minutes to draw out moisture; squeeze out the excess water. Beat the eggs.",
+                                 "step_number":  1
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-zucchini-eggs/s2.jpg",
+                                 "instruction":  "Heat oil in a pan and stir-fry the beaten eggs until set, then remove from the pan.",
+                                 "step_number":  2
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-zucchini-eggs/s4.jpg",
+                                 "instruction":  "Return the eggs to the pan, add salt, stir-fry until well combined, and serve.",
+                                 "step_number":  4
+                             }
+                         ]
+    },
+    {
+        "slug":  "suancai-ramen",
+        "title":  "Suan Cai Ramen (Pickled Cabbage)",
+        "recipe_steps":  [
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/suancai-ramen/s1.jpg",
+                                 "instruction":  "Rinse and squeeze pickled greens; shred.",
+                                 "step_number":  1
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/suancai-ramen/s2.jpg",
+                                 "instruction":  "Stir-fry greens (and pork) with ginger.",
+                                 "step_number":  2
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/suancai-ramen/s4.jpg",
+                                 "instruction":  "Cook noodles separately, combine and season with white pepper.",
+                                 "step_number":  4
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/suancai-ramen/s3.jpg",
+                                 "instruction":  "Add broth and simmer 5 minutes.",
+                                 "step_number":  3
+                             }
+                         ]
+    },
+    {
+        "slug":  "suzhou-boat-braised-duck",
+        "title":  "Suzhou Boat-Braised Duck in Dark Sauce",
+        "recipe_steps":  [
+                             {
+                                 "image_url":  null,
+                                 "instruction":  "Clean the duck and blanch it. Cut the pork belly into large chunks and blanch separately.",
+                                 "step_number":  1
+                             },
+                             {
+                                 "image_url":  null,
+                                 "instruction":  "Place a bamboo steamer rack at the bottom of a clay pot to prevent sticking. Add the duck and pork belly. Add 80ml light soy sauce, 30g rock sugar, 50ml cooking wine, ginger, green onions, star anise, and cinnamon.",
+                                 "step_number":  2
+                             },
+                             {
+                                 "image_url":  null,
+                                 "instruction":  "Add water until the pot is about 80% full. Bring to a boil over high heat and skim off the scum.",
+                                 "step_number":  3
+                             },
+                             {
+                                 "image_url":  null,
+                                 "instruction":  "Simmer until the duck skin is tender and a chopstick can easily pierce through. Remove and plate, then reduce the remaining broth until thick and pour over the meat.",
+                                 "step_number":  5
+                             },
+                             {
+                                 "image_url":  null,
+                                 "instruction":  "Reduce heat to the lowest setting and simmer for 120 minutes. Baste the duck with the broth a few times during the process.",
+                                 "step_number":  4
+                             }
+                         ]
+    },
+    {
+        "slug":  "suzhou-braised-pork-belly-noodles",
+        "title":  "Suzhou-Style Braised Pork Belly Noodles",
+        "recipe_steps":  [
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/suzhou-braised-pork-belly-noodles/s3.jpg",
+                                 "instruction":  "Add enough water to cover the meat. Bring to a boil over high heat, then reduce to low heat and simmer for 150 minutes. (Note: The braised meat must be chilled until firm before slicing; slicing it hot will cause it to fall apart. Remove the braised meat to cool, then refrigerate for 2 hours until hard. The noodle soup should be seasoned with the braising liquid for an authentic Suzhou flavor. Slice the chilled braised meat into thick pieces—this is key to Suzhou-style braised pork. In a separate pot, boil 300ml of pork bone broth and add some of the braising liquid to season the noodle soup.)",
+                                 "step_number":  3
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/suzhou-braised-pork-belly-noodles/s1.jpg",
+                                 "instruction":  "Place the whole piece of pork belly in a pot of cold water. Add ginger slices and 10ml of cooking wine to blanch, then remove and rinse clean.",
+                                 "step_number":  1
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/suzhou-braised-pork-belly-noodles/s2.jpg",
+                                 "instruction":  "Place the pork belly in a clay pot. Add 15ml light soy sauce, 5ml dark soy sauce, 10ml cooking wine, rock sugar, star anise, ginger, and scallions.",
+                                 "step_number":  2
+                             },
+                             {
+                                 "image_url":  "https://jimmyta0899.github.io/wokmaster-steps/steps/suzhou-braised-pork-belly-noodles/s4.jpg",
+                                 "instruction":  "Cook 200g of noodles, drain, and place in a bowl. Pour the seasoned soup over them, top with slices of braised pork and 30g of blanched green vegetables.",
+                                 "step_number":  4
+                             }
+                         ]
+    }
+]

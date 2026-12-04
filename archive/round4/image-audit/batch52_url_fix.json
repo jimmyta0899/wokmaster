@@ -1,0 +1,119 @@
+﻿{
+    "batch":  52,
+    "review":  "v89",
+    "note":  "REVIEW v89 task1 applied to the audit source snapshot (batch52_recipes.json) and to batch52_manifest.json db_url; production Supabase was not written, per the standing no-DB-write red line. No verdict or count changed. REVIEW lists 8 fills; row-by-row the empty-but-200 rows are 9 because all six 1032 steps are empty.",
+    "snapshot":  "batch52_recipes.json",
+    "snapshot_sha256":  "3e4e526a5e7cfab164ff6b3262c614174158f159ec0f1a0555894a6953b88f63",
+    "manifest":  "batch52_manifest.json",
+    "manifest_sha256":  "88072e6b71fee93a2f96b4b6bed093912b34c83c331371591ee70d02ec0f29c0",
+    "fixes":  [
+                  {
+                      "index":  1023,
+                      "slug":  "stir-fried-smoked-tofu-celery",
+                      "step":  2,
+                      "action":  "fill",
+                      "from":  "",
+                      "to":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-smoked-tofu-celery/s2.jpg",
+                      "evidence":  "image_url empty; real s2.jpg HEAD 200, 19509 bytes"
+                  },
+                  {
+                      "index":  1026,
+                      "slug":  "stir-fried-soybean-sprouts",
+                      "step":  2,
+                      "action":  "fill",
+                      "from":  "",
+                      "to":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-soybean-sprouts/s2.jpg",
+                      "evidence":  "image_url empty; real s2.jpg HEAD 200, 98211 bytes"
+                  },
+                  {
+                      "index":  1028,
+                      "slug":  "stir-fried-spinach",
+                      "step":  2,
+                      "action":  "fill",
+                      "from":  "",
+                      "to":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-spinach/s2.jpg",
+                      "evidence":  "image_url empty; real s2.jpg HEAD 200, 63002 bytes"
+                  },
+                  {
+                      "index":  1032,
+                      "slug":  "stir-fried-tri-order",
+                      "step":  1,
+                      "action":  "fill",
+                      "from":  "",
+                      "to":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-tri-order/s1.jpg",
+                      "evidence":  "image_url empty; real s1.jpg HEAD 200, 6994 bytes"
+                  },
+                  {
+                      "index":  1032,
+                      "slug":  "stir-fried-tri-order",
+                      "step":  2,
+                      "action":  "fill",
+                      "from":  "",
+                      "to":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-tri-order/s2.jpg",
+                      "evidence":  "image_url empty; real s2.jpg HEAD 200, 7167 bytes"
+                  },
+                  {
+                      "index":  1032,
+                      "slug":  "stir-fried-tri-order",
+                      "step":  3,
+                      "action":  "fill",
+                      "from":  "",
+                      "to":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-tri-order/s3.jpg",
+                      "evidence":  "image_url empty; real s3.jpg HEAD 200, 10759 bytes"
+                  },
+                  {
+                      "index":  1032,
+                      "slug":  "stir-fried-tri-order",
+                      "step":  4,
+                      "action":  "fill",
+                      "from":  "",
+                      "to":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-tri-order/s4.jpg",
+                      "evidence":  "image_url empty; real s4.jpg HEAD 200, 10036 bytes"
+                  },
+                  {
+                      "index":  1032,
+                      "slug":  "stir-fried-tri-order",
+                      "step":  5,
+                      "action":  "fill",
+                      "from":  "",
+                      "to":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-tri-order/s5.jpg",
+                      "evidence":  "image_url empty; real s5.jpg HEAD 200, 8285 bytes"
+                  },
+                  {
+                      "index":  1032,
+                      "slug":  "stir-fried-tri-order",
+                      "step":  6,
+                      "action":  "fill",
+                      "from":  "",
+                      "to":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-tri-order/s6.jpg",
+                      "evidence":  "image_url empty; real s6.jpg HEAD 200, 7103 bytes"
+                  },
+                  {
+                      "index":  1023,
+                      "slug":  "stir-fried-smoked-tofu-celery",
+                      "step":  3,
+                      "action":  "set_empty",
+                      "from":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-smoked-tofu-celery/s2.jpg",
+                      "to":  "",
+                      "evidence":  "real s3.jpg HEAD 404 (jpg/png/webp/jpeg); the s2.jpg that was being served (19509 bytes) is not this step\u0027s action; do not substitute s2"
+                  },
+                  {
+                      "index":  1026,
+                      "slug":  "stir-fried-soybean-sprouts",
+                      "step":  3,
+                      "action":  "set_empty",
+                      "from":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-soybean-sprouts/s2.jpg",
+                      "to":  "",
+                      "evidence":  "real s3.jpg HEAD 404 (jpg/png/webp/jpeg); the s2.jpg that was being served (98211 bytes) is not this step\u0027s action; do not substitute s2"
+                  },
+                  {
+                      "index":  1028,
+                      "slug":  "stir-fried-spinach",
+                      "step":  3,
+                      "action":  "keep_reuse",
+                      "from":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-spinach/s2.jpg",
+                      "to":  "https://jimmyta0899.github.io/wokmaster-steps/steps/stir-fried-spinach/s2.jpg",
+                      "evidence":  "real s3.jpg HEAD 404; the s2.jpg image is exactly this step (minced garlic frying in oil), so the URL is kept as a reuse; verdict stays compliant; duplication recorded in the report"
+                  }
+              ]
+}
