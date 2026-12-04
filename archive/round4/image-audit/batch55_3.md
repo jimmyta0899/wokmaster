@@ -16,7 +16,7 @@
 | 1092 | Vinegar and Pepper Fish Soup | 1 | Scale and clean the sea bass. Make three slashes on each side, then pat dry with kitchen paper. | 近景生鱼身，鱼皮上有三道人字刀口 | 符合 | — | https://jimmyta0899.github.io/wokmaster-steps/steps/vinegar-pepper-fish-soup/s1.jpg |
 | 1092 | Vinegar and Pepper Fish Soup | 2 | Heat the pan with 20ml cooking oil. Fry the fish over medium heat for 3 minutes until one side is set, then flip and fry for another 2 minutes. | 不锈钢盆内切好的生鱼块，带皮 | 不符 | 1 | https://jimmyta0899.github.io/wokmaster-steps/steps/vinegar-pepper-fish-soup/s2.jpg |
 | 1092 | Vinegar and Pepper Fish Soup | 3 | Pour in 1200ml boiling water, add ginger slices and 20ml cooking wine. Bring to a boil over high heat and cook for 10 minutes until the soup turns milky white. | 炒锅内鱼块与姜片煎制 | 不符 | 2 | https://jimmyta0899.github.io/wokmaster-steps/steps/vinegar-pepper-fish-soup/s3.jpg |
-| 1092 | Vinegar and Pepper Fish Soup | 4 | Add 3g salt and sprinkle 5g white pepper. | 炒锅内奶白色鱼汤，放有金针菇与绿色菜叶 | 符合 | — | https://jimmyta0899.github.io/wokmaster-steps/steps/vinegar-pepper-fish-soup/s4.jpg |
+| 1092 | Vinegar and Pepper Fish Soup | 4 | Add 3g salt and sprinkle 5g white pepper. | 炒锅内奶白色鱼汤，放有金针菇与绿色菜叶，未见撒盐与白胡椒 | 存疑 | — | https://jimmyta0899.github.io/wokmaster-steps/steps/vinegar-pepper-fish-soup/s4.jpg |
 | 1092 | Vinegar and Pepper Fish Soup | 5 | Turn off the heat and pour in 40ml vinegar. | 炒锅内奶白鱼汤与鱼块 | 存疑 | — | https://jimmyta0899.github.io/wokmaster-steps/steps/vinegar-pepper-fish-soup/s5.jpg |
 | 1092 | Vinegar and Pepper Fish Soup | 6 | Sprinkle with chopped scallions and minced cilantro, then drizzle with 5ml sesame oil. | 白盘内鱼肉块，铺满葱花、香菜段与红辣椒 | 符合 | — | https://jimmyta0899.github.io/wokmaster-steps/steps/vinegar-pepper-fish-soup/s6.jpg |
 | 1093 | Walnut Milk | 1 | Wash 50g of rice thoroughly and soak for 2 hours. | 盘内核桃仁、花生米、糯米分区摆放；叠字「亲手砸的核桃」「妈妈给的糯米」 | 存疑 | — | https://jimmyta0899.github.io/wokmaster-steps/steps/walnut-milk/s1.jpg |
@@ -38,11 +38,11 @@
 ## 统计
 
 - 总步数：28；实际看图 25 张，未看 0 张；缺图 3 步。
-- 符合：5（17.9%）
+- 符合：4（14.3%）
 - 不符：16（57.1%）
-- 存疑：4（14.3%）
+- 存疑：5（17.9%）
 - 缺失：3（10.7%）
-- 合计：5 + 16 + 4 + 3 = 28；四项未舍入精确合计 100.0%。
+- 合计：4 + 16 + 5 + 3 = 28；四项未舍入精确合计 100.0%。
 - 不符率：16/28 = 57.1%（分母为总步）；有图 25 张中不符 16 张 = 64.0%。
 - md5：25 个实际文件，唯一 25 个；批内重复见总报告。
 
