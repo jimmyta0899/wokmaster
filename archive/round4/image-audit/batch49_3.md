@@ -22,7 +22,7 @@
 | 974 | Sticky Rice Lotus Root in Honey Syrup | 2 | Stuff the soaked 150g glutinous rice into the lotus root holes, pushing it down firmly with chopsticks as you go until full, ensuring no gaps remain. Replace the cut lotus root piece as a lid and secure it with toothpicks to prevent the rice from leaking. | 莲藕孔中塞满糯米，砧板上另有藕段；水印「香哈 xiangha.cn」 | 存疑 | 只见灌糯米，未见盖藕盖/牙签固定 | https://jimmyta0899.github.io/wokmaster-steps/steps/sticky-rice-lotus-root-in-honey-syrup/s2.jpg |
 | 974 | Sticky Rice Lotus Root in Honey Syrup | 3 | Place the lotus root in a pressure cooker. Add 80g brown sugar, 40g rock sugar, red dates, and 5g dried osmanthus flowers. Add enough water to submerge the lotus root. | 砧板上两段莲藕，切口用牙签固定，表面有水珠；水印「香哈 xiangha.cn」 | 不符 | 实为第2步牙签固定藕盖，非高压锅加糖水 | https://jimmyta0899.github.io/wokmaster-steps/steps/sticky-rice-lotus-root-in-honey-syrup/s3.jpg |
 | 974 | Sticky Rice Lotus Root in Honey Syrup | 4 | Once the pressure cooker reaches high heat/pressure, reduce to low heat and pressure cook for 60 minutes. Turn off heat and let it sit for 30 minutes. | 锅中两段莲藕在深色糖水中翻滚；水印「香哈 xiangha.cn」 | 符合 | — | https://jimmyta0899.github.io/wokmaster-steps/steps/sticky-rice-lotus-root-in-honey-syrup/s4.jpg |
-| 974 | Sticky Rice Lotus Root in Honey Syrup | 5 | Remove the lotus root and let it cool. Remove the toothpicks and slice into pieces about 0.8cm thick for plating. | 盘中两段煮熟的莲藕，牙签仍在，其中一段切开露出糯米；水印「香哈 xiangha.cn」 | 符合 | — | https://jimmyta0899.github.io/wokmaster-steps/steps/sticky-rice-lotus-root-in-honey-syrup/s5.jpg |
+| 974 | Sticky Rice Lotus Root in Honey Syrup | 5 | Remove the lotus root and let it cool. Remove the toothpicks and slice into pieces about 0.8cm thick for plating. | 盘中两段煮熟的莲藕，右侧一段牙签仍插着，仅一段切开露出糯米；水印「香哈 xiangha.cn」 | 存疑 | 牙签仍在、只切开一段，未见去签与全部切片 | https://jimmyta0899.github.io/wokmaster-steps/steps/sticky-rice-lotus-root-in-honey-syrup/s5.jpg |
 | 974 | Sticky Rice Lotus Root in Honey Syrup | 6 | Take an appropriate amount of the cooking liquid from the lotus root. Simmer over low heat until thickened. Stir in 20ml honey. Drizzle over the lotus root slices and garnish with 5g dried osmanthus flowers. | 手拿一片切开的糯米藕，露出孔中糯米，下方菜刀；水印「香哈 xiangha.cn」 | 不符 | 实为第5步切片，非熬糖汁淋蜜撒桂花 | https://jimmyta0899.github.io/wokmaster-steps/steps/sticky-rice-lotus-root-in-honey-syrup/s6.jpg |
 | 975 | Stinky Tofu | 1 | Pat the stinky tofu dry with paper towels (wet tofu will cause oil to splatter). | 塑料袋中一块白色臭豆腐，表面粗糙 | 存疑 | 只见臭豆腐块，未见厨房纸吸水 | https://jimmyta0899.github.io/wokmaster-steps/steps/stinky-tofu/s1.jpg |
 | 975 | Stinky Tofu | 2 | Mince the garlic and slice 5 millet peppers into rings. Mix with 1 spoonful of light soy sauce, vinegar, 1 spoonful of chili oil, and a little cold boiled water to make a dipping sauce. | 白盘中切成小块的臭豆腐 | 不符 | 臭豆腐切块，非调蘸汁 | https://jimmyta0899.github.io/wokmaster-steps/steps/stinky-tofu/s2.jpg |
@@ -34,17 +34,17 @@
 ## 统计
 
 - 总步数：24；实际看图 21 张，未看 0 张；缺图 3 步。
-- 符合：3（12.5%）
+- 符合：2（8.3%）
 - 不符：11（45.8%）
-- 存疑：7（29.2%）
+- 存疑：8（33.3%）
 - 缺失：3（12.5%）
-- 合计：3 + 11 + 7 + 3 = 24；四项未舍入精确合计 100.0%。
+- 合计：2 + 11 + 8 + 3 = 24；四项未舍入精确合计 100.0%。
 - 不符率：11/24 = 45.8%（分母为总步）；有图 21 张中不符 11 张 = 52.4%。
 - md5：21 个实际文件，唯一 21 个，重复组 0。
 - 缺图：971 s1、971 s2、971 s3。
 - 971：整菜缺图 3 步。
 - 972：三步分别为鹰嘴豆、杂粮浸泡、绿豆红小豆汤，均非米饭，整菜 0/3。
 - 973：s1 只见净鱼、s6 只见成品葱花红椒豉油（未见泼油），判存疑；s2 改刀、s3 腌鱼、s4/s5 生鱼摆盘，均不符。
-- 974：s4 糖水煮藕、s5 熟藕切片符合；s1/s2 只见莲藕处理、s3 牙签固定、s6 切片，均未对上本步。
+- 974：s4 糖水煮藕符合；s5 牙签仍插着、仅一段切开，按 963 s4 同一标准改判存疑；s1/s2 只见莲藕处理、s3 牙签固定、s6 切片，均未对上本步。
 - 975：s5 炸好臭豆腐符合；s4 过暗、s6 失焦判存疑；s1 只见豆腐块、s2 切块、s3 油炸判不符/存疑。
 - 近重复组：973 s4–s5（同一盘生鱼摆盘两取景）；974 s4–s5、s5–s6 与 975 s2–s3 为连续动作，不计组。

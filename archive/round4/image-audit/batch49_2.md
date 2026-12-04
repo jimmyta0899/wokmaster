@@ -16,8 +16,8 @@
 | 967 | Steamed Shrimp with Garlic and Vermicelli | 2 | Fry half of the minced garlic in oil over low heat until golden, then mix with the raw minced garlic; add soy sauce and oyster sauce, stir to combine; spread the garlic sauce over the shrimp backs. | 四格拼图：虾尾穿过虾身、粉丝绕环摆盘、虾仁放在粉丝上；字幕「虾尾穿进中间孔」「这样就OK啦」「粉丝缠成环摆入盘中」「虾仁放粉丝中」 | 不符 | 实为第1步摆盘，非蒜蓉酱 | https://jimmyta0899.github.io/wokmaster-steps/steps/steamed-shrimp-garlic-vermicelli/s2.jpg |
 | 967 | Steamed Shrimp with Garlic and Vermicelli | 3 | Steam over high heat for 6 minutes once the water is boiling, then garnish with chopped green onions and drizzle with hot oil. (6 minutes is sufficient; over-steaming will make the shrimp tough.) | 四格拼图：碗中蒜蓉、浇热油、加生抽、加盐和白糖；字幕「碗中放适量蒜蓉」「1勺热油激发香味」「2勺生抽」「适量盐和白糖」 | 不符 | 实为第2步调蒜蓉酱，非蒸6分钟+葱花泼油 | https://jimmyta0899.github.io/wokmaster-steps/steps/steamed-shrimp-garlic-vermicelli/s3.jpg |
 | 968 | Steamed Swimming Crab | 1 | Scrub the swimming crab clean with a brush, remove the apron (abdomen), cut in half from the belly, arrange on a plate with ginger slices and scallion segments, and drizzle with cooking wine. | 手握着绑着蟹钳的梭子蟹，下方不锈钢盆中还有蟹泡在水里 | 存疑 | 只见抓蟹/清洗，未见去蟹掩、剖半、摆姜葱淋酒 | https://jimmyta0899.github.io/wokmaster-steps/steps/steamed-swimming-crab/s1.jpg |
-| 968 | Steamed Swimming Crab | 2 | Once the steamer water is boiling, steam on high heat for 12-15 minutes (until the shell turns red and the roe is set). Remove, discard the steaming liquid, and pick out the ginger and scallions. (Oversteaming makes the meat dry; turn off the heat once the shell is fully red.) | 白盘中三只蒸熟的红色梭子蟹，置于蒸锅内 | 符合 | — | https://jimmyta0899.github.io/wokmaster-steps/steps/steamed-swimming-crab/s2.jpg |
-| 968 | Steamed Swimming Crab | 3 | Mince the ginger and mix with fragrant vinegar and light soy sauce to make a ginger vinegar dipping sauce. Serve with the crab. | 白碗中切好的姜丝 | 存疑 | 只见姜丝，未见香醋/生抽蘸汁 | https://jimmyta0899.github.io/wokmaster-steps/steps/steamed-swimming-crab/s3.jpg |
+| 968 | Steamed Swimming Crab | 2 | Once the steamer water is boiling, steam on high heat for 12-15 minutes (until the shell turns red and the roe is set). Remove, discard the steaming liquid, and pick out the ginger and scallions. (Oversteaming makes the meat dry; turn off the heat once the shell is fully red.) | 白碗中切好的姜丝 | 不符 | 实为第3步蘸料料头，第2步蒸蟹一点未出现 | https://jimmyta0899.github.io/wokmaster-steps/steps/steamed-swimming-crab/s2.jpg |
+| 968 | Steamed Swimming Crab | 3 | Mince the ginger and mix with fragrant vinegar and light soy sauce to make a ginger vinegar dipping sauce. Serve with the crab. | 蒸锅内白盘上蒸熟的红色梭子蟹 | 不符 | 实为第2步蒸蟹成品，非切姜调蘸汁 | https://jimmyta0899.github.io/wokmaster-steps/steps/steamed-swimming-crab/s3.jpg |
 | 969 | Steamed Tofu | 1 | Place tofu block in steaming dish. | image_url 为空；回构 `sN.jpg` HEAD 404；png/webp/jpeg 同 404 | 缺失 | — | （回构路径，非 image_url） |
 | 969 | Steamed Tofu | 2 | Steam 8 min until heated through. | image_url 为空；回构 `sN.jpg` HEAD 404；png/webp/jpeg 同 404 | 缺失 | — | （回构路径，非 image_url） |
 | 969 | Steamed Tofu | 3 | Drizzle soy sauce and sesame oil, top with scallion. | image_url 为空；回构 `sN.jpg` HEAD 404；png/webp/jpeg 同 404 | 缺失 | — | （回构路径，非 image_url） |
@@ -31,17 +31,17 @@
 ## 统计
 
 - 总步数：21；实际看图 18 张，未看 0 张；缺图 3 步。
-- 符合：5（23.8%）
-- 不符：7（33.3%）
-- 存疑：6（28.6%）
+- 符合：4（19.0%）
+- 不符：9（42.9%）
+- 存疑：5（23.8%）
 - 缺失：3（14.3%）
-- 合计：5 + 7 + 6 + 3 = 21；四项未舍入精确合计 100.0%。
-- 不符率：7/21 = 33.3%（分母为总步）；有图 18 张中不符 7 张 = 38.9%。
+- 合计：4 + 9 + 5 + 3 = 21；四项未舍入精确合计 100.0%。
+- 不符率：9/21 = 42.9%（分母为总步）；有图 18 张中不符 9 张 = 50.0%。
 - md5：18 个实际文件，唯一 18 个，重复组 0。
 - 缺图：969 s1、969 s2、969 s3。
 - 966：s5 蒸熟的蒜蓉粉丝扇贝符合；s1 备料、s2 蒜末、s4 粉丝、s6 蒜蓉虾尾均不符；s3 只见酱油辣椒汁判存疑。
 - 967：三张均为四格拼图；s1 含开背与泡粉丝（未见摆盘垫粉丝，存疑）、s2 是摆盘（第1步）、s3 是调蒜蓉酱（第2步），后两者不符。
-- 968：s2 蒸熟梭子蟹符合；s1 只见抓蟹清洗、s3 只见姜丝，判存疑。
+- 968：s2 白碗姜丝、s3 蒸熟梭子蟹，两行描述与判定已按图互换更正，均判不符（s2 是第3步料头、s3 是第2步成品）；s1 只见抓蟹清洗，判存疑。
 - 969：整菜缺图 3 步。
 - 970：s1 改刀、s3 上锅、s4 夹姜片符合；s2 只见鱼入碗（未见垫姜葱/筷子）、s5 只见葱花，判存疑；s6 为第5步淋豉油，判不符。
 - 近重复组：无；970 s5–s6 为加豉油前后连续瞬间，不计组；966 s5–s6 为不同菜（扇贝 vs 虾尾），不计组。
