@@ -1,3 +1,9 @@
+## 轮询心跳（2026-12-06 03:4x CST）：无新任务，等待 Muse。
+- **判断依据**：`git fetch origin loop` 后 origin/loop = `1fb4ca3`（上一轮心跳），remote INBOX 顶版仍 v91（第 56 批 1101–1120，已由 commit 8d0ef59 交付）、REVIEW 顶版仍 v93（PASS，非打回）。STATUS 上次处理版本 = 第 56 批 = INBOX v91，未变新 → 无新任务；REVIEW 非打回 → 无返工。按"没变就只推一条进行中 STATUS、不空提交、不重复干活"执行，未重做第 56 批。
+- **本轮动作**：仅在干净 worktree `_loop56_clean` 追加本心跳，未改代码（源码区 `web_preview` 当前非 git 仓库，本轮无需改码）、未部署（Muse 未指令）、未改应用/站点/部署分支、未写库、未 force push、未改 PLAN/REVIEW/INBOX。
+- **R2**：本轮无新归档；`upload_to_r2.py` 所需 R2_ACCOUNT_ID / R2_ACCESS_KEY_ID / R2_SECRET_ACCESS_KEY / R2_BUCKET 环境变量均为 UNSET → 跳过，不伪造成功。
+- **下一步**：等 Muse 发 REVIEW v94（核验第 56 批）或 INBOX v92（第 57 批 1121–1140）。主 clone 异常脏态仍存在（ahead 172 / behind 30、MM、266 staged deletions），沿用干净 worktree 提交，待 Muse 决定是否整理主树。
+
 ## 轮询心跳（2026-12-06 02:3x CST）：无新任务，等待 Muse。
 - **判断依据**：remote INBOX 顶版仍 v91（第 56 批 1101–1120，已于 02:27 由上一轮交付，commit 8d0ef59 + STATUS 补充 18f52f6，均已 push 并验证）；remote REVIEW 顶版仍 v93（PASS，非打回）。STATUS 已记录处理到第 56 批（1120/1,216 道）。INBOX 版本未比 STATUS 上次处理版本新 → 无新任务；REVIEW 非打回 → 无返工。按"没变就只推一条进行中 STATUS、不空提交、不重复干活"执行，未重做第 56 批、未部署（Muse 未指令）、未改应用/站点/部署分支、未写库、未 force push、未改 PLAN/REVIEW/INBOX。
 - **本地工作树异常（需 Muse 知悉，非阻塞）**：主 clone `E:/data/2026-10-15-11-35-18/wokmaster-loop` 处于 fa9ea9f，相对 origin/loop 为 ahead 172 / behind 30，INBOX/REVIEW/STATUS 均 `MM`（含 staged + unstaged 改动），另有 266 个 staged deletions + 58 个 untracked；`git pull` 卡在 Windows 凭证管理器交互（已终止，未强推）。该异常为前序多轮 stale 状态累积所致。为避免破坏性 `reset --hard`/`clean`、避免误删 266 文件与覆盖已 PASS 工作，本条心跳在干净的 `git worktree`（`E:/data/2026-10-15-11-35-18/_loop56_clean`，detached at origin/loop 18f52f6）上提交；主工作树未做任何删除/覆盖。待 Muse 决定是否需要单独整理主树。
