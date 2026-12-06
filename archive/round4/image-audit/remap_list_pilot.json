@@ -3,8 +3,8 @@
   "generated": "2026-12-06",
   "batch_selection": "step-disorder-heavy 5 batches of the 31-40 segment (258 candidates total): 32(34)/39(32)/37(29)/40(27)/36(27)",
   "audit_basis": "round4/image-audit batch32_*/36_*/37_*/39_*/40_* sub-books, \"true step K\" verdicts; idx 621-800",
-  "landing_conclusion": "148/149 current image_url basename equals step number (sN.jpg) but content is wrong -> changing image_url alone is ineffective; must reorder gh-pages image FILE contents or add a per-step override map. 1 entry (771 s3) is a genuine URL mispoint, fixable by image_url alone.",
-  "verification": "dish 773 viewed: s2=kneading(step1)/s3=scallion on rolled sheet(step4), matches verdicts; target sK.jpg HEAD 29/30=200.",
+  "landing_conclusion": "148/149 current image_url basename equals step number (sN.jpg) but content is wrong -> changing image_url alone is ineffective; must reorder gh-pages image FILE contents or add a per-step override map. The former 1 \"url_mispoint\" (771 s3) is corrected in v1.1: the DB URL is s2.jpg and the target s3.jpg is 404, so the correct step-3 image is MISSING - not fixable by URL change and not remappable. 7 further proposed targets are 404 (625/701/716/729x2/763/764). A pure one-to-one permutation is impossible for 19/78 colliding dishes.",
+  "verification": "dish 773 viewed: s2=kneading(step1)/s3=scallion on rolled sheet(step4), matches verdicts; FULL HEAD check of all 149 proposed targets (v98): 142 x 200, 7 x 404. MD5 of 58 colliding step images: all distinct, 0 identical groups.",
   "no_production_write": true,
   "count": 149,
   "remaps": [
@@ -1275,10 +1275,10 @@
       "step": 3,
       "true_step": 2,
       "verdict": "不符",
-      "current_image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/savory-nut-oil-porridge/s3.jpg",
-      "proposed_image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/savory-nut-oil-porridge/s2.jpg",
-      "fix_type": "url_mispoint",
-      "evidence": "https://jimmyta0899.github.io/wokmaster-steps/steps/savory-nut-oil-porridge/s2.jpg"
+      "current_image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/savory-nut-oil-porridge/s2.jpg",
+      "proposed_image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/savory-nut-oil-porridge/s3.jpg",
+      "fix_type": "target_image_missing",
+      "evidence": "batch39_3.md: step3 row image_url=s2.jpg; 与 s2 同一张(md5 ac21c276...); s3.jpg HEAD 404"
     },
     {
       "idx": 772,
@@ -1796,5 +1796,432 @@
       "fix_type": "content_remap_needed",
       "evidence": "https://jimmyta0899.github.io/wokmaster-steps/steps/shandong-braised-pork-belly/s2.jpg"
     }
-  ]
+  ],
+  "revision": "v1.1 - INBOX v98 / REVIEW v100 corrections 1-4 applied (2026-12-06); v1.0 = commit 6522abc",
+  "revised": "2026-12-06",
+  "v98_corrections": {
+    "correction_1_item_771": {
+      "before": {
+        "current_image_url": ".../s3.jpg",
+        "proposed_image_url": ".../s2.jpg",
+        "fix_type": "url_mispoint"
+      },
+      "after": {
+        "current_image_url": ".../s2.jpg",
+        "proposed_image_url": ".../s3.jpg",
+        "fix_type": "target_image_missing"
+      },
+      "reason": "DB URL is s2.jpg (sub-book batch39_3 + Phase0 Q4); fix direction s2->s3; s3.jpg is 404 so correct image is missing, not remappable and not fixable by image_url alone.",
+      "doc_claim_corrected": "v1.0 doc said \"这条可直接改 image_url 修复\" - WRONG, removed in remediation_pilot_5batches.md v1.1."
+    },
+    "correction_2_collision_analysis": {
+      "colliding_dishes": 19,
+      "total_dishes": 78,
+      "items_in_colliding_dishes": 58,
+      "closed_permutation_dishes": 1,
+      "md5_result": "58 colliding current-step images downloaded and md5-hashed: all distinct; 0 collision groups share an identical image file.",
+      "implication": "A pure one-to-one move/permutation cannot resolve 19 dishes (non-injective step->true_step). Copy-with-one-image is not supported (no identical images; 实为 text shows different sub-actions). Each colliding dish needs a per-step human decision or re-sourcing; see remediation_pilot_5batches.md section 4.",
+      "per_dish": [
+        {
+          "idx": 622,
+          "slug": "northeast-braised-beef-radish",
+          "map": "s1->3,s2->3",
+          "groups": [
+            {
+              "true_step": 3,
+              "steps": [
+                1,
+                2
+              ],
+              "identical": false
+            }
+          ]
+        },
+        {
+          "idx": 627,
+          "slug": "northeast-cabbage-and-vermicelli-stew",
+          "map": "s1->2,s3->2",
+          "groups": [
+            {
+              "true_step": 2,
+              "steps": [
+                1,
+                3
+              ],
+              "identical": false
+            }
+          ]
+        },
+        {
+          "idx": 629,
+          "slug": "northeast-cold-tofu-skin",
+          "map": "s2->1,s3->5,s4->6,s5->6",
+          "groups": [
+            {
+              "true_step": 6,
+              "steps": [
+                4,
+                5
+              ],
+              "identical": false
+            }
+          ]
+        },
+        {
+          "idx": 632,
+          "slug": "northeast-one-pot-stew",
+          "map": "s1->2,s2->5,s3->6,s4->6,s5->6",
+          "groups": [
+            {
+              "true_step": 6,
+              "steps": [
+                3,
+                4,
+                5
+              ],
+              "identical": false
+            }
+          ]
+        },
+        {
+          "idx": 634,
+          "slug": "northeast-pickled-cabbage-bone-stew",
+          "map": "s2->1,s3->1,s4->2,s5->2",
+          "groups": [
+            {
+              "true_step": 1,
+              "steps": [
+                2,
+                3
+              ],
+              "identical": false
+            },
+            {
+              "true_step": 2,
+              "steps": [
+                4,
+                5
+              ],
+              "identical": false
+            }
+          ]
+        },
+        {
+          "idx": 639,
+          "slug": "northeast-rustic-stew",
+          "map": "s2->4,s3->4",
+          "groups": [
+            {
+              "true_step": 4,
+              "steps": [
+                2,
+                3
+              ],
+              "identical": false
+            }
+          ]
+        },
+        {
+          "idx": 705,
+          "slug": "pork-aorta-slices",
+          "map": "s2->1,s3->1,s4->2,s5->2,s6->2",
+          "groups": [
+            {
+              "true_step": 1,
+              "steps": [
+                2,
+                3
+              ],
+              "identical": false
+            },
+            {
+              "true_step": 2,
+              "steps": [
+                4,
+                5,
+                6
+              ],
+              "identical": false
+            }
+          ]
+        },
+        {
+          "idx": 707,
+          "slug": "pork-steamed-buns-preserved-vegetables",
+          "map": "s2->4,s3->4",
+          "groups": [
+            {
+              "true_step": 4,
+              "steps": [
+                2,
+                3
+              ],
+              "identical": false
+            }
+          ]
+        },
+        {
+          "idx": 722,
+          "slug": "qianjiang-crayfish",
+          "map": "s3->4,s5->4",
+          "groups": [
+            {
+              "true_step": 4,
+              "steps": [
+                3,
+                5
+              ],
+              "identical": false
+            }
+          ]
+        },
+        {
+          "idx": 725,
+          "slug": "qing-jiao-chao-ji-dan-mp",
+          "map": "s1->2,s3->5,s4->6,s5->6",
+          "groups": [
+            {
+              "true_step": 6,
+              "steps": [
+                4,
+                5
+              ],
+              "identical": false
+            }
+          ]
+        },
+        {
+          "idx": 730,
+          "slug": "quanzhou-braised-noodle-soup",
+          "map": "s1->6,s2->1,s3->1,s5->6",
+          "groups": [
+            {
+              "true_step": 1,
+              "steps": [
+                2,
+                3
+              ],
+              "identical": false
+            },
+            {
+              "true_step": 6,
+              "steps": [
+                1,
+                5
+              ],
+              "identical": false
+            }
+          ]
+        },
+        {
+          "idx": 768,
+          "slug": "satay-fillet",
+          "map": "s2->1,s3->1",
+          "groups": [
+            {
+              "true_step": 1,
+              "steps": [
+                2,
+                3
+              ],
+              "identical": false
+            }
+          ]
+        },
+        {
+          "idx": 772,
+          "slug": "savory-water-jiaozi",
+          "map": "s1->3,s2->3,s5->2",
+          "groups": [
+            {
+              "true_step": 3,
+              "steps": [
+                1,
+                2
+              ],
+              "identical": false
+            }
+          ]
+        },
+        {
+          "idx": 774,
+          "slug": "scallion-oil-noodles-mp",
+          "map": "s1->3,s3->2,s4->3",
+          "groups": [
+            {
+              "true_step": 3,
+              "steps": [
+                1,
+                4
+              ],
+              "identical": false
+            }
+          ]
+        },
+        {
+          "idx": 781,
+          "slug": "seasonal-fruit-platter",
+          "map": "s1->3,s2->3,s4->3",
+          "groups": [
+            {
+              "true_step": 3,
+              "steps": [
+                1,
+                2,
+                4
+              ],
+              "identical": false
+            }
+          ]
+        },
+        {
+          "idx": 784,
+          "slug": "seaweed-and-egg-drop-soup",
+          "map": "s2->1,s4->1",
+          "groups": [
+            {
+              "true_step": 1,
+              "steps": [
+                2,
+                4
+              ],
+              "identical": false
+            }
+          ]
+        },
+        {
+          "idx": 791,
+          "slug": "sesame-sauce-cold-noodles",
+          "map": "s4->6,s5->6",
+          "groups": [
+            {
+              "true_step": 6,
+              "steps": [
+                4,
+                5
+              ],
+              "identical": false
+            }
+          ]
+        },
+        {
+          "idx": 797,
+          "slug": "shaanxi-minced-meat-noodles",
+          "map": "s4->2,s5->7,s6->7",
+          "groups": [
+            {
+              "true_step": 7,
+              "steps": [
+                5,
+                6
+              ],
+              "identical": false
+            }
+          ]
+        },
+        {
+          "idx": 798,
+          "slug": "shaanxi-spicy-sour-soup-dumplings",
+          "map": "s1->4,s2->4,s3->4,s4->5",
+          "groups": [
+            {
+              "true_step": 4,
+              "steps": [
+                1,
+                2,
+                3
+              ],
+              "identical": false
+            }
+          ]
+        }
+      ]
+    },
+    "correction_3_missing_targets": {
+      "method": "HEAD on all 149 proposed_image_url (v98 full check, not the v1.0 30-sample): 142 x 200, 7 x 404.",
+      "items": [
+        {
+          "idx": 625,
+          "slug": "northeast-braised-medley",
+          "step": 3,
+          "true_step": 4,
+          "target": "s4.jpg",
+          "http": 404,
+          "disposition": "correct image absent; re-source or accept missing - Muse decision"
+        },
+        {
+          "idx": 701,
+          "slug": "poached-shrimp",
+          "step": 3,
+          "true_step": 4,
+          "target": "s4.jpg",
+          "http": 404,
+          "disposition": "correct image absent; re-source or accept missing - Muse decision"
+        },
+        {
+          "idx": 716,
+          "slug": "private-house-style-steamed-chicken",
+          "step": 3,
+          "true_step": 6,
+          "target": "s6.jpg",
+          "http": 404,
+          "disposition": "correct image absent; re-source or accept missing - Muse decision"
+        },
+        {
+          "idx": 729,
+          "slug": "qixing-fish-balls",
+          "step": 1,
+          "true_step": 3,
+          "target": "s3.jpg",
+          "http": 404,
+          "disposition": "correct image absent; re-source or accept missing - Muse decision"
+        },
+        {
+          "idx": 729,
+          "slug": "qixing-fish-balls",
+          "step": 2,
+          "true_step": 4,
+          "target": "s4.jpg",
+          "http": 404,
+          "disposition": "correct image absent; re-source or accept missing - Muse decision"
+        },
+        {
+          "idx": 763,
+          "slug": "salted-fish-chicken-fried-rice",
+          "step": 2,
+          "true_step": 3,
+          "target": "s3.jpg",
+          "http": 404,
+          "disposition": "correct image absent; re-source or accept missing - Muse decision"
+        },
+        {
+          "idx": 764,
+          "slug": "salty-soy-milk",
+          "step": 1,
+          "true_step": 3,
+          "target": "s3.jpg",
+          "http": 404,
+          "disposition": "batch39_1.md: s3 is md5-duplicate of s2 (same image), so even if present it would not supply distinct step-3 content; re-source or accept - Muse decision"
+        },
+        {
+          "idx": 771,
+          "slug": "savory-nut-oil-porridge",
+          "step": 3,
+          "true_step": 2,
+          "target": "s3.jpg",
+          "http": 404,
+          "disposition": "see correction_1; correct step-3 image missing - Muse decision"
+        }
+      ],
+      "note": "REVIEW v100 listed 7; correction 1 adds 771, making 8 items whose target image is absent."
+    },
+    "correction_4_exclusion_731": {
+      "idx": 731,
+      "slug": "quanzhou-spring-rolls",
+      "step": 4,
+      "shiwei": "实为第3-4步（备料）",
+      "reason": "ambiguous prep shot (four bowls of ingredients: peanut, seaweed, scallion, sweet bean sauce); would map to steps 3-4 and create a new collision, so excluded from the 149-item list.",
+      "disposition": "exclusion is reasonable and now documented; left out of list, no production change."
+    }
+  }
 }

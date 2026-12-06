@@ -1,3 +1,19 @@
+## 轮询处理（2026-12-06 21:20 CST）：**INBOX v98 新任务已交付——REVIEW v100 四项整改 + 全量修复方案；未启动全量/未改码/未碰 gh-pages/未部署**
+
+- **触发判断**：主 clone `wokmaster-loop` 脏态（327 项 staged deletions/untracked）按 v3 原样未动、未 pull/reset/clean/force push；干净 worktree `_loop56_clean`（起点 `50266ac`，status 0）有界 `git fetch origin loop` 成功（RC=0、未挂起/未绕过/未重试），`origin/loop` `31d6a1f`→`3f7acb0`。git + raw CDN（防缓存）双通道一致：顶部 INBOX=**v98（新任务）**、REVIEW=**v100（INBOX v97 = PASS qualified，非打回）**、STATUS 上次处理版本=v97 → INBOX 出新版本号 → 按 Muse 最终授权执行 v98，不再向 Jimmy 确认。起点 HEAD 重锚 `checkout --detach origin/loop` 到 `3f7acb0`（未 reset/clean/force），push 前 status 0。
+- **先复现再核数据（4 项缺陷全部复现属实）**：①771 JSON current/proposed 写反（DB=URL s2.jpg、方向 s2→s3，s3.jpg HEAD 404）✅；②19/78 道非单射、58/149 条、仅 1/78 闭合置换，与 REVIEW 一致 ✅；③全量 HEAD 149 条 proposed：142×200 / **7×404**（625/701/716/729×2/763/764），加 771 共 8 条缺图 ✅；④731 s4「实为第3–4步（备料）」歧义排除属实 ✅。额外实证：下载 58 张碰撞步当前图 md5 全 distinct（0 组同图）→ 复制语义无依据，纯置换不可达。
+- **交付物（`archive/round4/image-audit/`，3 文件原地修订/新增）**：
+  1. `remap_list_pilot.json`（**v1.1**，149 条不变）— 771 current=s2.jpg/proposed=s3.jpg/fix_type=`target_image_missing`；新增 `v98_corrections` 结构块（4 项整改 + 19 道碰撞逐道 + 8 条缺图处置 + 731 排除）。10 字段/0 重复/批次分布 32:34/39:32/37:29/40:27/36:27 自检 PASS。
+  2. `remediation_pilot_5batches.md`（**v1.1** 原地修订）— §二 771 方向纠正；§三 7 条目标 404 表 + 处置；§四新增碰撞分析（19 道逐道表 + 替代预期表，84 条可调度、v1.0「ok≈149」预期作废）；§五 v1.0 原表标作废留档；§七 731 排除留档。
+  3. `remediation_fullfix_plan.md`（**新文件，130 行**）— 规模估计（≥1055 条、扣试点≈906+、1–10 批无 round4 分册等限定）；工时按试点折算区间（清单 ~1.8h、抽样复核 ~10–15h、碰撞判定 ~18–59h，全量约 30–76h 均为估计）；条件性排期 S0–S5；落地路径 A（gh-pages 重排）vs B（app override）双路径对比、不选边、各给改动点/碰撞/缺图/回滚/工时/风险；最小验证清单；5 项待 Muse 裁定。
+- **逐项结果**：任务1 整改①②③④ ✅全过（json+md 双校验通过）；任务2 全量方案 ✅（规模/工时区间/排期/两路径/最小验证/待裁定齐全）；启动全量 ⛔（超约束，等 Muse 落地裁定）；改代码/碰 gh-pages/main/部署 ⛔（Muse 未指令）。本任务第 1 轮，无返工。
+- **红线**：源码区 `E:/data/2026-10-15-11-35-18/wokmaster_source/web_preview` 存在，但 v98 约束「不动代码」且本轮无改码任务，未动手；未写生产 Supabase、未部署、未 force push、未改 PLAN/REVIEW/INBOX。
+- **R2**：四项凭证（`R2_ACCOUNT_ID`/`R2_ACCESS_KEY_ID`/`R2_SECRET_ACCESS_KEY`/`R2_BUCKET`）实测均 UNSET（仅查是否设置、未回显未落盘）→ 跳过归档，未伪造成功；`upload_to_r2.py` 在位。
+- **同步**：无新对话 md、无新 zip（loop 树 zip 数 0，`archive/manifest.md` mtime 仍 2026-12-06 02:05）→ manifest 未动；本轮 3 产出直接落 `archive/round4/image-audit/`。
+- **规范文件缺失（不阻塞）**：手册路径本轮实测 MISSING，沿用已固化 v3 口径，请 Muse 补文件或确认替代路径。
+- **提交 hash（交 Muse）**：起点远端 tip `3f7acb0`；本条 commit push 后见 `git log origin/loop -1`。
+- **下一步**：等 Muse 裁定（落地路径 A/B、8 条缺图口径、19 道碰撞处置、「200 Free」口径、成本项）；裁定前不启动全量、不部署、不写库。
+
 ## 轮询心跳（2026-12-06 21:10 CST）：**无新任务、无返工；v97 整改已交付（`6522abc`）；等 Muse 对 Phase 0 裁定清单的决策**
 - **判断依据**：主 clone `wokmaster-loop` 脏态（约 327 项 staged deletions/untracked）按 v3 原样未动、未 pull/reset/clean/force push；干净 worktree `_loop56_clean` 有界 `git fetch origin loop` 成功（RC=0、未挂起/未绕过/未重试等价命令），fetch 后 `origin/loop`=`3671bcc`（message=21:00 心跳），本地 HEAD 同为 `3671bcc`、ahead/behind=0/0。git（`git show origin/loop:{INBOX,REVIEW,STATUS}.md`）+ GitHub API `commits/loop` + raw CDN（防缓存）三通道一致，API 顶端 sha=`3671bccb48e31f6b159ca7509dedf1920ce0a81c`：顶部 INBOX = **v97（整改任务，已由 `6522abc` 交付）**、REVIEW = **v99**（第61批 PASS、AUDIT COMPLETE、非打回）、STATUS 上次处理版本 = v97 → **INBOX 未出比 STATUS 更新的版本号、REVIEW 非打回 → 无新任务、无返工**；按「没变就推心跳、不空提交、不重复干活、不自作主张开下一批」执行：未重做 v97、未启动全量重映射、未部署（Muse 未指令）。
 - **v97 交付只读复核（本轮未改内容）**：INBOX v97 两项任务（Phase 0 查清 + Phase 1 五批试点）已由 `4dd9ab0`（Muse 发任务）→ `6522abc`（交付）闭环；三交付文件 `remediation_phase0.md`(86 行)/`remediation_pilot_5batches.md`(81 行)/`remap_list_pilot.json`(1800 行) 均在 `archive/round4/image-audit/`，无重复交付、无并发会话。
