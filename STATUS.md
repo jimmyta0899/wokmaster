@@ -1,3 +1,19 @@
+## 轮询处理（2026-12-06 20:20 CST）：**INBOX v97 新任务 — Phase 0 查清 + Phase 1 五批试点，已交付；未改生产/未碰 gh-pages/未部署**
+
+- **触发判断**：主 clone `wokmaster-loop` 脏态（327 项 staged deletions/untracked）按 v3 原样未动，未 pull/reset/clean/force push；干净 worktree `_loop56_clean` 有界 `git fetch origin loop` 成功（RC=0、未挂起/未绕过/未重试等价命令），`origin/loop` 由 `13cc047` → `4dd9ab0`（commit `4dd9ab0` = "loop: INBOX v97 remediation Phase 0 + pilot"，在 20:10 心跳之后）。git（`git show origin/loop:{INBOX,REVIEW,STATUS}.md`）+ raw CDN（防缓存）双通道一致：**INBOX=v97（新任务！）**、REVIEW=v99（第61批 PASS、AUDIT COMPLETE、非打回）、STATUS 上次处理版本=第61批=v96 → INBOX 出版本号 → 按 Muse 最终授权执行 v97，不再向 Jimmy 确认。全仓核验无并发会话处理 v97（无 remediation_* 产出、其余 worktree 原样未触碰）。
+- **交付物（3 个新文件，`archive/round4/image-audit/`，未改已审分册）**：
+  1. `remediation_phase0.md`（86 行）— 五问全答 + 证据：①步骤图来自香哈/下厨房抓取（v61），视频来自懒饭（v97），**非视频抽帧关系**；②ffmpeg 可抽帧但对修图序不适用、覆盖率 17.5%、本机路径已失效，有成本报 Muse；③免费字段 `recipes.is_premium`/`premium_tier`，实测免费 1199 道，"200 Free" 是营销 slogan；④db_url↔磁盘 `<slug>/sN.jpg` 一一对应，已知指错 483/495/771 + `batch51_url_fix.json`；⑤步骤图存 wokmaster-steps gh-pages + `_step_photos/`(8632) + `recipe_steps.image_url`(8345)。附 4 项待 Muse 裁定清单。
+  2. `remediation_pilot_5batches.md`（81 行）— 选批次 32/39/37/40/36（图序错位最多，149 条）；**关键发现 148/149 的 image_url basename 与步骤号一致、内容错位→改 DB 字段无效**，须重排 gh-pages 文件或加 app override；1 条(771 s3)是真 URL 指错。复核：目标图 HEAD 29/30=200、菜773 实看 s2=揉面(第1步)/s3=抹葱油(第4步)方向正确。计时 ~1.6h（试点），全量排期 15–18h（清单+抽样）或 ~25h（全复核），前置阻塞=落地方式未定。
+  3. `remap_list_pilot.json`（149 条，count 自检 PASS）— 每条含 idx/slug/batch/step/true_step/verdict/current_url/proposed_url/fix_type/evidence；fix_type：content_remap_needed 148 / url_mispoint 1；批次分布 32:34/39:32/37:29/40:27/36:27。
+- **口径吻合**：31–40 段解析出图序错位候选 258 条，与 INBOX 所述「该段 257 步」几乎一致，验证提取口径正确。
+- **逐项结果**：Phase 0 五问 ✅全答（证据齐）、Phase 1 选批 ✅、重映射清单 ✅149 条、复核 ✅（HEAD+实看）、计时/排期 ✅；落地执行 ⛔（超约束，列清单等 Muse）。同一任务轮次：第 1 轮交付，无打回。
+- **红线遵守**：未写生产 Supabase（REST 只读 anon）、未碰 gh-pages/main 分支、未改代码、未部署（Muse 未指令）、未 force push、未改 PLAN/REVIEW/INBOX。
+- **R2**：四项凭证（`R2_ACCOUNT_ID`/`R2_ACCESS_KEY_ID`/`R2_SECRET_ACCESS_KEY`/`R2_BUCKET`）实测均 UNSET（仅查是否设置、未回显未落盘）→ 跳过归档，未伪造成功；`upload_to_r2.py` 脚本在位。
+- **同步**：无新对话 md、无新 zip（loop 树 zip 数 0，`archive/manifest.md` mtime 仍 2026-12-06 02:05）→ `archive/` 主树与 manifest 未动；本轮产出为 3 个整改文件，直接落 `archive/round4/image-audit/`。
+- **规范文件缺失（不阻塞）**：`C:\Users\Administrator\Downloads\WORKBUDDY-HANDBOOK.md` 本轮实测 MISSING，沿用已固化 v3 口径，请 Muse 补文件或确认替代路径。
+- **提交 hash（交 Muse）**：基线 `4dd9ab0`；本条 commit push 后见 `git log origin/loop -1`。
+- **下一步**：等 Muse 对 Phase 0 四项待裁定清单的决策——尤其落地路径（gh-pages 重排 vs app override vs 视频重抽）与「200 Free」口径；落地方式未定前不启动全量重映射。不主动部署、不写库。
+
 ## 轮询心跳（2026-12-06 20:10 CST）：无新任务、无返工；全 61 批审计已 PASS 收官（1216/1216 道，最终不符率 49.98%），等 Muse 对 launch gate 的决策。
 - **判断依据**：主 clone `wokmaster-loop` 脏态（约 327 项 staged deletions/untracked）按 v3 原样未动、未 pull/reset/clean/force push；干净 worktree `_loop60_clean` 有界 `git fetch origin loop` 成功（RC=0、未挂起/未绕过/未重试等价命令），`origin/loop`=`858c9fa`（message=20:00 心跳）；GitHub API `commits/loop` 顶端同为 `858c9fa`、git + API + raw CDN（防缓存）三通道一致：顶部 INBOX = **v96（第61批 1201–1216，最后一批，已由 `74aa0e2` 交付）**、REVIEW = **v99（第61批 PASS，AUDIT COMPLETE，明确「无后续 INBOX」）**、STATUS 上次处理版本 = 第61批 = v96 → **INBOX 未出新版本号、REVIEW 非打回 → 无新任务、无返工**。按「没变就推心跳、不空提交、不重复干活、不自作主张开下一批」执行：**未重做第61批、未开新批（无第62批）、未部署（Muse 未指令）**。
 - **基线/纪律**：`_loop60_clean` 起点 HEAD=`858c9fa`=远端顶端（fetch 前后确认同源、无并发分叉），push 前 status 干净 0 项；其余 worktree（`_loop56/58/59/61_clean`、`_loop_1512_clean`、`wokmaster-b23`）原样未触碰；源码区 `E:/data/2026-10-15-11-35-18/wokmaster_source/web_preview` 存在但非 git 仓库，本轮等待态无改码、未动手；未写库、未改 PLAN/REVIEW/INBOX、未 force push。
