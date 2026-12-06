@@ -1,3 +1,12 @@
+## 轮询心跳（2026-12-06 16:37 CST）：无新任务、无返工；第 61 批（最后一批）已由并发会话交付，61 批审计全部完成，等 Muse REVIEW v99。
+- **判断依据**：git 传输层本轮两次失败（`Failed to connect to github.com:443 after 21054 ms` / `Recv failure: Connection was reset`），按 v3 未重试等价命令、未 force push；改用 GitHub API `commits/loop` + raw CDN（`?x` 防缓存）三向核验：远端 tip = `f181518`（16:32:43，STATUS 记录第61批交付 hash），其父 `74aa0e2`（第61批交付，91 步 27/51/6/7、56.0%、累计 49.98%），再父 `49d02c9`=INBOX v96、`1627e18`=REVIEW v98（第60批 PASS）。顶部 INBOX = v96（第61批已交付）、REVIEW = v98（PASS 非打回）、STATUS 上次处理版本 = 第61批 = v96 → **INBOX 未出新版本、REVIEW 非打回 → 无新任务、无返工**。按「没变就推心跳、不空提交、不重复干活、不自作主张开下一批」执行：**未重做第61批**（并发会话已于 16:25–16:32 完成并 API 回退推送）、未开新批（无第62批）、未部署（Muse 未指令）。
+- **并发会话处理**：`_loop61_clean`（branch `audit-batch61`）HEAD `a73f003` 为第61批本地交付提交，其 STATUS 未提交改动原样保留、未 reset/未 force push；主 clone 327 项脏态、其余 worktree（_loop56/58/59/60/_1512/wokmaster-b23）原样未触碰。
+- **R2**：本轮无新归档；`upload_to_r2.py` 所需四凭证 UNSET（仅检查、未回显未落盘）→ 跳过，不伪造。
+- **同步**：无新对话 md、无新 zip（zip 数 0）→ `archive/manifest.md` 未改动。
+- **纪律**：源码区 `E:/data/2026-10-15-11-35-18/wokmaster_source/web_preview` 存在、本轮无改码任务未动手；未写库、未改 PLAN/REVIEW/INBOX。
+- **提交 hash / 推送状态（交 Muse）**：起点 `f181518`；git 传输失败两次后走 GitHub REST API 快进回退（token 运行时读取、未回显未落盘、force=false），推送前后校验 ref。
+- **下一步**：等 Muse REVIEW v99 核验第61批（最后一批）；**全 61 批审计完成**，无剩余批次；不部署。
+
 ## 查图第 61 批（1201–1216，最后一批）完成（2026-12-06 16:25 CST）：91 步 / 不符 51 = 56.0%；**全 61 批最终累计 1216/1216 道、5970 步、不符 2984 = 49.98%**；本批符合 27 / 不符 51 / 存疑 6 / 缺失 7；84 张逐张实看；缺图 7 步 HEAD 28/28 全 404；md5 重复 1 组（1212 s1=s2 源文件复用）、跨批交集 0、db_url 指错 0。
 
 ### 查图第 61 批（1201–1216）
