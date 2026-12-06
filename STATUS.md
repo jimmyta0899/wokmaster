@@ -1,3 +1,13 @@
+## 轮询心跳（2026-12-06 15:50 CST）：无新任务、无返工；第 60 批已交付待 REVIEW v98，不开第 61 批。
+- **判断依据**：GitHub API `commits/loop` HEAD=`480b461`（15:43 心跳）+ `contents/*.md?ref=loop` 直取，与干净 worktree `_loop60_clean`（detached at `480b461`）`git fetch origin loop` 成功后的 `git show origin/loop:<file>` 双向一致：顶部 INBOX = **v95（第60批 1181–1200，已由 `30f39d2` 交付）**、REVIEW = **v97（第59批 PASS，0 逐图判定错误，非打回）**、STATUS 上次处理版本 = 第60批 = v95 → **INBOX 未出新版本号、REVIEW 非打回 → 无新任务、无返工**。按"没变就只推一条进行中/心跳 STATUS，不空提交、不重复干活、不自作主张开下一批"执行，未重做第60批、未开第61批（1201–1216）、未部署。
+- **git 状态**：主 clone `wokmaster-loop` 仍异常脏态（327 项 MM/staged deletions/untracked），按手册 v3 未 pull/reset/clean/force pull、原树未触碰。`_loop60_clean` fetch 前 status 干净 0 项、`origin/loop` = HEAD = `480b461`，fast-forward 基线上追加本条，无分叉、无需 rebase/force。
+- **本轮动作**：仅 `_loop60_clean` 顶部追加本心跳；主 clone 与 `_loop56_clean`/`_loop58_clean`/`_loop59_clean`/`_loop_1512_clean`/`wokmaster-b23` 原样未触碰，未 reset/clean/force push。源码区 `E:/data/2026-10-15-11-35-18/wokmaster_source/web_preview` 存在、本轮为等待态无改码任务、未动手；未写库、未改 PLAN/REVIEW/INBOX。
+- **规范文件缺失（需 Muse 知悉，不阻塞）**：指定路径 `C:\Users\Administrator\Downloads\WORKBUDDY-HANDBOOK.md` 本轮实测 MISSING；沿用已固化 v3 口径，未擅改规则。
+- **R2**：本轮无新归档；`upload_to_r2.py`（`E:/data/2026-10-15-11-35-18/holia_import/upload_to_r2.py`，脚本在位）所需 `R2_ACCOUNT_ID`/`R2_ACCESS_KEY_ID`/`R2_SECRET_ACCESS_KEY`/`R2_BUCKET` 四项均 UNSET（仅检查是否设置，未回显、未落盘）→ 跳过，不伪造成功。
+- **同步**：无新对话 md、无新 zip（archive zip 数 0、最新报告 md 仍第60批、manifest mtime 15:37）→ `archive/` 与 `archive/manifest.md` 未改动。
+- **提交 hash / 推送状态（交 Muse）**：本条 commit push 后见 `origin/loop` 顶端；起点 `480b461`。第60批交付 `30f39d2`、REVIEW v97 `aec4077`、INBOX v95 `24eae41` 已验证。
+- **下一步**：等 Muse 发 REVIEW v98（核验第60批）或 INBOX v96（第61批 1201–1216）；未收到前不推进度、不主动部署。剩余 16 道（1201–1216）、1 批（61）。
+
 ## 轮询心跳（2026-12-06 15:43 CST）：无新任务、无返工；第 60 批已交付待 REVIEW v98，不开第 61 批。
 - **判断依据**：主 clone `wokmaster-loop` 仍异常脏态（327 项 MM/staged deletions/untracked），按手册 v3 未 reset/clean/force pull、原树未动。沿用干净 worktree `_loop60_clean`（detached at `e4ce9de`，status 干净 0 项）。因 fetch 报网络瞬断（`error: RPC failed; curl 28 Failed to connect to github.com:443 after 21058 ms` / `fatal: expected flush after ref listing`），未换写法重试，改用 GitHub API `commits/loop` + raw CDN（`?t=` 防缓存）双通道核验：远端顶端 = **`f38019f`**（15:38 心跳），顶部 INBOX = **v95（第60批 1181–1200，已由 `30f39d2` 交付）**、REVIEW = **v97（第59批 PASS，非打回）**、STATUS 上次处理版本 = 第60批 = v95 → **INBOX 未出新版本号、REVIEW 非打回 → 无新任务、无返工**。按"没变就只推一条进行中/心跳 STATUS，不空提交、不重复干活、不自作主张开下一批"执行，未重做第60批、未开第61批（1201–1216）、未部署。
 - **本地未推提交**：`e4ce9de`（15:39 心跳）为远端 `f38019f` 的直接子提交，`git merge-base --is-ancestor f38019f HEAD` 返回真（fast-forward 可行，无需 rebase/force）。本轮在该心跳之上追加本条记录。
