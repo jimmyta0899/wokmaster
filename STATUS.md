@@ -1,3 +1,23 @@
+## 第 57 批（1121–1140）审计交付（2026-12-06 11:48 CST）：INBOX v92，已产出待 REVIEW v95。
+- **任务判定**：本轮 fetch 后 `origin/loop` 从 `f31680f` 推进到 `e4f6366`，含 Muse 两条新提交 `83e7228`（REVIEW v94：第 56 批 PASS，非打回）+ `e4f6366`（INBOX v92：第 57 批 1121–1140 审计）。STATUS 上次处理版本 = 第 56 批 = INBOX v91 → INBOX 更新为 v92 → **有新任务**；REVIEW 非打回 → 无返工。按手册 v3：`git merge --ff-only origin/loop` 将干净 worktree 从 `f31680f` 快进到 `e4f6366`（仅动 INBOX.md/REVIEW.md，未 force push、未 reset/clean、未改这三个循环文件）。主 clone `wokmaster-loop` 仍约 327 项脏态，原样未触碰。
+- **验收单（PLAN）核对**：PLAN.md P0–P2 为产品成形验收，图片审计的具体验收口径以 INBOX v92 为准（总报告+4 分册+recipes/manifest JSON，每步有 verdict，缺图 HEAD 四后缀验证，文字结论与分册数字一致——勿重犯第 56 批 4 处文字/数字不符）。本批逐条满足。
+- **复现先于修 / 一次一处**：审计任务不改源码（源码区 `E:/data/2026-10-15-11-35-18/wokmaster_source/web_preview` 存在、本轮无改码任务、未动手）。先 Supabase REST（`status=eq.published&order=slug`，Range 1120-1139）取回 20 道、按 recipe_id join recipe_steps 得 100 步快照，再逐张下载+ViewImage 实看，未凭印象判定。
+- **逐项结果（已过）**：
+  - [x] 数据快照：`batch57_recipes.json` 20 条、`batch57_manifest.json` 100 条，与 published offset 1120/limit 20 一一对应（已校验每道步数吻合）。
+  - [x] 逐图实看：83 张有图逐张 ViewImage 实看，未看 0 张；判定 符合 23 / 不符 54 / 存疑 6 / 缺失 17。
+  - [x] 缺图核验：17 步 image_url 全空，回构 sN.jpg 与 png/webp/jpeg 四后缀 HEAD **68/68 全 404**；可数据修复 0 条。
+  - [x] md5：83 文件 / 80 唯一 / 3 组重复（1122 s2/s3、1135 s2/s3、1140 s2/s3，均 s3 的 image_url 指 s2.jpg）；跨批交集：base32-53（1877 唯一）0、batch55（93）0、batch56（90）0。
+  - [x] 分册 4 本：57_1(21 步 42.9%)、57_2(28 步 57.1%)、57_3(31 步 54.8%)、57_4(20 步 60.0%)；合计 100 步、不符率 54.0%。
+  - [x] 总报告文字/数字一致：三处易错结论已按脚本重算核对——最好菜 1122 山药炒木耳 3/4=75.0%（非 1132）、1132 第二 5/7=71.4%、0 符合菜 5 道（1123/1125/1126/1136/1140）、1124 为 1 符合/1 不符/1 存疑；避免 REVIEW v94 指出的 4 类文字错误。
+  - [x] 一致性校验脚本 PASS：verdict 23/54/6/17=100、四册行数 21/28/31/20=100、json 20/100 条。
+- **累计**：1,140/1,216 道（93.8%）、5,567 步：符合 1,349（24.23%）/ 不符 2,757（49.52%）/ 存疑 733（13.17%）/ 缺失 728（13.08%）。四项合计 5,567。不符率较第 56 批 49.44% +0.08pp；上线闸门仍阻断，不上线。
+- **产出位置**：总报告 `archive/2026-12-06_1145-image-audit-batch57-1121-1140.md`；分册 `archive/round4/image-audit/batch57_1.md`…`batch57_4.md`；快照 `batch57_recipes.json`（sha256 `0b7f4210f6308513cdc98b012ca59b57fea28a4a0235e0e4f6224e7050357f4b`）/ `batch57_manifest.json`（sha256 `d6f3d23c708806d653abf255f81875d25e5a57ccc4bba3c0f37dbbeb1ef7113d`，均 LF 字节）；回执 `replies/wokmaster.md`（INBOX v92 授权新建，loop 分支此前无此文件）。83 张下载图在 `.workbuddy/batch57_img/`，未入库。
+- **R2 归档（跳过，未伪造）**：`upload_to_r2.py`（`E:/data/2026-10-15-11-35-18/holia_import/upload_to_r2.py`，脚本在位）所需 `R2_ACCOUNT_ID` / `R2_ACCESS_KEY_ID` / `R2_SECRET_ACCESS_KEY` / `R2_BUCKET` 四项均 UNSET（仅检查是否设置，未回显、未落盘）→ 按 INBOX v92 跳过，不写成功。
+- **同步**：无新对话 md（近 3h 无新增候选）；zip 源目录 `outputs/wokmaster_archive/project/` 5 个 zip 与 `archive/manifest.md` 登记一致（日期 11-25），清单未变。对话/报告 md 已作为本批产出同步进 `archive/`。
+- **纪律**：未部署（Muse 未指令）、未改应用/站点/部署分支、未写库、未 force push、未改 PLAN/REVIEW/INBOX。
+- **提交 hash**：本条交付提交 hash 见 push 后 `origin/loop` 顶端（提交信息：batch57 audit delivery 1121-1140）；第 56 批交付 `8d0ef59` 已验证。
+- **下一步**：等 Muse REVIEW v95 核验第 57 批；第 58 批 1141–1160 未开始。Muse 未给新版本号不推进度、不部署。
+
 ## 轮询心跳（2026-12-06 11:11 CST）：无新任务，等待 Muse。
 - **判断依据**：主 clone `wokmaster-loop` 仍异常脏态（INBOX/REVIEW/STATUS `MM` + 大量 staged deletions/untracked，约 327 项），按手册 v3 未 reset/clean/force pull、原树未动；沿用干净 worktree `_loop56_clean`（detached）。本轮干净 worktree `git fetch origin loop`（有界 60s）成功返回未挂起：fetch 后 `origin/loop` = `b223380`（11:02 心跳），干净 worktree HEAD 同为 `b223380`、`git status` 干净（0 项）；git 层 + raw CDN 双向核验一致：顶部 INBOX 仍 v91（第 56 批 1101–1120，已由 commit `8d0ef59` 交付）、REVIEW 仍 v93（PASS，第 55 批 1081–1100，非打回）、STATUS 上次处理版本 = 第 56 批 = INBOX v91，均未变新 → 无新任务；REVIEW 非打回 → 无返工。第 57 批等 INBOX v92 + REVIEW v94，未开始。按"没变就只推一条进行中 STATUS、不空提交、不重复干活、不自作主张开下一批"执行，未重做第 56 批、未部署。
 - **规范文件缺失（需 Muse 知悉，不阻塞）**：指定路径 `C:\Users\Administrator\Downloads\WORKBUDDY-HANDBOOK.md` 本轮实测 MISSING；沿用前几轮已固化 v3 口径，未擅自改规则，请 Muse 补文件或确认替代路径。

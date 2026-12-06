@@ -1,0 +1,622 @@
+﻿[
+  {
+    "slug": "wood-ear-mushrooms-pork",
+    "title": "Wood Ear Mushrooms with Sliced Pork",
+    "recipe_steps": [
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/wood-ear-mushrooms-pork/s1.jpg",
+        "instruction": "Soak wood ear mushrooms until soft, tear into small pieces, and blanch for 1 minute. Slice the tenderloin and marinate with starch and soy sauce for 10 minutes. (Blanching the wood ear mushrooms before stir-frying prevents the oil from splattering loudly.)",
+        "step_number": 1
+      },
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/wood-ear-mushrooms-pork/s2.jpg",
+        "instruction": "Heat oil in a wok and stir-fry the marinated meat slices until they change color. Remove and set aside.",
+        "step_number": 2
+      },
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/wood-ear-mushrooms-pork/s3.jpg",
+        "instruction": "Add bean paste and minced garlic to the wok and stir-fry until fragrant. Add the wood ear mushrooms and green peppers and stir-fry for 1 minute. Return the meat to the wok, add soy sauce, stir to combine, and serve.",
+        "step_number": 3
+      }
+    ]
+  },
+  {
+    "slug": "wood-ear-mushrooms-yam",
+    "title": "Stir-Fried Wood Ear Mushrooms and Yam",
+    "recipe_steps": [
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/wood-ear-mushrooms-yam/s1.jpg",
+        "instruction": "Peel the yam and slice into thin pieces; soak in water with a little white vinegar to prevent browning. Soak wood ear mushrooms until soft, then tear into small bite-sized pieces.",
+        "step_number": 1
+      },
+      {
+        "image_url": "",
+        "instruction": "Blanch the yam slices and wood ear mushrooms separately in boiling water for 20 seconds each, then drain.",
+        "step_number": 2
+      },
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/wood-ear-mushrooms-yam/s2.jpg",
+        "instruction": "Heat oil in a wok, stir-fry minced garlic until fragrant. Add carrot slices and stir-fry for 30 seconds.",
+        "step_number": 3
+      },
+      {
+        "image_url": "",
+        "instruction": "Add the yam and wood ear mushrooms, stir-fry on high heat for 1 minute, season with salt, stir to combine, and remove from heat.",
+        "step_number": 4
+      }
+    ]
+  },
+  {
+    "slug": "wucheng-spiced-soy-curd",
+    "title": "Wucheng Spiced Soy Curd",
+    "recipe_steps": [
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/wucheng-spiced-soy-curd/s1.jpg",
+        "instruction": "Slice 300g of Wucheng tea tofu into 0.5cm thick slices. Soak and slice 50g of dried bamboo shoots and mushrooms.",
+        "step_number": 1
+      },
+      {
+        "image_url": "",
+        "instruction": "Add oil to the wok and stir-fry 30g of ham slices until fragrant and oil renders.",
+        "step_number": 2
+      },
+      {
+        "image_url": "",
+        "instruction": "Add 50g of dried bamboo shoots and the sliced mushrooms, stir-frying for 1 minute.",
+        "step_number": 3
+      },
+      {
+        "image_url": "",
+        "instruction": "Add the tea tofu slices and stir-fry over medium heat for 2 minutes until the edges are slightly browned.",
+        "step_number": 4
+      },
+      {
+        "image_url": "",
+        "instruction": "Add 20ml light soy sauce and 5g white sugar, then add a small bowl of water.",
+        "step_number": 5
+      },
+      {
+        "image_url": "",
+        "instruction": "Simmer over low heat for 5 minutes until the sauce is absorbed by the tofu. (Absorbing the sauce gives the tofu a chewy texture.)",
+        "step_number": 6
+      },
+      {
+        "image_url": "",
+        "instruction": "Add 30g of garlic scapes and stir-fry for 30 seconds before removing from the heat.",
+        "step_number": 7
+      }
+    ]
+  },
+  {
+    "slug": "wuhan-beef-rice-skin-rolls",
+    "title": "Wuhan Beef & Rice Skin Rolls",
+    "recipe_steps": [
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/wuhan-beef-rice-skin-rolls/s1.jpg",
+        "instruction": "Soak glutinous rice for 3 hours, then steam until cooked.",
+        "step_number": 1
+      },
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/wuhan-beef-rice-skin-rolls/s2.jpg",
+        "instruction": "Grind mung beans and rice into a batter; stir-fry pork, shiitake mushrooms, bamboo shoots, and dried tofu into a savory topping; lightly oil a non-stick pan, pour in the batter, and spread it into a thin crepe.",
+        "step_number": 2
+      },
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/wuhan-beef-rice-skin-rolls/s3.jpg",
+        "instruction": "Layer the glutinous rice and topping on the crepe, press firmly, and fry until the bottom is golden brown. Cut into pieces, flip, and fry the other side.",
+        "step_number": 3
+      }
+    ]
+  },
+  {
+    "slug": "wuhan-dry-mixed-noodles",
+    "title": "Wuhan Dry Mixed Noodles",
+    "recipe_steps": [
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/wuhan-dry-mixed-noodles/s1.jpg",
+        "instruction": "Add 150g alkaline noodles to a large pot of boiling water and cook until about 80% done. Remove, spread out, drizzle with 5ml sesame oil, and toss to coat. Let cool. Before serving, blanch the noodles in boiling water for 20 seconds, drain, and shake off as much water as possible.",
+        "step_number": 1
+      },
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/wuhan-dry-mixed-noodles/s2.jpg",
+        "instruction": "Dilute 30g of sesame paste with warm water in batches, then add salt and 10ml soy sauce to achieve a thick consistency that coats the noodles. Place the noodles in a bowl and drizzle the sesame paste over them.",
+        "step_number": 2
+      },
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/wuhan-dry-mixed-noodles/s3.jpg",
+        "instruction": "Add 5ml of aromatic vinegar and 5ml of chili oil.",
+        "step_number": 3
+      },
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/wuhan-dry-mixed-noodles/s4.jpg",
+        "instruction": "Sprinkle with 20g of diced white radish and 10g of chopped green onions, then toss quickly while hot.",
+        "step_number": 4
+      }
+    ]
+  },
+  {
+    "slug": "wuhan-rice-pancakes",
+    "title": "Wuhan Rice Pancakes",
+    "recipe_steps": [
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/wuhan-rice-pancakes/s1.jpg",
+        "instruction": "Mix 300g rice flour with 350ml water and 30ml rice wine to create a smooth, pourable batter with no lumps.",
+        "step_number": 1
+      },
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/wuhan-rice-pancakes/s2.jpg",
+        "instruction": "Stir in 20g white sugar and 2g yeast until well combined.",
+        "step_number": 2
+      },
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/wuhan-rice-pancakes/s3.jpg",
+        "instruction": "Let ferment in a warm place for 1.5 hours, until the surface shows dense bubbles and has a slightly sour aroma.",
+        "step_number": 3
+      },
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/wuhan-rice-pancakes/s4.jpg",
+        "instruction": "Brush a non-stick pan with a thin layer of oil. Scoop a spoonful of batter to form a small pancake. Pan-fry over medium-low heat for 3 minutes until the surface is full of small holes and the bottom is golden brown. (Keep heat at medium-low throughout; high heat will burn the outside while leaving the inside raw.) Flip and fry for another 2 minutes.",
+        "step_number": 4
+      },
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/wuhan-rice-pancakes/s5.jpg",
+        "instruction": "Serve immediately while hot; they should be crispy outside and soft inside.",
+        "step_number": 5
+      }
+    ]
+  },
+  {
+    "slug": "wuhan-sanxian-bean-skin",
+    "title": "Wuhan Sanxian Bean Skin",
+    "recipe_steps": [
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/wuhan-sanxian-bean-skin/s1.jpg",
+        "instruction": "Rinse tofu sheets/prep as needed, and add an appropriate amount of water (or broth).",
+        "step_number": 1
+      },
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/wuhan-sanxian-bean-skin/s2.jpg",
+        "instruction": "Choose cooking method based on dish type: boil/steam/stir-fry/braise.",
+        "step_number": 2
+      },
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/wuhan-sanxian-bean-skin/s3.jpg",
+        "instruction": "Prepare garnishes/toppings: cut and season vegetables, meats, etc.",
+        "step_number": 3
+      },
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/wuhan-sanxian-bean-skin/s4.jpg",
+        "instruction": "Cook 50g mung beans to desired doneness by boiling/steaming/stir-frying, then add garnishes/toppings.",
+        "step_number": 4
+      },
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/wuhan-sanxian-bean-skin/s5.jpg",
+        "instruction": "Mix with seasoning, adding salt, 10ml light soy sauce, etc. to taste.",
+        "step_number": 5
+      },
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/wuhan-sanxian-bean-skin/s6.jpg",
+        "instruction": "Serve and garnish with green onions or cilantro.",
+        "step_number": 6
+      }
+    ]
+  },
+  {
+    "slug": "wuhu-shrimp-roe-noodles",
+    "title": "Wuhu Shrimp Roe Noodles",
+    "recipe_steps": [
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/wuhu-shrimp-roe-noodles/s1.jpg",
+        "instruction": "Prepare 500ml of pork bone broth in advance: blanch the pork bones, then simmer with ginger and green onion over low heat for 2 hours. Strain and reserve the clear broth.",
+        "step_number": 1
+      },
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/wuhu-shrimp-roe-noodles/s2.jpg",
+        "instruction": "Soak 15g of shrimp roe in warm water for 5 minutes, drain, and remove any impurities. Finely chop the green onion.",
+        "step_number": 2
+      },
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/wuhu-shrimp-roe-noodles/s3.jpg",
+        "instruction": "In a serving bowl, combine 1 tablespoon of light soy sauce, salt, white pepper powder, and a small amount of lard.",
+        "step_number": 3
+      },
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/wuhu-shrimp-roe-noodles/s4.jpg",
+        "instruction": "Bring a pot of water to a boil. Add the handmade thin noodles and gently separate them with chopsticks.",
+        "step_number": 4
+      },
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/wuhu-shrimp-roe-noodles/s5.jpg",
+        "instruction": "Once the water returns to a boil, add a small amount of cold water. Repeat this twice. Cook 150g of noodles until fully done but still al dente.",
+        "step_number": 5
+      },
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/wuhu-shrimp-roe-noodles/s6.jpg",
+        "instruction": "Pour the boiling 500ml of pork bone broth directly into the serving bowl to dissolve the seasonings.",
+        "step_number": 6
+      },
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/wuhu-shrimp-roe-noodles/s7.jpg",
+        "instruction": "Transfer the cooked 150g of noodles into the soup bowl. Top with 15g of shrimp roe and chopped green onions. Serve immediately.",
+        "step_number": 7
+      }
+    ]
+  },
+  {
+    "slug": "wuwei-smoked-duck",
+    "title": "Wuwei Smoked Duck",
+    "recipe_steps": [
+      {
+        "image_url": "",
+        "instruction": "Clean the duck. Rub the inside and outside evenly with 10g of salt and Sichuan peppercorns that have been heated in a wok. Marinate for 5 hours.",
+        "step_number": 1
+      },
+      {
+        "image_url": "",
+        "instruction": "Place the duck in a pot with cold water. Add cinnamon bark, 2 star anise, ginger, green onions, and 30ml of cooking wine. Simmer gently for 30 minutes, then remove and drain thoroughly.",
+        "step_number": 2
+      },
+      {
+        "image_url": "",
+        "instruction": "Line the bottom of a wok with aluminum foil. Add 10g of tea leaves and 30g of brown sugar. Place a steaming rack on top and set the duck on the rack. Smoke over medium heat for 12 minutes until the skin is golden, oily, and glossy. Remove and let dry.",
+        "step_number": 3
+      },
+      {
+        "image_url": "",
+        "instruction": "Before serving, cut the duck into pieces. Steam for 10 minutes to soften.",
+        "step_number": 4
+      },
+      {
+        "image_url": "",
+        "instruction": "Serve with a dipping sauce of ginger and vinegar.",
+        "step_number": 5
+      }
+    ]
+  },
+  {
+    "slug": "wuxi-soy-braised-pork-ribs",
+    "title": "Wuxi Soy-Braised Pork Ribs",
+    "recipe_steps": [
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/wuxi-soy-braised-pork-ribs/s1.jpg",
+        "instruction": "Chop the ribs into segments. Place them in a pot with cold water, add ginger slices and 40ml of cooking wine. Blanch, then remove and rinse clean.",
+        "step_number": 1
+      },
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/wuxi-soy-braised-pork-ribs/s2.jpg",
+        "instruction": "Heat oil in a pot, add scallions, ginger, 2 star anise, and cinnamon bark; stir-fry until fragrant. Add the ribs and stir-fry. Add 50ml light soy sauce, dark soy sauce, cooking wine, 50g rock sugar, and 10ml red fermented bean curd sauce, and stir-fry until the color is coated.",
+        "step_number": 2
+      },
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/wuxi-soy-braised-pork-ribs/s3.jpg",
+        "instruction": "Add hot water until the ribs are submerged. Bring to a boil over high heat, then reduce to low heat and simmer for 80 minutes.",
+        "step_number": 3
+      },
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/wuxi-soy-braised-pork-ribs/s4.jpg",
+        "instruction": "Season with salt. Increase heat to high to reduce the sauce until it becomes thick and coats the ribs well. (The sauce should be thick enough to cling to the ribs; if it's too thin, it won't be proper sauce ribs.)",
+        "step_number": 4
+      },
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/wuxi-soy-braised-pork-ribs/s5.jpg",
+        "instruction": "Before serving, drizzle a little sesame oil to enhance the gloss, and sprinkle with chopped green onions.",
+        "step_number": 5
+      }
+    ]
+  },
+  {
+    "slug": "xiamen-ginger-duck",
+    "title": "Xiamen Ginger Duck",
+    "recipe_steps": [
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/xiamen-ginger-duck/s1.jpg",
+        "instruction": "Cut the duck into large chunks. Place them in a pot with cold water, add ginger slices and cooking wine, and blanch. Remove, rinse, and set aside.",
+        "step_number": 1
+      },
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/xiamen-ginger-duck/s2.jpg",
+        "instruction": "Cut 200g of old ginger into thick slices. Mince half of these slices.",
+        "step_number": 2
+      },
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/xiamen-ginger-duck/s3.jpg",
+        "instruction": "Add 80ml of sesame oil to the pot. Over low heat, fry the ginger slices until the edges curl and turn yellow, releasing the ginger aroma. (Ensure the ginger is thoroughly fried to infuse the flavor.)",
+        "step_number": 3
+      },
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/xiamen-ginger-duck/s4.jpg",
+        "instruction": "Add the duck chunks and stir-fry over medium heat for 5 minutes until the surface contracts.",
+        "step_number": 4
+      },
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/xiamen-ginger-duck/s5.jpg",
+        "instruction": "Pour in 500ml of rice wine (do not add water). Add 60ml of light soy sauce, 15ml of dark soy sauce, rock sugar, and Chinese angelica root (danggui).",
+        "step_number": 5
+      },
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/xiamen-ginger-duck/s6.jpg",
+        "instruction": "Bring to a boil over high heat, then reduce to low heat and simmer for 90 minutes, flipping twice halfway through.",
+        "step_number": 6
+      },
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/xiamen-ginger-duck/s7.jpg",
+        "instruction": "Increase heat to reduce the sauce until thick. Sprinkle with 10g of goji berries. Serve once the sauce coats the duck pieces.",
+        "step_number": 7
+      }
+    ]
+  },
+  {
+    "slug": "xian-gourd-crispy-chicken",
+    "title": "Xi'an Gourd-Shaped Crispy Chicken",
+    "recipe_steps": [
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/xian-gourd-crispy-chicken/s1.jpg",
+        "instruction": "Butcher and clean the young chicken, trim the claw tips, make an incision on the back to remove internal organs, and rinse thoroughly.",
+        "step_number": 1
+      },
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/xian-gourd-crispy-chicken/s2.jpg",
+        "instruction": "Bring water to a boil in a pot, add the whole chicken, blanch for 5 minutes, then remove and rinse off the scum.",
+        "step_number": 2
+      },
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/xian-gourd-crispy-chicken/s3.jpg",
+        "instruction": "In a clean pot with water, add the chicken, 2 star anise, 5g cinnamon bark, 2g Sichuan peppercorns, scallion segments, ginger slices, cooking wine, salt, and soy sauce.",
+        "step_number": 3
+      },
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/xian-gourd-crispy-chicken/s4.jpg",
+        "instruction": "Bring to a boil over high heat, then reduce to low heat and simmer for about 30 minutes until the chicken is 70-80% cooked. Remove and drain.",
+        "step_number": 4
+      },
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/xian-gourd-crispy-chicken/s5.jpg",
+        "instruction": "Place the chicken in a large bowl, add some of the original broth and spices, and steam over high heat for about 20 minutes until the chicken is tender. Remove the steamed chicken, drain the juice, and wipe the surface moisture dry with a clean cloth.",
+        "step_number": 5
+      },
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/xian-gourd-crispy-chicken/s6.jpg",
+        "instruction": "Pour rapeseed oil into a wok and heat to 70% hot. Hold the chicken by the drumstick and lower it into the oil to fry, first frying the body to set the shape.",
+        "step_number": 6
+      },
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/xian-gourd-crispy-chicken/s7.jpg",
+        "instruction": "Remove from the oil and drain when the skin is golden and crispy. Plate the whole chicken and serve with a dipping sauce made of 2g Sichuan peppercorns and 5g salt.",
+        "step_number": 7
+      }
+    ]
+  },
+  {
+    "slug": "xian-lamb-paomo",
+    "title": "Xi'an Lamb Paomo",
+    "recipe_steps": [
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/xian-lamb-paomo/s1.jpg",
+        "instruction": "Prepare the steamed buns (mo bing) by rinsing them, then add appropriate water or stock.",
+        "step_number": 1
+      },
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/xian-lamb-paomo/s2.jpg",
+        "instruction": "Choose the cooking method based on the staple food: boil/steam/stir-fry/braise.",
+        "step_number": 2
+      },
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/xian-lamb-paomo/s3.jpg",
+        "instruction": "Prepare side dishes/toppings: Cut vegetables and meats and season.",
+        "step_number": 3
+      },
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/xian-lamb-paomo/s4.jpg",
+        "instruction": "Cook the mo bing by boiling/steaming/stir-frying to the desired consistency, then add the side dishes/toppings.",
+        "step_number": 4
+      },
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/xian-lamb-paomo/s5.jpg",
+        "instruction": "Season and toss to combine. Add salt, soy sauce, etc., to taste.",
+        "step_number": 5
+      },
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/xian-lamb-paomo/s6.jpg",
+        "instruction": "Plate the dish and garnish with 10-15g of chopped scallions/cilantro.",
+        "step_number": 6
+      }
+    ]
+  },
+  {
+    "slug": "xian-white-soup-mutton",
+    "title": "Xi'an White Soup Mutton",
+    "recipe_steps": [
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/xian-white-soup-mutton/s1.jpg",
+        "instruction": "Soak 500g lamb shoulder and lamb bones in water for 4 hours to remove blood, changing the water twice during this time.",
+        "step_number": 1
+      },
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/xian-white-soup-mutton/s2.jpg",
+        "instruction": "Place 800g lamb and 500g lamb bones in a pot with cold water. Bring to a boil over high heat, skimming off the scum. Boil for about 10 minutes, then remove.",
+        "step_number": 2
+      },
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/xian-white-soup-mutton/s3.jpg",
+        "instruction": "In a separate clay pot, add plenty of fresh water. Add the 800g lamb, 500g lamb bones, scallion segments, ginger slices, 3g Sichuan peppercorns, star anise, and cinnamon bark.",
+        "step_number": 3
+      },
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/xian-white-soup-mutton/s4.jpg",
+        "instruction": "Bring to a boil over high heat, then reduce to the lowest heat to maintain a gentle simmer. Cook for about 2.5 hours until the 800g lamb is tender and the broth is clear. Remove the lamb and let it cool.",
+        "step_number": 4
+      },
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/xian-white-soup-mutton/s5.jpg",
+        "instruction": "Soften 50g vermicelli in warm water. Slice the cooled 800g lamb thinly. Chop 10g cilantro and 10g scallions.",
+        "step_number": 5
+      },
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/xian-white-soup-mutton/s6.jpg",
+        "instruction": "In a bowl, place the 50g vermicelli, then top with the sliced 800g lamb. Add a little salt and 2g white pepper.",
+        "step_number": 6
+      },
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/xian-white-soup-mutton/s7.jpg",
+        "instruction": "Pour in 800g of boiling lamb broth. Garnish with 10g cilantro and 10g scallions. Serve with moon-shaped flatbreads and sugar garlic.",
+        "step_number": 7
+      }
+    ]
+  },
+  {
+    "slug": "xianghe-meat-pie",
+    "title": "Xianghe-Style Meat Pie",
+    "recipe_steps": [
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/xianghe-meat-pie/s1.jpg",
+        "instruction": "Prepare a soft dough with warm water and let it rest for 30 minutes. Mix minced meat with green onion, ginger, light soy sauce, and sesame oil, adding water while stirring to create the filling.",
+        "step_number": 1
+      },
+      {
+        "image_url": "",
+        "instruction": "Wrap a large amount of filling in the large dough skin, sealing it like a baozi and then flattening it.",
+        "step_number": 2
+      },
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/xianghe-meat-pie/s2.jpg",
+        "instruction": "Pan-fry over low heat with the lid on until both",
+        "step_number": 3
+      },
+      {
+        "image_url": "",
+        "instruction": "sides are golden brown and the filling is fully cooked.",
+        "step_number": 4
+      }
+    ]
+  },
+  {
+    "slug": "xiangxi-bandit-chicken",
+    "title": "Xiangxi Bandit Chicken",
+    "recipe_steps": [
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/xiangxi-bandit-chicken/s1.jpg",
+        "instruction": "Debone and chop half a local chicken (approx. 500g) into small pieces. Rinse and drain well. Prep ingredients: cut 100g green pepper into chunks, slice 10g small red chilies, slice 15g ginger, smash 10g garlic, and cut 10g dried chilies into sections.",
+        "step_number": 1
+      },
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/xiangxi-bandit-chicken/s2.jpg",
+        "instruction": "Heat the pan until smoking, add 30ml oil, then add the chicken pieces. Stir-fry over medium-high heat for 5 minutes to evaporate moisture and render the fat from the skin until slightly browned. Add ginger, garlic, dried chilies, and small red chilies and stir-fry until fragrant. Splash 20ml cooking wine along the edge of the pan.",
+        "step_number": 2
+      },
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/xiangxi-bandit-chicken/s3.jpg",
+        "instruction": "Add 15ml soy sauce, 5ml dark soy sauce, and half a bowl of water. Cover and braise over medium-low heat for 10 minutes until the chicken is cooked through.",
+        "step_number": 3
+      },
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/xiangxi-bandit-chicken/s4.jpg",
+        "instruction": "Add the green pepper chunks and stir-fry over high heat for 2 minutes. Season with 3g salt. Reduce the sauce until thick, then remove from heat.",
+        "step_number": 4
+      }
+    ]
+  },
+  {
+    "slug": "xiangxi-bandit-duck",
+    "title": "Xiangxi Bandit Duck",
+    "recipe_steps": [
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/xiangxi-bandit-duck/s1.jpg",
+        "instruction": "Cut duck into small pieces. Blanch in cold water with ginger slices and 30ml cooking wine. Rinse and drain.",
+        "step_number": 1
+      },
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/xiangxi-bandit-duck/s2.jpg",
+        "instruction": "Heat oil in the wok. Add duck pieces and pan-fry over medium heat for 10 minutes until oil renders and surface is golden brown. Add ginger slices, garlic cloves, 30g dried chilies, 10g Sichuan peppercorns, and 30g bean paste. Stir-fry until fragrant. Splash in 20ml baijiu and stir. Add 40ml light soy sauce, 10ml dark soy sauce, and sugar.",
+        "step_number": 2
+      },
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/xiangxi-bandit-duck/s3.jpg",
+        "instruction": "Add enough water to cover the duck. Bring to a boil over high heat, then reduce to low heat and braise for 40 minutes.",
+        "step_number": 3
+      },
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/xiangxi-bandit-duck/s4.jpg",
+        "instruction": "Increase heat to reduce the sauce until thick. Garnish with 50g green garlic scapes, stir-fry to combine, and serve.",
+        "step_number": 4
+      }
+    ]
+  },
+  {
+    "slug": "xiangxi-cured-beef",
+    "title": "Xiangxi Cured Beef",
+    "recipe_steps": [
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/xiangxi-cured-beef/s1.jpg",
+        "instruction": "Soak 400g cured beef in warm water for 30 minutes to reduce saltiness, then steam for 20 minutes. (Note: Cured beef must be soaked and steamed first; direct stir-frying will result in a tough and overly salty texture.) Slice the steamed 400g cured beef into thin slices.",
+        "step_number": 1
+      },
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/xiangxi-cured-beef/s2.jpg",
+        "instruction": "Cut 15 dried chilies into segments. Cut 100g Chinese garlic sprouts into segments. Slice ginger and garlic.",
+        "step_number": 2
+      },
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/xiangxi-cured-beef/s3.jpg",
+        "instruction": "Heat oil in a wok. Add ginger, garlic, and 15 segments of dried chilies, stir-frying over low heat until fragrant. Add the 400g sliced cured beef and stir-fry over high heat for 2 minutes. Add 20ml cooking wine, 15ml soy sauce, and 5g white sugar, and stir to combine.",
+        "step_number": 3
+      },
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/xiangxi-cured-beef/s4.jpg",
+        "instruction": "Add 100g segments of Chinese garlic sprouts, stir-fry for 30 seconds, then serve.",
+        "step_number": 4
+      }
+    ]
+  },
+  {
+    "slug": "xiangxi-fern-root-cake",
+    "title": "Xiangxi Fern Root Cake",
+    "recipe_steps": [
+      {
+        "image_url": "",
+        "instruction": "Mix fern root starch with warm water to form a batter. Stir-fry over low heat in a pan until transparent and it forms a dough ball.",
+        "step_number": 1
+      },
+      {
+        "image_url": "",
+        "instruction": "Pour onto a cutting board to cool, then cut into pieces.",
+        "step_number": 2
+      },
+      {
+        "image_url": "",
+        "instruction": "Sauté sliced cured pork until oil renders. Add minced garlic and dried chili to stir-fry until fragrant. Add fern root cake pieces and stir-fry for 2 minutes.",
+        "step_number": 3
+      },
+      {
+        "image_url": "",
+        "instruction": "Season with light soy sauce and salt. Sprinkle with chopped green onions and remove from heat.",
+        "step_number": 4
+      }
+    ]
+  },
+  {
+    "slug": "xiangxi-grandma-pickled-veg",
+    "title": "Xiangxi Grandma's Pickled Vegetables",
+    "recipe_steps": [
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/xiangxi-grandma-pickled-veg/s1.jpg",
+        "instruction": "Soak 50g dried radish, 30g dried bean curd sticks, and 30g preserved mustard greens in warm water for 30 minutes until soft.",
+        "step_number": 1
+      },
+      {
+        "image_url": "",
+        "instruction": "Drain and squeeze out excess water, then finely mince each. Dice green and red chilies, mince 3 cloves of garlic, and mince ginger. Set aside.",
+        "step_number": 2
+      },
+      {
+        "image_url": "https://jimmyta0899.github.io/wokmaster-steps/steps/xiangxi-grandma-pickled-veg/s2.jpg",
+        "instruction": "Heat a small amount of oil in a wok. Add minced pork belly and stir-fry over medium-low heat until the fat renders and the meat turns golden. Add the minced ginger and garlic, stir until fragrant, then add the diced green and red chilies and stir-fry for 1 minute.",
+        "step_number": 3
+      },
+      {
+        "image_url": "",
+        "instruction": "Add the finely chopped three preserved vegetables, increase heat to high, and stir-fry quickly to distribute evenly and release the pickled aroma. Drizzle in 1 tablespoon soy sauce and sprinkle a little white sugar to enhance flavor. Stir-fry until well combined, then remove from heat.",
+        "step_number": 4
+      }
+    ]
+  }
+]
