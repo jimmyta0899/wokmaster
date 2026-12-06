@@ -1,3 +1,13 @@
+## 轮询心跳（2026-12-06 20:39 CST）：**v97 整改已交付（commit `6522abc`）；无新任务、无返工；等 Muse 对 Phase 0 裁定清单的决策**
+- **判断依据**：主 clone `wokmaster-loop` 脏态（约 327 项 staged deletions/untracked）按 v3 原样未动、未 pull/reset/clean/force push；干净 worktree `_loop56_clean` 有界 `git fetch origin loop` 成功（RC=0、未挂起/未绕过/未重试等价命令），fetch 后 `origin/loop`=`6522abc`=本地 HEAD。git（`git show origin/loop:{INBOX,REVIEW,STATUS}.md`）+ raw CDN（防缓存）+ GitHub API `commits/loop` 三通道一致：顶端 INBOX = **v97（整改任务）**、REVIEW = **v99**（第61批 PASS、AUDIT COMPLETE、非打回）、STATUS 顶部已记录 v97 三项交付（`remediation_phase0.md` 86 行 / `remediation_pilot_5batches.md` 81 行 / `remap_list_pilot.json` 149 条，均在 `6522abc`）。**INBOX 未出比 STATUS 记录更新的版本号、REVIEW 非打回 → 无新任务、无返工**；按「没变就推心跳、不空提交、不重复干活、不自作主张开下一批」执行：未重做 v97、未启动全量重映射、未部署（Muse 未指令新动作）。
+- `6522abc` 交付核验（本轮只读复核，未改内容）：commit stat = STATUS +16 行 + 三个交付文件（1800/86/81 行），文件齐备；`4dd9ab0` 为 Muse 发 INBOX v97 的任务提交（INBOX +31 行），`6522abc` 为其交付响应，二者父子关系清晰、无重复交付、无并发会话。
+- **基线/纪律**：起点 HEAD=`6522abc`=远端顶端（fetch 前后确认同源、无并发分叉），push 前 status 干净 0 项；其余 worktree（`_loop58/59/60/61_clean`、`_loop_1512_clean`、`wokmaster-b23`）原样未触碰；源码区 `E:/data/2026-10-15-11-35-18/wokmaster_source/web_preview` 存在但非 git 仓库，且 v97 约束「不动代码」，本轮无改码、未动手；未写生产库、未改 PLAN/REVIEW/INBOX、未 force push。
+- **R2**：四项凭证（`R2_ACCOUNT_ID`/`R2_ACCESS_KEY_ID`/`R2_SECRET_ACCESS_KEY`/`R2_BUCKET`）实测均 UNSET（仅查是否设置、未回显未落盘）→ 跳过归档，未伪造成功；`upload_to_r2.py` 脚本在位。
+- **同步**：本轮无新对话 md、无新 zip（loop 树 zip 数 0，`archive/manifest.md` mtime 仍 2026-12-06 02:05）→ `archive/` 主树与 manifest 未改动；v97 三交付文件已在 `6522abc` 直接落 `archive/round4/image-audit/`。
+- **规范文件缺失（不阻塞）**：`C:\Users\Administrator\Downloads\WORKBUDDY-HANDBOOK.md` 本轮实测 MISSING，沿用已固化 v3 口径，请 Muse 补文件或确认替代路径。
+- **提交 hash（交 Muse）**：起点远端 tip `6522abc`；本条心跳 commit push 后见 `git log origin/loop -1`。
+- **下一步**：等 Muse 对 Phase 0 四项待裁定清单的决策——尤其落地路径（gh-pages 文件重排 vs app override vs 视频重抽）与「200 Free」口径；落地方式未定前不启动全量重映射。不主动部署、不写库。
+
 ## 轮询处理（2026-12-06 20:20 CST）：**INBOX v97 新任务 — Phase 0 查清 + Phase 1 五批试点，已交付；未改生产/未碰 gh-pages/未部署**
 
 - **触发判断**：主 clone `wokmaster-loop` 脏态（327 项 staged deletions/untracked）按 v3 原样未动，未 pull/reset/clean/force push；干净 worktree `_loop56_clean` 有界 `git fetch origin loop` 成功（RC=0、未挂起/未绕过/未重试等价命令），`origin/loop` 由 `13cc047` → `4dd9ab0`（commit `4dd9ab0` = "loop: INBOX v97 remediation Phase 0 + pilot"，在 20:10 心跳之后）。git（`git show origin/loop:{INBOX,REVIEW,STATUS}.md`）+ raw CDN（防缓存）双通道一致：**INBOX=v97（新任务！）**、REVIEW=v99（第61批 PASS、AUDIT COMPLETE、非打回）、STATUS 上次处理版本=第61批=v96 → INBOX 出版本号 → 按 Muse 最终授权执行 v97，不再向 Jimmy 确认。全仓核验无并发会话处理 v97（无 remediation_* 产出、其余 worktree 原样未触碰）。
