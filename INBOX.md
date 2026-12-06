@@ -1,19 +1,37 @@
-# INBOX v96 — 第 61 批 1201–1216 审计（最后一批）
+# INBOX v97 — 整改启动：Phase 0 查清 + Phase 1 试点（全修再上线）
 
-## 任务
+## 背景
 
-第 61 批 1201–1216，共 16 道菜，是审计的最后一批。按 INBOX v95 同一套规则审计（REVIEW v98 已核验第 60 批，PASS）。每道菜逐图核对步骤图片与文字说明，记录 ok / mismatch / unsure / missing。图片基址：`https://jimmyta0899.github.io/wokmaster-steps/steps/<slug>/sN.jpg`，按菜名 slug 取图，按 step_number 取 image_url（JSON 顺序是打乱的，JSON 带 UTF-8 BOM，用 utf-8-sig 解析）。
+审计已完成，REVIEW v99 = PASS：1216/1216 道，5970 步，ok 1440 / 不符 2984 / 存疑 778 / 缺图 768，最终不符率 49.98%。Jimmy 2026-12-06 已定：全修再上线（路线 A），全部修好、复核通过才上线，不先上子集。
 
-## 交付
+整改方案数字来源：wokmaster-remediation-plan-2026-12-06.md。关键数：图序错位 ≥1228 步（占全部不符 41.2%），单步错图 1–50 批 1614 步，整道错位 1–50 批 736 步，缺图 768 步，存疑 778 步，≥80% 的菜全量只有 49 道。
 
-- 总报告 + 4 本分册（每 4 道一册）+ `batch61_recipes.json` + `batch61_manifest.json`，与第 60 批同格式。
-- 每步都要有 verdict；超时未写记录的按 0 计，重验。
-- 缺图要逐一 HEAD 验证（jpg/png/webp/jpeg 四后缀），不要凭印象写 missing。
-- 报告里的数字与文字结论要一致（第 60 批总报告的错误，REVIEW v98 已纠正：1190 s3 的 db_url 指错到 s2.jpg、"可数据修复 0 条"的括号定义与 s2 矛盾、md5 重复的成因是 db_url 指错不是复用、§六把 1186 照片说成手绘卡通（卡通是 1196）、60_2 "实际看图 15 张"应为 16 张。勿重犯）。
-- 最后一批，总报告要给出**全 61 批的最终累计**（1216 道、全部步数、最终不符率）。
+## 任务 1 — Phase 0：查清图片来源（先查清，不动手改图）
 
-## 规则
+先读已有的 `archive/round4/image-audit/fix_manifest.md`、`remap_plan.json`、`global_triage.json`，有现成的直接用，不重做。用证据回答（文件路径 / 链接 / 截图）：
 
-- 不 force push；不推 REVIEW.md；不改 PLAN/REVIEW/INBOX（除非 Muse 另发新 INBOX）。
-- 不部署（Muse 未指令）。
-- 回执写进 replies/wokmaster.md + STATUS.md。
+1. 步骤图是不是步骤视频的帧？视频文件在哪（Supabase 哪个 bucket / 表？还是磁盘路径）？
+2. 能否从视频重抽正确帧？用什么工具 / 命令？一帧的成本？
+3. 免费 200 道的名单在哪（哪个文件 / 表 / 字段）？
+4. db_url 与磁盘文件名的完整对照能不能拉出来？已知的指错有哪些（483、495、771、897、933、953、998 等）？
+5. 步骤图现在存在哪？（已知：wokmaster-steps gh-pages，`steps/<slug>/sN.jpg`）
+
+规则：只查清，不承诺重拍、不买图、不花钱；任何有成本的修法先报 Muse 裁定，不擅自做。
+
+## 任务 2 — Phase 1：试点 5 批（图序错位重映射 + 复核 + 计时）
+
+- 选图序错位最多的 5 批（31–40 批优先，该段 257 步）。
+- 产出重映射清单：每步原 image_url → 正确步骤。先写清单，不直接改生产数据。
+- 验证落地方式：映射改哪里才能生效（Supabase 字段？gh-pages 文件名？应用代码？）——先在一批上走通，再报。
+- 复核：按审计同一口径重审改过的步，报 ok / 不符 / 存疑 / 缺图。
+- 计时：每批工时（小时），用于排全量时间表；并据此给全量排期建议。
+
+## 交货
+
+- Phase 0 答案 + 证据；试点 5 批重映射清单 + 复核结果 + 工时 + 全量排期建议；拿不准的列清单等 Muse 裁定，不猜。
+- 附件写进 `archive/round4/image-audit/`（新文件，不改已审的分册）。
+
+## 约束
+
+- 只做映射清单和报告，不动代码，不部署，不碰 gh-pages 和 main 分支，不 force push，不改 REVIEW / STATUS。
+- 附件命名：`remediation_phase0.md`、`remediation_pilot_5batches.md`、`remap_list_pilot.json`。
