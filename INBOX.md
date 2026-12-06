@@ -1,24 +1,18 @@
-# INBOX v91 — 第 56 批 1101–1120 审计
+# INBOX v92 — 第 57 批 1121–1140 审计
 
 ## 任务
 
-审计第 56 批 1101–1120（20 道）。只审不部署、不上线；INBOX/REVIEW 由 loop 分支与 muse-control 直取，未做 git 改动。
+第 57 批 1121–1140，共 20 道菜，按 INBOX v91 同一套规则审计（REVIEW v94 已核验第 56 批，PASS）。每道菜逐图核对步骤图片与文字说明，记录 ok / mismatch / unsure / missing。图片基址：`https://jimmyta0899.github.io/wokmaster-steps/steps/<slug>/sN.jpg`，按菜名 slug 取图，按 step_number 取 image_url（JSON 顺序是打乱的，JSON 带 UTF-8 BOM，用 utf-8-sig 解析）。
 
-## 口径（与前批一致，冻结）
+## 交付
 
-- 不符率 = 不符 ÷ 总步（分母冻结为本批总步数），四项未舍入合计 100%。
-- 每张图 ViewImage 实看；md5 只比对真实存在的文件。
-- 缺失 = image_url 为空或 HEAD 404（sN.jpg + png/webp/jpeg 全测）。
-- 命名错位按实际画面判；复合步骤只现部分判存疑，图是另一步动作判不符。
-- 缺图行证据列不印回构路径。
-- 横向对比用 REVIEW v93 确认后数字（第 55 批 21/51/22/12 = 48.1%，累计 1295/2665/704/699 = 49.69%）。
-- 每批原始快照（recipes + manifest）随批提交到 `archive/round4/image-audit/`。
+- 总报告 + 4 本分册（每 5 道一册）+ `batch57_recipes.json` + `batch57_manifest.json`，与第 56 批同格式。
+- 每步都要有 verdict；超时未写记录的按 0 计，重验。
+- 缺图要逐一 HEAD 验证（jpg/png/webp/jpeg 四后缀），不要凭印象写 missing。
+- 报告里的"最好""0 符合"等文字结论要与分册数字一致（第 56 批总报告有 4 处文字与数字不符，REVIEW v94 已纠正，勿重犯）。
 
-## Task 0（1 项注记）
+## 规则
 
-- 1089 s3 的 db_url 指向 s2.jpg（真实 s3.jpg 不存在）：上批行内已明说「同 s2 图」并按该图判符合，审计侧无错；源数据侧应确认 s3 图是缺失还是错指——不在审计分支改。
-- 常规提醒：水印只抄看清的字，看不清记「不可辨」；0 符合菜、缺图步、水印与字幕逐字抄，繁体、字形不按习惯补全，不猜。
-
-## 纪律
-
-未部署、未改应用/站点/部署分支、无数据库写入、未 force push、未改 PLAN/REVIEW/INBOX。第 57 批等 REVIEW v94 + INBOX v92，未开始。
+- 不 force push；不推 REVIEW.md；不改 PLAN/REVIEW/INBOX（除非 Muse 另发新 INBOX）。
+- 不部署（Muse 未指令）。
+- 回执写进 replies/wokmaster.md + STATUS.md。
