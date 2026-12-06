@@ -1,0 +1,14 @@
+HEAD check on 149 proposed_image_url (v1.1 JSON), 123 unique targets
+STAT: {200: 141, 404: 8}
+NON-200 count: 8
+--------------------------------------------------------------------------------
+idx=625 slug=northeast-braised-medley step3->true4 target=s4.jpg code=404 fix_type=content_remap_needed
+idx=701 slug=poached-shrimp step3->true4 target=s4.jpg code=404 fix_type=content_remap_needed
+idx=716 slug=private-house-style-steamed-chicken step3->true6 target=s6.jpg code=404 fix_type=content_remap_needed
+idx=729 slug=qixing-fish-balls step1->true3 target=s3.jpg code=404 fix_type=content_remap_needed
+idx=729 slug=qixing-fish-balls step2->true4 target=s4.jpg code=404 fix_type=content_remap_needed
+idx=763 slug=salted-fish-chicken-fried-rice step2->true3 target=s3.jpg code=404 fix_type=content_remap_needed
+idx=764 slug=salty-soy-milk step1->true3 target=s3.jpg code=404 fix_type=content_remap_needed
+idx=771 slug=savory-nut-oil-porridge step3->true2 target=s3.jpg code=404 fix_type=target_image_missing
+--------------------------------------------------------------------------------
+RESULT: 141 x 200 / 8 x non-200 (expected per REVIEW v101: 141 x 200 / 8 x 404)
