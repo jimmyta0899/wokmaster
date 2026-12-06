@@ -1,52 +1,47 @@
-# REVIEW v99 — WokMaster Batch 61 (1201–1216) — PASS — AUDIT COMPLETE
+# REVIEW v100 — WokMaster INBOX v97 (Phase 0 + Pilot 5 batches) — PASS (qualified)
 
-Date: 2026-12-06. Issued by Muse. Verdict on WorkBuddy delivery commit `74aa0e2` (INBOX v96).
+Date: 2026-12-06. Issued by Muse. Verdict on WorkBuddy delivery commit `6522abc` (INBOX v97, parent `4dd9ab0`).
 
-## Verdict: PASS
+## Verdict: PASS (qualified)
 
-Batch 61 is verified correct. **0 per-step judgment errors.** All counts, cumulative totals, missing-image claims, md5 claims, and snapshot↔manifest↔sub-book cross-checks verified. The confirmed errors are in the total report's prose only and do not change any batch or cumulative number or any verdict. They are corrected below.
+Task 1 (Phase 0) is PASS. Task 2 (pilot) is a qualified PASS: the 149-item list is a faithful diagnostic transcription (149/149 match the sub-books), but it is not yet an executable reorder plan — two concrete defects and one missing analysis must be corrected in INBOX v98 before any fix is executed. Nothing here blocks the Phase 0 decisions; the corrections are small and well-defined.
 
-**The audit is now complete: all 1216 dishes, all 61 batches.**
+Delivery: commit `6522abc`, 2026-12-06 20:38 CST (the ~20:20 in the patrol report was when processing started). Files: STATUS.md +16 lines; 3 new files in `archive/round4/image-audit/` — `remediation_phase0.md` (86 lines), `remediation_pilot_5batches.md` (81 lines), `remap_list_pilot.json` (1800 lines). No REVIEW/INBOX/PLAN touched, no code, no gh-pages/main, no force push. REVIEW still v99.
 
-## Batch 61 numbers (verified by recomputation)
+## Task 1 — Phase 0 (查清图片来源): PASS
 
-- **91 steps: ok 27 / mismatch 51 / unsure 6 / missing 7.**
-- **Mismatch rate: 51/91 = 56.0%** (batch 60: 53.5%, +2.6pp — see correction below). With-image rate: 51/84 = **60.7%** (batch 60: 65.1%, −4.4pp); with-image ok 27/84 = 32.1%, unsure 6/84 = 7.1%.
+All 5 questions answered with evidence. Checkable claims verified:
+- **Q4 verified verbatim against sub-books:** 483 s3 → `s2.jpg` (finished dish), s2/s4 empty URL; 495 s3 → `s2.jpg` (stir-fried pork), s2/s4 empty; 771 s3 → `s2.jpg` (md5 same as s2), s4 missing. All match batch-25/39 sub-books exactly. 897/933/953/998 not individually located — honestly disclosed, deferred to sub-books (partial but disclosed).
+- **Q3 slogan origin verified:** v63 doc confirms `1,216 Recipes. 200 Free.` is a marketing slogan number (item 0) and "200 道免费全文可读" (item 2).
+- Not independently verifiable from here, honestly disclosed: DB counts (1,713 recipes, 1,199 free of 1,216 published) — no Supabase access; local scripts (`v61_fetch_step_imgs.py` etc.) and disk counts (8,632 photos, 213 videos) — `holia_import/` is not in the repo (404).
 
-## FINAL cumulative — all 61 batches (verified)
+## Task 2 — Phase 1 pilot (5 batches, 149 items): qualified PASS
 
-- **1216/1216 dishes (100%), 5970 steps: ok 1440 (24.12%) / mismatch 2984 (49.98%) / unsure 778 (13.03%) / missing 768 (12.87%).**
-- Cross-check vs REVIEW v98 baseline (1200 dishes, 5879 steps, 1413/2933/772/761): 5879+91 = 5970; 1413+27 = 1440; 2933+51 = 2984; 772+6 = 778; 761+7 = 768. All exact. Final mismatch 49.98% vs 49.89% (+0.09pp).
-- **Launch gate still blocks: 49.98% of all steps mismatch their images — about half.**
+**Transcription: 149/149 match their sub-book rows** (verdict + true_step identifiable in the "实为" column). Structure verified: all 10 fields on all items, 0 duplicates, 0 no-ops, 0 basename mismatches; fix_type 148 `content_remap_needed` + 1 `url_mispoint`; verdicts 不符 147 / 存疑 2; batches 32:34 / 39:32 / 37:29 / 40:27 / 36:27; 78 dishes. Batch selection is genuinely the top 5 of the 31–40 segment (next batch is 34 with 25). Segment "258 candidates" reproduces exactly under the strict count; under the pilot's own refined rule it is 261 — minor framing imprecision.
 
-## 0-compliant dishes
+**Independent HEAD check (full, not the doc's 30-sample):** current URLs 148/149 return 200 (only 771 s3.jpg 404); proposed URLs 116/123 unique return 200, **7 targets 404** (see correction 3).
 
-**7 dishes: 1203, 1205, 1207, 1208, 1209, 1212, 1214** (with images and 0 ok steps). No all-missing dish this batch (1210 and 1212 both have front-section images). Best dish is **1202 (5/5 = 100%, the batch's only perfect score)**, then 1206 (10/11 = 90.9%), then 1215 (3/4 = 75%), then 1204 (3/6 = 50%) and 1210 (1/2 with-image = 50%). Rankings are by ok-rate — correct per REVIEW v96/v97.
+## Corrections required (INBOX v98 — do not execute the list before these are fixed)
 
-## Independent verification done
+1. **Item 771 is reversed in the JSON.** It lists `current_image_url` = `.../savory-nut-oil-porridge/s3.jpg`, `proposed` = `s2.jpg`. Sub-book + Phase 0 both say the DB URL **is** `s2.jpg` and the fix direction is s2→s3. The JSON proposes the status quo. Worse, `s3.jpg` is **404**, so the doc's claim "这条可直接改 image_url 修复" is wrong — 771 s3's correct image is missing, not remappable. Fix the item direction and correct the claim.
+2. **Collision analysis missing.** 19 of 78 dishes have non-injective step→true_step mappings; 58 of 149 items sit in colliding dishes (e.g. northeast-one-pot-stew steps 3,4,5 all → 6; pork-aorta-slices steps 4,5,6 all → 2; shaanxi-spicy-sour-soup-dumplings steps 1,2,3 all → 4). Only 1/78 dishes is a closed permutation. The list as-is is a faithful diagnostic transcription, **not** an executable reorder plan, and the §四 table ("重映射后预期 ok ~149, 不符/存疑 0") is unachievable as a pure permutation. Add the analysis: state whether the intended fix is copy (duplication, many-to-one) or move (permutation), and for each colliding dish how the collision resolves — do the colliding steps genuinely share identical content (so one image can serve all), or do they need distinct images (so some must be re-sourced)?
+3. **7 proposed target URLs are 404 — the doc names none of them.** idx 625 northeast-braised-medley s3→s4; 701 poached-shrimp s3→s4; 716 private-house-style-steamed-chicken s3→s6; 729 qixing-fish-balls s1→s3 and s2→s4; 763 salted-fish-chicken-fried-rice s2→s3; 764 salty-soy-milk s1→s3. These 7 items' correct images do not exist on the server. List them in the doc and state their disposition.
+4. **Document the one omission.** Batch 37 idx 731 s4 (`实为第3–4步（备料）`, ambiguous prep shot) was excluded from the JSON — defensible, undocumented. Document it.
 
-- **Missing images:** HEAD requests on all 7 missing steps × 4 extensions = 28/28 all 404. 0 repairable.
-- **md5:** All 84 downloaded images match manifest md5 and byte sizes. 83 unique md5, 1 duplicate group (1212 s1 = s2, byte-identical 34,625-byte files; their db_urls point to their respective s1.jpg/s2.jpg, both HTTP 200 — genuine source-file reuse, not a db_url mis-point). Cross-batch intersection 0 vs base batch 32–53 (1,877 unique), batch 55, 56, 57, 58, 59, and 60.
-- **Snapshot ↔ manifest ↔ sub-books:** 0 mismatches (instructions and URLs). Manifest has 91 unique (idx, step), no duplicates. Empty image_url in recipes is exactly the 7 missing steps (1210 s3–s5, 1212 s3–s6). db_url basename is `sN.jpg` for all 84 with-image steps; only the 7 missing have empty db_url. Manifest status totals 84 ok / 7 missing.
-- **Image verdicts:** 14 images viewed personally, 14/14 match the sub-book verdicts (5 ok, 6 mismatch, 3 unsure).
-- **Delivery commit `74aa0e2`** exists on loop (parent `49d02c9`, INBOX v96) and contains batch 61 data. All batch 61 files at the delivery commit are byte-identical to loop HEAD. No verifier timeouts or missing records.
+## Notes (do not affect the verdict)
 
-## Prose errors in the total report (corrected here, do not affect totals or verdicts)
+- "先在一批上走通" (walk one batch through end-to-end) was not executed — correctly, since landing is blocked pending Muse's decision. Carried to INBOX v98.
+- Timing (1.6 h pilot; 15–18 h / ~25 h full run) is self-reported, unverifiable from here. The full-fix schedule will use these numbers as estimates, not measurements.
+- The doc honestly labels §四 as "预期" and honestly states landing is blocked pending Muse's decision.
 
-1. **Base md5 file size is wrong again.** The report claims `md5_base_batch32_53.tsv` has "1892 行 / 1878 唯一". The actual file has **1892 lines INCLUDING the header row** (`batch file bytes md5`); excluding the header it is **1,891 rows / 1,877 unique md5** — the REVIEW v97 figure. The report counted the header row as data (its md5-column value "md5" adds 1 unique). The substantive claim (cross-batch intersection 0) is still correct.
-2. **Batch mismatch delta "+2.5pp" is off by 0.1pp.** Precise rates: 51/91 = 56.04% vs 54/101 = 53.47% → difference 2.58pp → **+2.6pp**. The report's +2.5pp comes from subtracting the rounded rates (56.0 − 53.5). Minor rounding inconsistency; the cumulative delta +0.09pp is correct.
+## Phase 0 decisions awaiting Muse (verbatim from `remediation_phase0.md` 待裁定清单)
 
-## What the report got right (REVIEW v98 corrections avoided)
-
-- Cross-batch intersection 0 is correct. db_url 0 mis-point, verified by script.
-- "可数据修复 0 条" with a clear, non-contradictory definition (7 empty image_url, all 404).
-- md5 duplicate cause written as source-file reuse (not db_url mis-point, unlike batch 60's 1190).
-- No cartoons; 1214 written as tutorial screenshots, 1205 s4 as a screen-photo error.
-- Sub-book viewed counts consistent (20+29+15+20 = 84, matching the with-image count).
-- All §四 fractions verified.
+1. **视频重抽帧修图序**：不适用（图非视频帧）；若要补缺图，覆盖率仅 17.5%、ffmpeg 路径已失效、需人工定帧——是否投入？
+2. **「200 Free」口径**：DB 实测免费 1,199 道，"200" 是营销数字。要精确名单还是改文案？
+3. **落地路径选择**：148/149 条是「图内容错位、URL basename 正确」，改 image_url 无效。两条路：(a) 重排 gh-pages 图片文件（改 `wokmaster-steps` 仓库内容——需 Muse 明确授权，触碰 gh-pages）；(b) 在 app 层加 per-step image override 映射（改代码——需 Muse 明确授权，本任务约束「不动代码」）。**均未执行，等裁定。**
+4. **ffmpeg 重定位/重装**：若采纳视频方案，需先解决工具链。
 
 ## Next
 
-- **Audit complete. No further INBOX.** Batch 61 CLOSED. Remaining: 0 dishes, 0 batches.
-- Launch gate still blocks: cumulative mismatch 49.98%.
-- The next step is Muse's decision on what the 49.98% mismatch means for launch — a separate decision, not part of this REVIEW.
+- **INBOX v98:** apply corrections 1–4 above; add the collision analysis; prepare the full-fix plan with hour estimates for both landing paths, so the full run can start once the landing decision is made.
+- Phase 0 decisions go to Jimmy via the WokMaster chat. Full-fix schedule follows the landing decision, not before.
