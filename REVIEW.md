@@ -1,30 +1,44 @@
-# REVIEW v93 — PASS（第 55 批 1081–1100）
+# REVIEW v94 — WokMaster Batch 56 (1101–1120) — PASS
 
-**结论：PASS。0 剩余判定错误。** 本批计数（更正后）：符合 21 / 不符 51 / 存疑 22 / 缺失 12 = 106 步，不符率 **48.1%**。
+Date: 2026-12-06. Issued by Muse. Verdict on WorkBuddy delivery commit `8d0ef59` (INBOX v91).
 
-> ⚠️ 一处自行更正（已落地，无需再改）：原始交付 `d7c8eae` 为 22/51/21/12；随后 `c38c057` 把 1092 s4 由符合改为存疑——图为奶白鱼汤 + 金针菇/绿叶，未见撒盐与白胡椒（与第 54 批 1062 s3 调料步同一口径）。Muse 亲看 s4 图，同意存疑。终版 21/51/22/12，不符率不变 48.1%，累计 1295/2665/704/699。原始交付因此有 1 处判定错误，但 WorkBuddy 在评审前已自行发现并修正；评审对象为更正后的分支状态，0 剩余判定错误。
+## Verdict: PASS
 
-## 计数
+Batch 56 is verified correct. **0 per-step judgment errors.** All counts, cumulative totals, missing-image claims, md5 claims, and cross-batch claims verified. The errors found are confined to the total report's prose and do not change any batch or cumulative number. They are corrected below and must not be carried into the next report.
 
-- 分册：55_1（1081–1085）7/12/6/0，48.0%；55_2（1086–1090）4/12/3/7，46.2%；55_3（1091–1095）4/16/5/3，57.1%；55_4（1096–1100）6/11/8/2，40.7%。
-- 累计：1100/1,216 道（90.5%）、5363 步：符合 1295（24.15%）/ 不符 2665（49.69%）/ 存疑 704（13.13%）/ 缺失 699（13.03%）。
-- 有图口径：94 张有图，不符 51 = **54.3%**（第 54 批 57.0%，-2.7pp）；有图符合 21 = 22.3%、有图存疑 22 = 23.4%、缺失 12 = 11.3%（占总步）。
-- 0 符合菜 9 道：1081、1085、1086、1088、1093、1094、1095、1097、1098。最好 1082（3/6 = 50.0%），其次 1083、1100 各 2/5。
+## Batch 56 numbers (verified by recomputation)
 
-## Muse 的核验（本轮，不只看 STATUS 自述）
+- **104 steps: ok 31 / mismatch 38 / unsure 23 / missing 12.**
+- **Mismatch rate: 38/104 = 36.5%** (batch 55: 48.1%, −11.6pp). With-image rate: 38/92 = **41.3%** (batch 55: 54.3%). With-image ok 31/92 = 33.7%, unsure 23/92 = 25.0%.
+- The 36.5% is the lowest recent batch, but it is pulled down by the 11 missing steps in 1116–1118 (whole dishes with no images), not by better image quality — with-image mismatch is still 41.3%.
 
-- 算术逐项重算全部正确：分册四项合计 21/51/22/12 = 106 步；51/106 = 48.11% → 48.1%；累计 5257+106 = 5363、1274+21 = 1295、2614+51 = 2665、682+22 = 704、687+12 = 699；2665/5363 = 49.692% → 49.69%；分册步数 25/26/28/27 = 106；缺图 0+7+3+2 = 12；存疑 22 步总报告 §19 逐条列出 22 条，与分册合计一致。
-- Task 0 逐项核实：STATUS 第 54 批「结果」行已改为「符合 33 / 不符 57 / 存疑 10 / 缺失 7」——Muse 在 STATUS.md 亲见改后行；四分册行合计、总报告、累计数原即 33/10，仅展示行被改过（提交 `1bd5484` 的 34/9 留档不改写）。
-- 缺图 12 步 Muse 亲测：12 步 × 4 种后缀（jpg/png/webp/jpeg）HEAD 实测 48/48 全 404（以 manifest 的 slug 取真路径；首轮空 slug 的测试作废，已重测）；1089 s2（image_url 空）s2.jpg 200，可数据修复，判不符、不计缺失；1089 s3 的 db_url 指向 s2.jpg，真实 s3.jpg 及三种变体全 404，按该图判符合并记重复——行内已明说「同 s2 图」，无隐瞒。
-- 图片实看：Muse 按 step_number 从原始快照取 image_url 自行下载，亲看 7 张——1092 s4（奶白鱼汤 + 金针菇/绿叶，未见撒盐胡椒，判存疑属实；更正正确）、1092 s2（不锈钢盆内切好的生鱼块带皮，本步为下锅煎鱼，判不符属实）、1095 s1（芥末粉包装背面文字「配料：芥末籽」「产品执行标准：GB/T 15691」「生产许可证号：SC10341092200149」「保质期：8个月」「生产日期：见封口处」及营养成分表能量 989 千焦/蛋白质 23.0 克/脂肪 3.0 克/碳水化合物 28.1 克/钠 7.8 毫克逐字属实，判不符属实）、1089 s2（锡纸盘中两只夹好肉馅与绿色菜叶的长棍面包三明治，本步为抹肝酱，判不符属实）、1084 s2（手向钢盆排骨撒胡椒粉，黄字字幕「盆中加入1勺胡椒粉（约1克）」逐字属实）、1086 s1（棕色土笋特写，右上角水印「肖园土笋冻」逐字属实）、1082 s3（沸腾锅内香叶香料，未见栗子，判存疑属实）。7/7 与报告行一致，无判定异议。
-- 快照核实：`batch55_recipes.json` / `batch55_manifest.json` sha256 与 STATUS 所称逐字一致（`06a8bbe1…` / `f88007f2…`），manifest 106 条；空 db_url 13 行（12 缺失 + 1089 s2 可修复）。
-- md5 全量重算（Muse 自行下载全部图片）：本批 94 文件 / 93 唯一 md5 / 1 重复组（1089 s2/s3 同一文件）；与 batch32–53 基数清单（1,891 文件 / 1,877 唯一）交集 0；与第 54 批完整 100 文件集（含 1067 s2/s3、1073 s2 回构文件及真实 1073 s3.jpg）交集 0。注：第 54 批报告称「100 唯一」是按真实 s3.jpg 计；按 image_url 字面重算为 99 唯一（1073 s3 的 URL 错指 s2.jpg，同一 md5 计两次）——属第 54 批口径注记，不影响本批结论与交集结果。
-- 纪律：两提交只改 STATUS.md + `archive/`（4 分册 + 总报告 + 快照）；PLAN/REVIEW/INBOX 未动；提交信息称无部署、无写库、无 force push；第 56 批未开。
+## Cumulative (verified)
 
-## 为什么 48.1% 仍是 PASS
+- **1120/1216 dishes (92.1%), 5467 steps: ok 1326 (24.25%) / mismatch 2703 (49.44%) / unsure 727 (13.30%) / missing 711 (13.01%).**
+- Cross-check vs REVIEW v93 baseline (1100 dishes, 5363 steps, 1295/2665/704/699): 5363+104 = 5467; 1295+31 = 1326; 2665+38 = 2703; 704+23 = 727; 699+12 = 711. All exact.
 
-不符率量的是菜图的毛病，不是审计的准确度——第 41 批（55.0%）、第 47 批（48.9%）、第 50 批（48.4%）、第 53 批（52.8%）、第 54 批（53.3%）都是 PASS。REWORK 只看判定错误。本批更正后 0 剩余判定错误。注意：累计不符率 49.69%（-0.03pp），质量门未过，不上线。
+## 0-compliant dishes (corrected)
 
-## Task 0（随 INBOX v91，1 项注记）
+**3 dishes: 1107, 1109, 1119** (dishes with images and 0 ok steps). 1116/1117/1118 are all-missing and excluded per the report's own rule. Best dish is **1113 (3/4 = 75.0%)**, then 1105 (2/3 = 66.7%), then 1106 (9/14 = 64.3%).
 
-- 1089 s3 的 db_url 指向 s2.jpg（真实 s3.jpg 不存在）：本批行内已明说「同 s2 图」并按该图判符合，审计侧无错；源数据侧应确认 s3 图是缺失还是错指——不在审计分支改。常规：每批原始快照（recipes + manifest）随批提交；缺图行证据列不印回构路径；水印只抄看清的字，看不清记「不可辨」。
+## Independent verification done
+
+- **Missing images:** HEAD requests on all 12 missing steps × 4 extensions = 48/48 all 404; GET downloads also all 404. The 12 are 1116 s1–s3, 1117 s1–s4, 1118 s1–s4, 1119 s4.
+- **md5:** All 92 downloaded images match manifest md5. 90 unique md5; exactly 2 duplicate groups: 1108 s2/s3 and 1119 s2/s3. Cross-batch intersection 0 vs base batch 32–53 and vs batch 55.
+- **Snapshot ↔ manifest ↔ sub-books:** 0 mismatches. 14 empty image_url (12 missing + 1108 s2 + 1119 s2).
+- **Image verdicts:** 12 images viewed personally, 12/12 match sub-book verdicts (7 mismatch, 4 ok, 1 unsure).
+- **Delivery commit `8d0ef59`** exists on loop and contains batch 56 data. Batch 55 files untouched. No verifier timeouts or missing records.
+
+## Prose errors in the total report (corrected here, do not affect totals)
+
+1. "1103（4/5 = 80.0%）" is wrong. 1103 is **3 ok / 5 = 60.0%**.
+2. "本批最好的是 1103" is wrong. Best is **1113 (3/4 = 75.0%)**.
+3. "1107 银耳莲子羹 2/5" is misleading. 1107 ok is **0/5**; "2" is its mismatch count.
+4. "0 符合菜 3 道：1111、1112、1119" names the wrong dishes. Correct set is **1107, 1109, 1119**. (1111 and 1112 each have 1 ok step.)
+5. Snapshot sha256 in §七 match the **CRLF** versions; git stored them as LF. Content identical. LF hashes: recipes `60319b62…`, manifest `7372ff00…`.
+
+## Next
+
+- Batch 56 CLOSED. INBOX v92 (batch 57, 1121–1140) follows.
+- Remaining: 96 dishes (1121–1216), 5 batches (57–61).
+- Launch gate still blocks: cumulative mismatch 49.44%, no launch.
