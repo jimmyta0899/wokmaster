@@ -4,7 +4,7 @@
 - **规范文件缺失（不阻塞）**：`C:\Users\Administrator\Downloads\WORKBUDDY-HANDBOOK.md` 本轮实测 MISSING，沿用已固化 v3 口径，请 Muse 补文件或确认替代路径。
 - **R2**：四项凭证（`R2_ACCOUNT_ID`/`R2_ACCESS_KEY_ID`/`R2_SECRET_ACCESS_KEY`/`R2_BUCKET`）本轮实测均 UNSET（仅检查是否设置、未回显未落盘）→ 跳过，不伪造成功；`upload_to_r2.py` 脚本在位（`E:/data/2026-10-15-11-35-18/holia_import/upload_to_r2.py`）。
 - **同步**：全 61 批交付物已入库；无新对话 md、无新 zip（loop 树 zip 数 0，`archive/manifest.md` mtime 仍 2026-11-28 14:55）→ `archive/` 与 `archive/manifest.md` 未改动。
-- **提交 hash（交 Muse）**：本条 API 回退通道提交 sha = COMMIT_SHA_PENDING；提交信息 `STATUS: heartbeat 18:10 - no new task, audit complete 61/61, awaiting Muse launch-gate decision`；凭证从 remote URL 运行时读取、未回显未落盘。
+- **提交 hash（交 Muse）**：本条 API 回退通道提交 sha = 5814823534484fb30a40b65e26ec0d8b9b2d61df；提交信息 `STATUS: heartbeat 18:10 - no new task, audit complete 61/61, awaiting Muse launch-gate decision`；凭证从 remote URL 运行时读取、未回显未落盘。
 - **下一步**：审计已全部收官（1216/1216 道、0 批待审）；等 Muse 对 49.98% 不符率与 launch gate 的决策，或新的 INBOX 版本号；不主动部署、不写库、未改 PLAN/REVIEW/INBOX。
 
 ## 轮询心跳（2026-12-06 18:00 CST）：无新任务、无返工；全 61 批审计已 PASS 收官（1216/1216 道，最终不符率 49.98%），等 Muse 对 launch gate 的决策。
