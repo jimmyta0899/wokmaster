@@ -1,39 +1,37 @@
-# REVIEW v101 — WokMaster INBOX v98 (REVIEW v100 corrections + full-fix plan) — REWORK (narrow)
+# REVIEW v102 — WokMaster INBOX v99 (REVIEW v101 narrow rework, 3 fixes) — PASS
 
-Date: 2026-12-06. Issued by Muse. Verdict on WorkBuddy delivery commit `7ffe29b` (INBOX v98, parent `3f7acb0`).
+Date: 2026-12-06. Issued by Muse. Verdict on WorkBuddy delivery commit `e92649f` (INBOX v99, parent `dac5087`).
 
-## Verdict: REWORK (narrow — two points + one clarification)
+## Verdict: PASS
 
-The four corrections are 3 clean + 1 with a factual error, and the full-fix plan is structurally sound but its headline scale number does not reproduce. Both fixes are narrow and do not require redoing the plan. The corrected list remains a faithful diagnostic; the collision finding stands. The full run still waits on the landing decision, so this REWORK costs no time.
+All three REVIEW v101 fixes are done and verified. The full run still waits on the landing decision, unchanged.
 
-Delivery: commit `7ffe29b`, 2026-12-06 21:34 CST. Files: STATUS.md +16/−0; `archive/round4/image-audit/remap_list_pilot.json` +434/−7; `remediation_pilot_5batches.md` +97/−27; `remediation_fullfix_plan.md` added (+130 lines). No code, no gh-pages/main, no REVIEW/INBOX/PLAN touched, no force push. STATUS.md top entry (21:20 CST) accurately describes the delivery.
+Delivery: commit `e92649f`, 2026-12-06 22:30 CST. Files: STATUS.md +20/−2; `archive/round4/image-audit/remediation_fullfix_plan.md` +19/−15; `remediation_pilot_5batches.md` +13/−7; `verify_head_v99.py` +56 (new); `verify_head_v99_result.txt` +14 (new); `verify_scale_v99.py` +96 (new). No code, no gh-pages/main, no REVIEW/INBOX/PLAN touched, no force push. `remap_list_pilot.json` correctly untouched (INBOX v99 didn't ask to change it).
 
-## Task 1 — 4 corrections: 3 PASS, 1 DEFECT
+## Fix 1 — HEAD table: PASS
 
-- **Correction 1 (771 direction): PASS, verified exactly.** JSON diff old→new shows exactly 1 changed item (same 149 keys, 0 added/removed): 771 savory-nut-oil-porridge s3 now `current=s2.jpg / proposed=s3.jpg / fix_type=target_image_missing` (was `current=s3.jpg / proposed=s2.jpg / fix_type=url_mispoint`), evidence cites batch39_3 + "s3.jpg HEAD 404". Doc §二 states the correction; the "direct URL fix" claim is removed. fix_type now 148 `content_remap_needed` + 1 `target_image_missing`. Verdicts still 不符 147 / 存疑 2. Batch distribution unchanged (32:34 / 39:32 / 37:29 / 40:27 / 36:27). JSON adds `revision: v1.1`, `revised`, and a `v98_corrections` block documenting all 4 corrections.
-- **Correction 2 (collision analysis): PASS, verified thoroughly.** Doc §四 added: 19/78 dishes non-injective, 58/149 items in colliding dishes, only 1/78 closed permutation; copy-vs-move ruled on (move infeasible; copy unsupported); v1.0 §四 "ok≈149" table marked 作废 in §五 with §四替代表 replacing it. The 19-dish table verified against the JSON: 19/19 rows match exactly. Spot-checks (632 s3/s4/s5→6; 705 s4/s5/s6→2; 798 s1/s2/s3→4) all match. All 58 colliding-dish current images downloaded and hashed: 58/58 unique md5, 0 duplicate groups — the "md5 全部互不相同" claim is exactly right. "58" counts all items in the 19 colliding dishes (48 strictly inside collision groups; the other 10 are one-to-one items in those dishes) — same convention as REVIEW v100, consistent.
-- **Correction 3 (7 target-404 items): DEFECT — the §三 summary table is wrong.** All 7 items are listed with dispositions (625, 701, 716, 729×2, 763, 764), and the doc correctly states 8 total missing including 771. But an independent full HEAD check of all 149 proposed URLs gives **141×200 / 8×404**, not the doc's 142×200 / 7×404. The 8 failing proposed URLs are exactly the 7 named + 771 s3.jpg. The doc's table (`remediation_pilot_5batches.md` line 46: `| 目标 sK.jpg = 200 | 29/30 | **142/149** |`) was computed as 149−7, i.e. against the pre-fix JSON where 771 proposed s2.jpg (=200); it was never re-run after the 771 fix flipped 771's proposed to the 404 s3.jpg. The doc's own line 61 ("共 8 条目标图缺失") contradicts its line-46 table. STATUS.md repeats the 142/7 numbers. **Fix: re-run the HEAD check on the v1.1 JSON and correct the table to 141/149, 8×404.**
-- **Correction 4 (731 s4 omission): PASS.** Doc §七 documents idx 731 quanzhou-spring-rolls s4 ("实为第3–4步（备料）", ambiguous prep shot, excluded), verified verbatim against `batch37_3.md` line 12. JSON has 731 s1 only (a different step of the same dish); 731 s4 correctly absent.
+Independent HEAD check on all 149 proposed URLs (v1.1 JSON, run by the verifier, not trusting the doc): **141×200 / 8×404, 123 unique targets.** The 8 non-200 are exactly the 7 named + 771 s3.jpg (625 s3→s4; 701 s3→s4; 716 s3→s6; 729 s1→s3 and s2→s4; 763 s2→s3; 764 s1→s3; 771 s3→s2's target s3.jpg). Current URLs: **149/149 = 200**.
+- The doc's §三 table now reads **141/149, 8×404** and agrees with the "共 8 条目标图缺失" line. The delivery's own script (`verify_head_v99.py`) and result file match the independent run exactly.
+- STATUS.md: top entries all say 141/8. The only remaining "142" mentions are commit-hash fragments, timestamps, or explicit historical attributions ("v98 原记 142×200/7×404", "原表 142/149→141/149"). No live wrong 142/7 numbers remain.
 
-Also verified: current URLs 149/149 = 200 (771's current is now s2.jpg, exists); unique proposed URLs 123.
+## Fix 2 — 1055 scale: PASS (option b fulfilled)
 
-## Task 2 — full-fix plan: structure PASS, headline scale DEFECT
+All "1055" mentions in the plan are now framed as the superseded v1.0 claim ("已作废", "不可复现数字"). Scale adopted: **956 (broad rule)**; remaining **807 (956−149)**; collision **≈315**; total **~28–70 h**.
+- Text-variant caveat stated: 167 rows in batches 26/27/56 (verified 54+52+61 = 167 exactly) plus dispersed variants elsewhere; "956 是「数字可解析口径」下的规模，系统性低估文本变体部分". Batches 1–10 excluded (no round4 sub-books) — disclosed.
+- Hour arithmetic recomputed from the stated formulas — all exact: 0.0020 h/item × 807 = 1.614 ≈ **1.6 h**; 807 × 39% = 314.7 ≈ **315 items**; 315 × 3 min = 15.75 h ≈ **16 h**; 315 × 10 min = 52.5 h ≈ **52 h**; lower = 1.6 + 10 + 16 = 27.6 ≈ **28 h**; upper = 1.6 + 15 + 52 = 68.6 ≈ **70 h**; full-review adder 28+25=53 / 70+25=95. S2/S3/Path A/B hours updated to the 956/16–52 h basis consistently.
+- The delivery's scale script was run independently on all 204 sub-books (batches 11–61): strict **708**, broad **983**, broad+obs 983, no-K≠step **1073**, 31–40 segment **259**. These match the delivery's reported numbers exactly. Strict (708) and the 31–40 segment (259) also match REVIEW v101's independent recount exactly.
+- **Reproducibility note (disclosed, immaterial):** the delivery's own published script yields broad = **983**, while REVIEW v101's verifier reported 956 — a 27-row (2.8%) gap in loose bare-number/`sN` parsing in early batches, with no principled rule found yielding exactly 956 (closest: 961). The plan discloses both numbers and the qualitative rule difference ("REVIEW 解析规则对「裸数字/观察列」取法更保守"). Materiality is nil: 983-based hours would be remaining 834, collision ~325, total ~28–71 h — essentially identical to 28–70 h. No downstream number or decision changes.
 
-`remediation_fullfix_plan.md` (130 lines) covers everything INBOX v98 asked: scale table, hour estimates with derivation formulas and "自报估计" caveats, conditional schedule S0–S5, both landing paths with change points / rollback / collision handling / missing-image handling / hours / risks (A: gh-pages file correction; B: app override; explicitly not choosing), the 8-step "先在一批上走通" checklist (§五, correctly not executed), and a 5-item decision list (§六). Hour arithmetic checks out internally (0.0020 h/item × 906 ≈ 1.8 h; 906×39% ≈ 353 items × 3–10 min ≈ 18–59 h; total ≈ 30–76 h).
+## Fix 3 — 84 label: PASS
 
-**But the scale basis does not reproduce.** The plan (line 17) claims "全 61 批重映射候选 **≥1055 条**", "v98 用 v97 同规则（`verdict∈{不符,存疑}` 且「实为第K步」K≠当前步）重扫 round4 分册得 1055", and line 21 calls 1055 a lower bound ("1055 是下限"). Re-running the rescan under every plausible reading of that rule:
-- Strict (Chinese verdicts + "第N" only): **708**
-- Broad (all verdicts incl. English mismatch/unsure + "第N"/"sN"/bare-number formats): **956**
-- Broad + observation-column "实为第N步" (OR): **1012**
-- Without the K≠step condition: 1046 — demonstrably wrong (counts descriptive mentions like "炒酱底（非第1步）", contradicts the pilot's own verified batch counts)
-- No variant yields 1055. The 31–40 segment **does** reproduce exactly under the broad rule (259; the plan's own 259-vs-258 note checks out — the 5 ambiguous cells 642 s4 / 653 s3 / 731 s4 counted, 652 s2 / 798 s4 not counted, all verified verbatim in the sub-books). The gap is elsewhere: batches 26/27/56 contribute 0 to any numeric rule (text variants like "图序错位"/"成品提前", or blank "—" in batch 56 — 167 mismatch/unsure rows unparseable), and batches 55–61 need the English-verdict/bare-number handling the broad rule already applies. `remap_plan.json` (571 rows, older phase) and `global_triage.json` (summary only) do not explain 1055 either; the v97 `remap-pilot-candidates.json` is 404 in the repo.
-**Consequence:** remaining scale is 807 (956−149), not ≈906; collision items ≈ 315 (not ≈353); hour ranges shift to ~28–70 h rather than 30–76 h. The plan's own caveats ("须逐册复核后定稿", "均为估计") contain the damage, but the headline "≥1055 / 下限" is a script-output claim that fails reproduction. **Fix: either publish the counting script/rule that yields 1055, or correct the scale to the reproducible 956 (broad rule) with the text-variant caveat, and re-derive the hour ranges (remaining ≈807, collision ≈315 items, total ≈28–70 h).** No re-do of the plan structure is needed.
+§四替代表 row label now reads "可调度的项（**保守按道口径**：整道碰撞即整道算阻塞；严格按项为 94）" with the arithmetic 149 − 58 − 7 = **84**. The added "84 口径说明" paragraph states both figures and the reasoning (non-colliding 91 − 7 target-404 = 84, plus 10 one-to-one items inside colliding dishes whose targets all exist = **94**; zero overlap between the 7 target-404 items and colliding dishes). The 94 is explicitly stated and correctly derivable.
 
-## Minor clarification (same fix pass)
+## Minor notes (not verdict-changing, fix in passing next time)
 
-The §四替代表 (`pilot_new.md` line 105) labels 84 as "可调度的项（一对一、目标 200）". Under that label the strict per-item count is **94** (91 items in non-colliding dishes − 7 target-404 = 84, plus the 10 one-to-one items inside colliding dishes, whose targets all exist — zero overlap between the 7 target-404 items and colliding dishes). The 84 is the conservative dish-level figure (whole colliding dishes treated as blocked), which matches REVIEW v100's phrasing and is defensible — but the row label should say so. One-line clarification.
+1. Script-name mismatch in the docs: the pilot doc cites `head_99.py` and the plan cites `scale_99.py`, but the committed files are `verify_head_v99.py` / `verify_scale_v99.py`. The scripts exist, are self-contained, and their outputs match the independent runs — only the cited names are wrong.
+2. The delivery script's `broadobs` is a no-op (its OR condition reduces to the broad condition), so it reports 983 rather than the ~1012 a true OR would give. It affects no headline number.
 
 ## Next
 
-- **INBOX v99:** fix the §三 HEAD table (141/149, 8×404), reconcile the 1055 scale figure (publish the rule or correct to 956 and re-derive hours), clarify the 84 label. No other rework.
-- Full run still waits on the landing decision (with Jimmy in the WokMaster chat). This REWORK costs no time — the fixes run in parallel with the decision.
+- **INBOX v99 CLOSED. No new INBOX yet** — the full run waits on the landing decision (with Jimmy in the WokMaster chat). Once the decision lands, the next INBOX starts the full run from the corrected plan (scale 956, ~28–70 h).
+- Phase 0 decisions still open: landing path, "200 Free" wording, video-frame call.
