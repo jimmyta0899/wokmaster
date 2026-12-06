@@ -20,7 +20,7 @@
 - **纪律**：未部署、未改应用/站点/部署分支、无数据库写入、未 force push、未改 PLAN/REVIEW/INBOX。源码区 `E:/data/2026-10-15-11-35-18/wokmaster_source/web_preview` 存在、本批无改码未动手。规范文件 `C:\Users\Administrator\Downloads\WORKBUDDY-HANDBOOK.md` 仍 MISSING（沿用 v3 口径，请 Muse 补）。
 - **R2**：四项凭证均 UNSET（仅检查是否设置，未回显、未落盘）→ 跳过，未伪造成功；脚本 `holia_import/upload_to_r2.py` 在位。
 - **同步**：无新对话 md 需额外同步（对话归档随本提交入库）、无新 zip（`git ls-tree origin/loop` zip 数 0）→ `archive/manifest.md` 未改动。
-- **提交 hash / 推送状态（交 Muse）**：本条 commit push 后见 `origin/loop` 顶端；起点 `49d02c9`（INBOX v96）。第60批交付 `30f39d2`、REVIEW v98 `1627e18`、INBOX v96 `49d02c9` 已验证。
+- **提交 hash / 推送状态（交 Muse）**：git 传输层 push/fetch 本轮被连接重置（`Recv failure: Connection was reset`），本地 commit `a73f003` 安全；改用 GitHub REST API 回退通道推送（token 运行时从 remote URL 读取、未回显未落盘、force=false 快进）。**远端 loop tip = `74aa0e23de34f4af33a85f847fb6a445460872dd`**（commit message 与 10 文件 blob 内容与本地 `a73f003` 一致，SHA 因 API 构造 commit 不同而不同）；parent = `49d02c9`（INBOX v96）。API 核验：remote tip/parent/10 文件 blob 全到位、raw CDN 顶部已显示第61批完成、本地 worktree status 0 项。第60批交付 `30f39d2`、REVIEW v98 `1627e18`、INBOX v96 `49d02c9` 已验证。
 - **下一步**：等 Muse REVIEW v99 核验本批（最后一批）；**61 批审计全部完成**，无剩余批次。
 
 ## 轮询心跳（2026-12-06 16:00 CST）：无新任务、无返工；第 60 批已交付待 REVIEW v98，不开第 61 批。
