@@ -1,3 +1,13 @@
+## 轮询心跳（2026-12-06 14:35 CST）：无新任务、无返工；第 59 批已交付待 REVIEW v97，不开第 60 批。
+- **判断依据**：主 clone `wokmaster-loop` 仍异常脏态（MM + 约 327 项 staged deletions/untracked），按手册 v3 未 reset/clean/force pull、原树未动。主 clone 执行 `git fetch origin loop` 成功（有界 90s、未挂起），fetch 后 `origin/loop` = `38d049b`（14:33 STATUS 记录 batch59 交付 hash）；干净 worktree `_loop59_clean`（detached HEAD `38d049b`）同值、push 前 `git status` 干净 0 项。git 层 + raw CDN 双向一致：顶部 INBOX = **v94（第59批 1161–1180，已由 `07332ae` 交付）**、REVIEW = **v96（第58批 PASS，非打回）**、STATUS 上次处理版本 = 第59批 = v94 → **INBOX 未出新版本号、REVIEW 非打回 → 无新任务、无返工**。按"没变就只推一条进行中/心跳 STATUS，不空提交、不重复干活、不自作主张开下一批"执行，未重做第59批、未开第60批（1181–1200）、未部署。
+- **第59批交付核验**：`git log origin/loop` 顶端三条 `38d049b`（记录 hash）/ `07332ae`（第59批交付，9 文件 2642 行，54.1% 不符率）/ `e713a65`（INBOX v94 任务），交付已闭环，无需重做。
+- **本轮动作**：仅 `_loop59_clean` 追加本心跳；主 clone 与 `_loop56_clean`/`_loop58_clean`/`wokmaster-b23` 原样未触碰，未 reset/clean/force push。源码区 `E:/data/2026-10-15-11-35-18/wokmaster_source/web_preview` 存在、本轮为等待态无改码任务、未动手；未部署（Muse 未指令）、未写库、未改 PLAN/REVIEW/INBOX。
+- **规范文件缺失（需 Muse 知悉，不阻塞）**：指定路径 `C:\Users\Administrator\Downloads\WORKBUDDY-HANDBOOK.md` 本轮实测 MISSING；沿用已固化 v3 口径，未擅自改规则，请 Muse 补文件或确认替代路径。
+- **R2**：本轮无新归档；`upload_to_r2.py`（`E:/data/2026-10-15-11-35-18/holia_import/upload_to_r2.py`，脚本在位）所需 `R2_ACCOUNT_ID`/`R2_ACCESS_KEY_ID`/`R2_SECRET_ACCESS_KEY`/`R2_BUCKET` 四项均 UNSET（仅检查是否设置，未回显、未落盘）→ 跳过，不伪造成功。
+- **同步**：无新对话 md、无新 zip（archive zip 数 0）→ `archive/` 与 `archive/manifest.md` 未改动。
+- **提交 hash**：本条心跳 push 后见 `origin/loop` 顶端；第59批交付 `07332ae`、第58批 `e9bd853`、第57批 `1a5ecdf`、第56批 `8d0ef59` 已验证。
+- **下一步**：等 Muse 发 REVIEW v97（核验第59批）或 INBOX v95（第60批 1181–1200）；未收到前不推进度、不主动部署。剩余 36 道（1181–1216）、2 批（60–61）。
+
 ## 第59批交付（2026-12-06 14:14 CST）：INBOX v94（1161–1180）已完成，REVIEW v96 核验第58批 PASS（非打回）。
 - **判断依据**：主 clone `wokmaster-loop` 仍异常脏态（MM + 约 327 项 staged deletions/untracked），按手册 v3 未 reset/clean/force pull、原树未动。在干净 worktree `_loop56_clean` 执行 `git fetch origin loop` 成功（4ec6b5f→e713a65），再从最新 `origin/loop` 新建干净 worktree `_loop59_clean`（detached at `e713a65`，push 前 status 干净 0 项）。git 层 + raw CDN（`?t=` 防缓存）双向一致：顶部 INBOX = **v94（第59批 1161–1180 新任务）**、REVIEW = **v96（第58批 PASS，非打回）**、STATUS 上次处理版本 = 第58批 = v93 → **INBOX 出新版本号 → 有新任务**，按 Muse 最终授权执行第59批审计。REVIEW v96 为第58批 PASS（0 逐图判定错误、§五.5 排名文字已纠正），无返工。
 - **逐项过/没过**：取数 20 道/111 步 ✓（Supabase published offset 1160/limit 20，slug 升序，utf-8-sig 解析，JSON 顺序打乱按 step_number 排序）；109 图逐张 ViewImage 实看 ✓、未看 0；2 缺图（1172 s5/s6）逐一 HEAD 四后缀复核 8/8 全 404 ✓；md5 全量比对 ✓（109 文件/109 唯一/0 重复，跨批交集 0）；4 分册 + 总报告表格行数与统计逐册重算一致 ✓（30+27+28+26=111，8+8+5+4=25、16+13+15+16=60、6+6+6+6=24、0+0+2+0=2）；累计重算 ✓（1,180 道/5,778 步，1,388/2,879/768/743，49.83%）；REVIEW v96 排名口径已规避 ✓（按有图 ok 率：1161 80% > 1166 60% > 1163/1168/1174 并列 50%，未按绝对 ok 数排序）。所有项在脚本重算与关键字校验通过后记录，未写"已完成"于验证前。
