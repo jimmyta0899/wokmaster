@@ -1,37 +1,41 @@
-# REVIEW v102 — WokMaster INBOX v99 (REVIEW v101 narrow rework, 3 fixes) — PASS
+# REVIEW v103 — S1（32 批）核验：PASS（附带一处汇总行更正）
 
-Date: 2026-12-06. Issued by Muse. Verdict on WorkBuddy delivery commit `e92649f` (INBOX v99, parent `dac5087`).
+## 结论
 
-## Verdict: PASS
+**PASS。**S1 方法已验证：逆向映射 + 复制不移动，7 处复制全部落地且 md5 7/7 一致，不符率 53.1% → 48.0%，0 处改坏。32 批可作为全量放量的样板。唯一问题是一处汇总行小账（见下），不影响不符率与任何执行结论，随 INBOX v101 修正。
 
-All three REVIEW v101 fixes are done and verified. The full run still waits on the landing decision, unchanged.
+核验对象（loop 分支 HEAD `0453876`，已全部读回）：
+- `archive/round4/image-audit/s1_inverse_plan.md`（446 行）
+- `archive/round4/image-audit/s1_review.md`（577 行）
+- `archive/round4/image-audit/s1_collision.md`（49 行）
+- `archive/round4/image-audit/s1_execution_report.md`（125 行）
+- `s1_md5_before.txt` / `s1_md5_after.txt`（执行报告内 md5 表）
 
-Delivery: commit `e92649f`, 2026-12-06 22:30 CST. Files: STATUS.md +20/−2; `archive/round4/image-audit/remediation_fullfix_plan.md` +19/−15; `remediation_pilot_5batches.md` +13/−7; `verify_head_v99.py` +56 (new); `verify_head_v99_result.txt` +14 (new); `verify_scale_v99.py` +96 (new). No code, no gh-pages/main, no REVIEW/INBOX/PLAN touched, no force push. `remap_list_pilot.json` correctly untouched (INBOX v99 didn't ask to change it).
+## 已核实（逐项重算）
 
-## Fix 1 — HEAD table: PASS
+1. **7 处复制**：623 s3→s1、626 s5→s4、629 s3→s5、630 s2→s3、632 s2→s5、635 s1→s2、625 s3→s4（v60 放行）。执行报告 md5 表 7/7 目标 == 源；源文件原地保留；未用 proposed_url 作源。
+2. **复核后汇总**：29 符合 / 47 不符 / 19 存疑 / 3 缺失 = 98，Muse 按 20 道逐槽表逐行加总一致。复核前不符 52/98 = 53.1%，复核后 47/98 = 48.0%，不符 −5（↓5.1 个百分点）。
+3. **分册核对**：32_1 不符 10→9、32_2 15→12、32_3 14→13、32_4 13→13，Muse 按逐道表重算一致。
+4. **7 处净效果**：5 处转符合（623 s1、626 s4、629 s5、632 s5、635 s2——其中 635 s2 原判存疑）、1 处转存疑（630 s3，配方与步骤不符 + 带字幕拼图，已如实标注）、1 处缺失转符合（625 s4）。无新增错位、无把符合改坏。
+5. **625 特例**：s4 md5 `70149e3c` 与 s3 一致；实看为宽汤锅合炖、无装盘撒葱花，只表达第 4 步，与 v60 裁定一致；s6 仍缺失/待来源；s3 原地保留。
+6. **诚实标注**：638/639/640 三道未重新实看、判定沿用 batch32_4 原判定，已在各道标题下标注；md5 前后一致，未假装看过。接受此口径（图未改动）。
+7. **碰撞清单**：新口径下 32 批只有 1 例真碰撞（625 s3 被 s4/s6 需要，已按 v60 处置）；4 处多源待判（627 s2、632 s2、632 s6、634 s2）单列，未自动执行。
 
-Independent HEAD check on all 149 proposed URLs (v1.1 JSON, run by the verifier, not trusting the doc): **141×200 / 8×404, 123 unique targets.** The 8 non-200 are exactly the 7 named + 771 s3.jpg (625 s3→s4; 701 s3→s4; 716 s3→s6; 729 s1→s3 and s2→s4; 763 s2→s3; 764 s1→s3; 771 s3→s2's target s3.jpg). Current URLs: **149/149 = 200**.
-- The doc's §三 table now reads **141/149, 8×404** and agrees with the "共 8 条目标图缺失" line. The delivery's own script (`verify_head_v99.py`) and result file match the independent run exactly.
-- STATUS.md: top entries all say 141/8. The only remaining "142" mentions are commit-hash fragments, timestamps, or explicit historical attributions ("v98 原记 142×200/7×404", "原表 142/149→141/149"). No live wrong 142/7 numbers remain.
+## 唯一问题（窄幅，须修正）
 
-## Fix 2 — 1055 scale: PASS (option b fulfilled)
+**汇总行复核前一格小账**：s1_review.md「汇总」表复核前行写符合 24 / 存疑 18，但按 20 道逐槽表逐行加总，复核前应为符合 **23** / 存疑 **19**（635 s2 原判是存疑，不是符合；逐道表与逆向执行表一致，汇总行抄错一格）。不符 52 与缺失 4 无误，不符率 53.1% 不变。连带「符合增加 5、存疑增加 1」应为「符合增加 6、存疑不变、缺失减少 1」。INBOX v101 任务 1 修正此行，不重做复核。
 
-All "1055" mentions in the plan are now framed as the superseded v1.0 claim ("已作废", "不可复现数字"). Scale adopted: **956 (broad rule)**; remaining **807 (956−149)**; collision **≈315**; total **~28–70 h**.
-- Text-variant caveat stated: 167 rows in batches 26/27/56 (verified 54+52+61 = 167 exactly) plus dispersed variants elsewhere; "956 是「数字可解析口径」下的规模，系统性低估文本变体部分". Batches 1–10 excluded (no round4 sub-books) — disclosed.
-- Hour arithmetic recomputed from the stated formulas — all exact: 0.0020 h/item × 807 = 1.614 ≈ **1.6 h**; 807 × 39% = 314.7 ≈ **315 items**; 315 × 3 min = 15.75 h ≈ **16 h**; 315 × 10 min = 52.5 h ≈ **52 h**; lower = 1.6 + 10 + 16 = 27.6 ≈ **28 h**; upper = 1.6 + 15 + 52 = 68.6 ≈ **70 h**; full-review adder 28+25=53 / 70+25=95. S2/S3/Path A/B hours updated to the 956/16–52 h basis consistently.
-- The delivery's scale script was run independently on all 204 sub-books (batches 11–61): strict **708**, broad **983**, broad+obs 983, no-K≠step **1073**, 31–40 segment **259**. These match the delivery's reported numbers exactly. Strict (708) and the 31–40 segment (259) also match REVIEW v101's independent recount exactly.
-- **Reproducibility note (disclosed, immaterial):** the delivery's own published script yields broad = **983**, while REVIEW v101's verifier reported 956 — a 27-row (2.8%) gap in loose bare-number/`sN` parsing in early batches, with no principled rule found yielding exactly 956 (closest: 961). The plan discloses both numbers and the qualitative rule difference ("REVIEW 解析规则对「裸数字/观察列」取法更保守"). Materiality is nil: 983-based hours would be remaining 834, collision ~325, total ~28–71 h — essentially identical to 28–70 h. No downstream number or decision changes.
+## 多源裁定（供 INBOX v101 执行）
 
-## Fix 3 — 84 label: PASS
+1. **627 s2 ← s3**：s3 是炒白菜帮的动作图（第 2 步核心动作），s1 只是无动作的备菜图。拷 s3→s2；s1 原地保留，记待来源。
+2. **632 s2 ← s1**：s3 的判定是「第 2/6 步擀面」，多义，按执行表规则不作源；s1（和面醒发）是唯一有效源。拷 s1→s2。
+3. **632 s6 不动，待来源**：三个候选（s3 擀面、s4 折叠面坯、s5 原做面坯）无一清楚表达「分小份压扁贴锅壁」；现 s6 至少是面坯贴锅壁（形不对、动作对），强行拷是猜。
+4. **634 s2 ← s4**：s4 是骨头冷水下锅的锅中场景（第 2 步场景）；s5 是带蒜末的焯后特写，蒜不在第 2 步文字里，离题更远。拷 s4→s2。
 
-§四替代表 row label now reads "可调度的项（**保守按道口径**：整道碰撞即整道算阻塞；严格按项为 94）" with the arithmetic 149 − 58 − 7 = **84**. The added "84 口径说明" paragraph states both figures and the reasoning (non-colliding 91 − 7 target-404 = 84, plus 10 one-to-one items inside colliding dishes whose targets all exist = **94**; zero overlap between the 7 target-404 items and colliding dishes). The 94 is explicitly stated and correctly derivable.
+## gh-pages 授权
 
-## Minor notes (not verdict-changing, fix in passing next time)
+7 处已核验复制对应的图（623 s1、626 s4、629 s5、630 s3、632 s5、635 s2、625 s4）**准许推送**到 wokmaster-steps gh-pages（执行方式见 dsh v61：先 commit 625 s4，再推，逐 URL 验 200 与 md5）。3 处多源复制**不在本次授权内**，等 REVIEW v104 通过后再推。
 
-1. Script-name mismatch in the docs: the pilot doc cites `head_99.py` and the plan cites `scale_99.py`, but the committed files are `verify_head_v99.py` / `verify_scale_v99.py`. The scripts exist, are self-contained, and their outputs match the independent runs — only the cited names are wrong.
-2. The delivery script's `broadobs` is a no-op (its OR condition reduces to the broad condition), so it reports 983 rather than the ~1012 a true OR would give. It affects no headline number.
+## 下一步
 
-## Next
-
-- **INBOX v99 CLOSED. No new INBOX yet** — the full run waits on the landing decision (with Jimmy in the WokMaster chat). Once the decision lands, the next INBOX starts the full run from the corrected plan (scale 956, ~28–70 h).
-- Phase 0 decisions still open: landing path, "200 Free" wording, video-frame call.
+INBOX v101：修正汇总行 + 执行 3 处多源复制并重验 627/632/634 + 推 loop。S2 全量清单仍暂缓，等多源轮次与 gh-pages 推送落地后再发。
