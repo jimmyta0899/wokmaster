@@ -27,7 +27,7 @@ f710ff2cdf8858b0f8b2f32254a076e7  71306  northeast-braised-pork-bones/s2.jpg
 519884000e75b7fd626100536800be2a  98132  northeast-braised-pork-bones/s5.jpg
 214bdb7292b94faef5b0ce0d9f764290  53532  northeast-braised-pork-bones/s6.jpg
 01ac7829074583702caeef836bb125f7  45403  northeast-cabbage-and-vermicelli-stew/s1.jpg
-ddb088e69e8a032206a7be21bfa394c6  62779  northeast-cabbage-and-vermicelli-stew/s2.jpg
+7036dec1be67bfa40cce465b709b63c6  68259  northeast-cabbage-and-vermicelli-stew/s2.jpg
 7036dec1be67bfa40cce465b709b63c6  68259  northeast-cabbage-and-vermicelli-stew/s3.jpg
 50bb758e828a0c39ade6a3ce75d17232  72299  northeast-cabbage-and-vermicelli-stew/s4.jpg
 3bbf96cc88c63eba775e1d3b1b793d3b  151867  northeast-cabbage-rice-wraps/s1.jpg
@@ -51,7 +51,7 @@ d9da412db885c301a96f9ba092c3ff3a  68585  northeast-dough-drop-soup/s2.jpg
 29c5367e7237bb43d01dd65277365e17  46232  northeast-dough-drop-soup/s4.jpg
 50f2149e78a22970ea3b7acf62e35515  75518  northeast-dough-drop-soup/s5.jpg
 70a5525a55b41cc720713631f0a010c4  67043  northeast-one-pot-stew/s1.jpg
-4cd7e605bb4d4536f8066a06fa8b27c7  91096  northeast-one-pot-stew/s2.jpg
+70a5525a55b41cc720713631f0a010c4  67043  northeast-one-pot-stew/s2.jpg
 4f12a8f6cfa91671802c4d8e8eb13639  81074  northeast-one-pot-stew/s3.jpg
 b2e04bcc7f7d46ec073399b80add39b2  86673  northeast-one-pot-stew/s4.jpg
 4cd7e605bb4d4536f8066a06fa8b27c7  91096  northeast-one-pot-stew/s5.jpg
@@ -61,7 +61,7 @@ ce6541271837bf972dd44802c669b31f  95182  northeast-peanut-flour-dumplings/s1.jpg
 ff512617080fd9f0f80ff216f1e7fb26  119641  northeast-peanut-flour-dumplings/s2.jpg
 7c83269ad94716a98e6811c8ddb2ff2c  109998  northeast-peanut-flour-dumplings/s3.jpg
 79565b4488ed70f93bc3696799cad6ec  62909  northeast-pickled-cabbage-bone-stew/s1.jpg
-8cb59f0aed33ca2bba984d8d0a3f1848  57461  northeast-pickled-cabbage-bone-stew/s2.jpg
+260bf6edf8e6553b06be4813697747f8  62185  northeast-pickled-cabbage-bone-stew/s2.jpg
 2ce77a78116db176ec5cbffebcd7f3c4  73939  northeast-pickled-cabbage-bone-stew/s3.jpg
 260bf6edf8e6553b06be4813697747f8  62185  northeast-pickled-cabbage-bone-stew/s4.jpg
 052d27d69bf8e7f7ff2f45d70db26826  70796  northeast-pickled-cabbage-bone-stew/s5.jpg
