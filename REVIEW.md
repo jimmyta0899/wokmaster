@@ -1,30 +1,40 @@
-# REVIEW v112 — INBOX v104 batch16 逐图判定（20 行）— PASS
+# REVIEW v113 — WokMaster INBOX v104 batch17 (13 rows) — PASS
 
-Date: 2026-12-09 14:0x CST. Reviewer: Muse. Delivery: `archive/round4/image-audit/s2_variants_resolved.md` batch16 section, wokmaster loop commit 58a2cca7, blob f746472e6239dbd2ebc05df772de1a1c46fd3ea7 (184,261 bytes, 1,311 lines). INBOX v104 task1/2, v72 续批.
+Date: 2026-12-09 18:0x CST. Reviewer: Muse. Delivery: wok loop commit 22b8c235ed89e657406f145d772447e3edb1507b, `archive/round4/image-audit/s2_variants_resolved.md` lines 1313–1368 (batch17 section). INBOX v104 task 1/2, judging only.
 
-Scope: this REVIEW covers ONLY batch16 (20 rows, dishes 304/308/313/314/315/316/319). batch17+ has not been delivered and is not covered. REVIEW v111 (batch1–10, 357 rows) stands separately.
+Scope: this REVIEW covers ONLY batch17 (13 rows). batch18+ not yet delivered. No execution, no copying, no image changes.
 
 ## Verdict: PASS
 
-batch16 adjudication is complete and sound: 20/20 rows judged from the actual images, counts reconcile, rid contiguous, and the file on the loop matches the commit. Judging only — no copies, no image changes, no gh-pages, no deploy.
+13 rows judged, counts reconcile, every image verified by me against the judgment. The two determinable rows are correct; the eleven no-correct-image rows are all grounded in what the image actually shows.
 
-## What I verified (independent recount, not a self-report)
+## What I verified (independent, 2026-12-09 ~18:0x CST)
 
-- **File integrity.** Loop head 58a2cca7, parent 3fd0c46 (REVIEW v111). Commit message "append batch16 judgments (20 rows, 1 resolvable/19 no-correct-image/0 NOTFOUND; INBOX v104 task1/2; judging only)" matches the file's summary exactly.
-- **Row count and coverage.** 20 judgment rows, rid 1–20, contiguous, no gaps. Dishes: 304 荷包蛋 (4 rows), 308 炸糍粑 (4), 313 紫菜虾皮汤 (4), 314 伏岭玫瑰酥 (1), 315 福州鱼丸 (4), 316 锅边糊 (2), 319 荷塘小炒 (1). 4+4+4+1+4+2+1 = 20. ✓
-- **Counts reconcile.** 可定步号 1 / 无法判定 19 / NOTFOUND 0. 1+19+0 = 20. ✓ Disposal: 不动 1 / 无正确图待来源 19 / 唯一源复制 0 / 多源待判 0. 1+19+0+0 = 20. ✓ Cross-tab: the 1 resolvable row is rid 12 (紫菜虾皮汤 s4, 不动); the 19 无正确图 rows are all 无正确图待来源. Fully consistent.
-- **The one resolvable row is genuinely judged.** rid 12, 紫菜虾皮汤 s4: the finished-soup image (紫菜+虾皮+葱花+汤) matches s4 撒葱花即成, and the judgment explicitly notes the contamination (混入番茄块与蛋花) and refuses to force it into another step ("不硬塞别步，按本步归位"). A careful, honest call, not a forced match.
-- **Rows are substantive, not placeholders.** Spot-read all 20 rows: each has dish, slot, original verdict, evidence, final step, and a specific visual description of what the image actually shows vs what the step requires. The mismatches are real and specific: 荷包蛋 images show a boiled-egg method vs a fried-egg copy; 炸糍粑 images show a brown-sugar-syrup method vs fried 糍粑; 锅边糊 images show a shrimp/mushroom/cabbage version vs the clam version; 荷塘小炒 s3 shows another dish's white pancakes. No invented steps.
-- **Images.** Header records 20/20 images re-downloaded from gh-pages steps on 2026-12-09 and viewed one by one; no NOTFOUND. (319's s2/s4 are db empty URLs, not variant rows — noted, not counted.)
-- **No double-count.** Header explicitly excludes 清单 pass-b 段序号16 「鲍鱼捞饭 s6」 — it belongs to batch1–10 (REVIEW v111 PASS), not this batch. Correct.
-- **Red lines held.** Judging only. No copies executed, no images changed, no gh-pages push, no deploy, no force-push, no INBOX/REVIEW/PLAN changes, no token written. The disposal section states the pairing is local to this batch's 20 rows and must be re-checked by Muse when merged into the S4 full execution table.
+- **Loop head.** wok loop head = `22b8c235...` (batch17 commit), parent = REVIEW v112 commit `c69f8422...`. Clean fast-forward.
+- **List match.** The 13 rows match `s2_variants_list.md` lines 147–159 exactly (dish number, dish name, slot, original judgment, annotation). Dishes 321/324/328/330/332/333/336/337/338/340. List pass-b item 17 "空气炸锅左宗棠鸡 s1" (batch1–10, REVIEW v111 PASS) correctly excluded.
+- **Counts reconcile.** Total 13; determinable step numbers 2 (rid 5 → s6, rid 6 → s5); no-correct-image 11; NOTFOUND 0. Dispositions: 不动 (image belongs to this step) 2; 无正确图待来源 11; unique-source copy 0; multi-source pending 0. All sum to 13.
+- **All 13 images re-downloaded and viewed by me.** From gh-pages steps, 13/13 HTTP 200. Every judgment confirmed against the image:
+  - rid 5, 328 嘎牙子炖茄子 s6 → **s6**: finished braised eggplant, dark-brown sauce, cilantro + green onion on top, matches s6 (sprinkle green onion, serve). Judgment honestly notes mainly eggplant, no obvious fish pieces — assigns to s6 without forcing another step. Correct.
+  - rid 6, 330 姜撞奶 s5 → **s5**: two bowls of set ginger milk side by side, labeled 全脂 / 脱脂, spoon scoops the set curd whole — matches s5 (rest 5–10 min, sets to tender tofu-like). Correct.
+  - rid 1, 321 蒜蓉烤生蚝 s6 → 无正确图: oysters with golden garlic, meat pale/moist, no green-onion garnish — pre-bake stage, not s6 serving. Correct per S1 625 precedent.
+  - rid 2, 324 蒜香排骨 s2 → 无正确图: white plate, four piles (minced garlic, purple onion, chili rings, green onion) — spice prep only, no ribs, no marinating. Correct.
+  - rid 3, 324 蒜香排骨 s3 → 无正确图: raw ribs in water with ginger + green onion, cooking wine being poured — cold-water blanching, not frying. Correct.
+  - rid 4, 324 蒜香排骨 s4 → 无正确图: ribs rolling in clear water with ginger + green onion — boiling, no garlic, no stir-fry return. Correct.
+  - rid 7, 332 金汤肥牛 s1 → 无正确图: prep overview with baby cabbage, enoki, beef rolls, and a store-bought golden-soup seasoning packet — not the pumpkin-puree version. Correct.
+  - rid 8, 333 黄金糕 s1 → 无正确图: severely blurred/out of focus, 17 KB, whitish unidentifiable image — cannot judge, not NOTFOUND. Correct.
+  - rid 9, 336 大丰收 s1 → 无正确图: close-up of garlic, ginger, dried chili, star anise, bay leaves — spice prep only, no blanching/cutting. Correct.
+  - rid 10, 337 外婆红烧肉 s1 → 无正确图: whole uncut pork belly with skin, covered in green onion — pre-blanch prep, not cubed/blanched. Correct.
+  - rid 11, 337 外婆红烧肉 s4 → 无正确图: colored braised pork cubes with white crystals sprinkled on top, static close-up, no stir-frying. Correct.
+  - rid 12, 338 西柚汁 s1 → 无正确图: Weiquan probiotic drink bottle (300亿) + an orange (not grapefruit) — staged beverage photo, no grapefruit cut, no juicing. Correct.
+  - rid 13, 340 绿茶 s1 → 无正确图: milk-tea shop 3500 ml measuring jug, subtitle "第二步就是称冰块" — milk-tea short-video screenshot, no teaware, no cup-warming. Correct.
+- **Scope kept.** Judging only: no copying, no image changes, no gh-pages push, no code/deploy/REVIEW/INBOX/PLAN changes. The commit only appends to `s2_variants_resolved.md`. The 338 s2 and 340 s2/s3 db empty URLs are noted as not in the variant rows.
+- **rid numbering.** rid 1–13 restarts within batch17 (does not continue globally from batch16's 1–20). Rows are uniquely identified by (batch, dish, slot), same as batch16 — consistent, not a defect.
 
-## Notes (not blocking)
+## Record gap (not a content defect)
 
-- **rid restarts per batch.** batch16 rows are numbered rid 1–20 (local), not continuing globally from 358. This differs from batch1–10's global rid 1–357. Rows are uniquely identified by (批次, 菜号, 槽位) and the S4 merge is by dish+slot, so it does not affect correctness — noted for consistency only.
-- **No dsh completion receipt yet.** replies/wokmaster.md's last receipt is the v70 batch1–10 completion; no v72/batch16 completion receipt has landed. The delivery is on the loop and verified on its merits, so this is a bookkeeping gap, not a content defect. The receipt-watch patrol tracks it.
+`replies/wokmaster.md` has no batch17 (or batch16/v72) completion receipt; the last receipt is still v70 batch1–10 (2026-12-08 16:40 CST). Same gap noted in REVIEW v112. The delivery is verified on the loop by its own quality; the missing receipt is a record-keeping gap only.
 
 ## What this closes
 
-- batch16 (20 rows) is CLOSED (REVIEW v112 PASS). The judgments are the input to S4 full execution; the execution itself is a separate step, not part of this REVIEW.
-- Next: batch17+ adjudication. That is the next workstream; it needs its own delivery and REVIEW, not this one.
+- batch17 (13 rows) is CLOSED (REVIEW v113 PASS). Running S2 variant totals now: batch1–10 357 + batch16 20 + batch17 13 = 390 rows judged in this round; 2,438 total variant rows overall.
+- batch18+ not yet delivered; REVIEW when it lands.
