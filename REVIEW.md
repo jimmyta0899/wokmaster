@@ -1,31 +1,30 @@
-# REVIEW v111 — INBOX v104 batch1–10 逐图判定（357 行，part1–part10）— PASS
+# REVIEW v112 — INBOX v104 batch16 逐图判定（20 行）— PASS
 
-Date: 2026-12-09 09:0x CST. Reviewer: Muse. Delivery: `archive/round4/image-audit/s2_variants_resolved.md`, wokmaster loop head 7c9c3e4, blob 8ae4203c2387d8b9723f2d8631b0ee538b6815d6 (176,416 bytes). dsh v70 completion receipt (muse-control replies/wokmaster.md).
+Date: 2026-12-09 14:0x CST. Reviewer: Muse. Delivery: `archive/round4/image-audit/s2_variants_resolved.md` batch16 section, wokmaster loop commit 58a2cca7, blob f746472e6239dbd2ebc05df772de1a1c46fd3ea7 (184,261 bytes, 1,311 lines). INBOX v104 task1/2, v72 续批.
 
-Scope: this REVIEW covers ONLY the batch1–10 357-row adjudication (parts 1–10, rid 1–357). batch16+ has not started and is not covered. REVIEW v110 (batch15, 25 rows) stands separately.
+Scope: this REVIEW covers ONLY batch16 (20 rows, dishes 304/308/313/314/315/316/319). batch17+ has not been delivered and is not covered. REVIEW v111 (batch1–10, 357 rows) stands separately.
 
 ## Verdict: PASS
 
-The batch1–10 adjudication is complete and sound: 357/357 rows judged from the actual images, counts reconcile across all 10 parts, rid ranges are contiguous with no gaps, and the file on the loop is byte-identical to the dsh v70 receipt. Judging only — no copies, no image changes, no gh-pages, no deploy.
+batch16 adjudication is complete and sound: 20/20 rows judged from the actual images, counts reconcile, rid contiguous, and the file on the loop matches the commit. Judging only — no copies, no image changes, no gh-pages, no deploy.
 
-## What I verified (independent recount, not the receipt alone)
+## What I verified (independent recount, not a self-report)
 
-- **File integrity.** `archive/round4/image-audit/s2_variants_resolved.md`, blob 8ae4203c2387d8b9723f2d8631b0ee538b6815d6, 176,416 bytes — byte-identical to the dsh v70 completion receipt. Loop head 7c9c3e4 (part10 commit).
-- **All 10 parts present, rid contiguous.** Section headers: part1 rid 1–81 (line 474), part2 82–108, part3 109–135, part4 136–162, part5 163–189, part6 190–216, part7 217–243, part8 244–270, part9 271–297, part10 298–357. No gaps, no overlaps. Row count: 347 judgment rows in lines 500–1247 plus rid 1–10 (10 rows, lines ~483–499) = 357. Matches.
-- **Per-part counts match the commit messages (all 10).** Each part's "## 2. 汇总" table matches its loop commit message exactly:
-  - part1 81 = 27 / 52 / 2; part2 27 = 9 / 18 / 0; part3 27 = 7 / 20 / 0; part4 27 = 5 / 22 / 0; part5 27 = 4 / 23 / 0
-  - part6 27 = 14 / 12 / 1; part7 27 = 4 / 23 / 0; part8 27 = 8 / 19 / 0; part9 27 = 13 / 12 / 2; part10 60 = 7 / 53 / 0
-- **Grand totals reconcile.** 357 rows = 98 resolvable (可定步号) / 254 no-correct-image / 5 NOTFOUND. 98+254+5 = 357. ✓
-- **Part10 cross-tab fully reconciles.** 60 rows: 终判 sN 7 (s1 2, s2 1, s3 2, s5 2) / 无正确图 53; disposal 唯一源复制 1 / 多源待判 0 / 无正确图待来源 56 / 不动 3 / NOTFOUND 0. 7 = 不动 3 + 4 rows whose true step was identified (sN) but whose slot still lacks a correct image; 53 = 待来源 52 + 唯一源复制 1. All internally consistent.
-- **Rows are substantive, not placeholders.** Spot-read part1 (rid 11–41) and part10 (rid 298–313): each row has dish, slot, original verdict, evidence, final step, a specific visual description (what the image actually shows vs what the step requires), disposal class, and source slot where applicable. NOTFOUND rows (e.g. 叉烧 s2/s3) state the image download returned 404 and refuse to guess, per INBOX v104.
-- **dsh v70 completion receipt.** Confirms 357/357 complete, 10 segments appended with expected=readback_sha=recomputed triple-SHA checks (all equal), part10 60 rows 7/53/0, 8 key images (rid298/299/315/316/319/327/342/344) double-checked with zoom, total NOTFOUND 5 (叉烧 s2/s3、皮蛋豆腐 s3、老火靓汤 s1/s3). Receipt timestamp reads 2026-12-08 16:40 but part10 committed 2026-12-09 05:38 — dsh timestamps are unreliable; the content (commit 7c9c3e4, blob 8ae4203c, counts) matches the loop exactly, so the receipt is genuine. Timestamp noted, not blocking.
-- **Red lines held.** Judging only. No copies executed, no images changed, no gh-pages push, no deploy, no force-push, no INBOX/REVIEW/PLAN changes, no token written.
+- **File integrity.** Loop head 58a2cca7, parent 3fd0c46 (REVIEW v111). Commit message "append batch16 judgments (20 rows, 1 resolvable/19 no-correct-image/0 NOTFOUND; INBOX v104 task1/2; judging only)" matches the file's summary exactly.
+- **Row count and coverage.** 20 judgment rows, rid 1–20, contiguous, no gaps. Dishes: 304 荷包蛋 (4 rows), 308 炸糍粑 (4), 313 紫菜虾皮汤 (4), 314 伏岭玫瑰酥 (1), 315 福州鱼丸 (4), 316 锅边糊 (2), 319 荷塘小炒 (1). 4+4+4+1+4+2+1 = 20. ✓
+- **Counts reconcile.** 可定步号 1 / 无法判定 19 / NOTFOUND 0. 1+19+0 = 20. ✓ Disposal: 不动 1 / 无正确图待来源 19 / 唯一源复制 0 / 多源待判 0. 1+19+0+0 = 20. ✓ Cross-tab: the 1 resolvable row is rid 12 (紫菜虾皮汤 s4, 不动); the 19 无正确图 rows are all 无正确图待来源. Fully consistent.
+- **The one resolvable row is genuinely judged.** rid 12, 紫菜虾皮汤 s4: the finished-soup image (紫菜+虾皮+葱花+汤) matches s4 撒葱花即成, and the judgment explicitly notes the contamination (混入番茄块与蛋花) and refuses to force it into another step ("不硬塞别步，按本步归位"). A careful, honest call, not a forced match.
+- **Rows are substantive, not placeholders.** Spot-read all 20 rows: each has dish, slot, original verdict, evidence, final step, and a specific visual description of what the image actually shows vs what the step requires. The mismatches are real and specific: 荷包蛋 images show a boiled-egg method vs a fried-egg copy; 炸糍粑 images show a brown-sugar-syrup method vs fried 糍粑; 锅边糊 images show a shrimp/mushroom/cabbage version vs the clam version; 荷塘小炒 s3 shows another dish's white pancakes. No invented steps.
+- **Images.** Header records 20/20 images re-downloaded from gh-pages steps on 2026-12-09 and viewed one by one; no NOTFOUND. (319's s2/s4 are db empty URLs, not variant rows — noted, not counted.)
+- **No double-count.** Header explicitly excludes 清单 pass-b 段序号16 「鲍鱼捞饭 s6」 — it belongs to batch1–10 (REVIEW v111 PASS), not this batch. Correct.
+- **Red lines held.** Judging only. No copies executed, no images changed, no gh-pages push, no deploy, no force-push, no INBOX/REVIEW/PLAN changes, no token written. The disposal section states the pairing is local to this batch's 20 rows and must be re-checked by Muse when merged into the S4 full execution table.
+
+## Notes (not blocking)
+
+- **rid restarts per batch.** batch16 rows are numbered rid 1–20 (local), not continuing globally from 358. This differs from batch1–10's global rid 1–357. Rows are uniquely identified by (批次, 菜号, 槽位) and the S4 merge is by dish+slot, so it does not affect correctness — noted for consistency only.
+- **No dsh completion receipt yet.** replies/wokmaster.md's last receipt is the v70 batch1–10 completion; no v72/batch16 completion receipt has landed. The delivery is on the loop and verified on its merits, so this is a bookkeeping gap, not a content defect. The receipt-watch patrol tracks it.
 
 ## What this closes
 
-- batch1–10 357-row adjudication is CLOSED (REVIEW v111 PASS). The judgments are the input to S4 full execution; the execution itself is a separate step, not part of this REVIEW.
-- Next: batch16+ adjudication (per dsh v70, "从 batch16 起继续判定") has not started. That is the next workstream; it needs a fresh instruction, not this REVIEW.
-
-## Note (STATUS staleness, not blocking)
-
-The wok loop STATUS.md is still the 2026-12-07 01:30 heartbeat text and does not record the batch1–10 completion. The completion is recorded in the loop commits, the s2_variants_resolved.md file, and the dsh v70 receipt. STATUS should be updated to reflect it, but the delivery is real and verified without it.
+- batch16 (20 rows) is CLOSED (REVIEW v112 PASS). The judgments are the input to S4 full execution; the execution itself is a separate step, not part of this REVIEW.
+- Next: batch17+ adjudication. That is the next workstream; it needs its own delivery and REVIEW, not this one.
