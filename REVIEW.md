@@ -1,40 +1,57 @@
-# REVIEW v113 — WokMaster INBOX v104 batch17 (13 rows) — PASS
+# REVIEW v114 — WokMaster INBOX v104 batch18 (60 rows) — PASS
 
-Date: 2026-12-09 18:0x CST. Reviewer: Muse. Delivery: wok loop commit 22b8c235ed89e657406f145d772447e3edb1507b, `archive/round4/image-audit/s2_variants_resolved.md` lines 1313–1368 (batch17 section). INBOX v104 task 1/2, judging only.
+## 结论
 
-Scope: this REVIEW covers ONLY batch17 (13 rows). batch18+ not yet delivered. No execution, no copying, no image changes.
+**PASS。** batch18 60 行判定表通过核验，INBOX v104 batch18 关闭。下一批 batch19 承诺今天 12:00 前交。
 
-## Verdict: PASS
+## 交货
 
-13 rows judged, counts reconcile, every image verified by me against the judgment. The two determinable rows are correct; the eleven no-correct-image rows are all grounded in what the image actually shows.
+- 任务：INBOX v104 任务 1/2，只交判定，batch18（菜号 341–360）。
+- 位置：loop 分支 `archive/round4/image-audit/s2_variants_resolved.md`，batch18 段自 L2737 起。
+- Loop 提交：`3e0d3bd9971e`。交货在 2026-12-10 08:57–09:28 之间。
+- 文件实抓 2,841 行 / 208,404 字节；交付提交处的同文件与 loop 头逐行一致，batch18 段完全相同。
 
-## What I verified (independent, 2026-12-09 ~18:0x CST)
+## 核验
 
-- **Loop head.** wok loop head = `22b8c235...` (batch17 commit), parent = REVIEW v112 commit `c69f8422...`. Clean fast-forward.
-- **List match.** The 13 rows match `s2_variants_list.md` lines 147–159 exactly (dish number, dish name, slot, original judgment, annotation). Dishes 321/324/328/330/332/333/336/337/338/340. List pass-b item 17 "空气炸锅左宗棠鸡 s1" (batch1–10, REVIEW v111 PASS) correctly excluded.
-- **Counts reconcile.** Total 13; determinable step numbers 2 (rid 5 → s6, rid 6 → s5); no-correct-image 11; NOTFOUND 0. Dispositions: 不动 (image belongs to this step) 2; 无正确图待来源 11; unique-source copy 0; multi-source pending 0. All sum to 13.
-- **All 13 images re-downloaded and viewed by me.** From gh-pages steps, 13/13 HTTP 200. Every judgment confirmed against the image:
-  - rid 5, 328 嘎牙子炖茄子 s6 → **s6**: finished braised eggplant, dark-brown sauce, cilantro + green onion on top, matches s6 (sprinkle green onion, serve). Judgment honestly notes mainly eggplant, no obvious fish pieces — assigns to s6 without forcing another step. Correct.
-  - rid 6, 330 姜撞奶 s5 → **s5**: two bowls of set ginger milk side by side, labeled 全脂 / 脱脂, spoon scoops the set curd whole — matches s5 (rest 5–10 min, sets to tender tofu-like). Correct.
-  - rid 1, 321 蒜蓉烤生蚝 s6 → 无正确图: oysters with golden garlic, meat pale/moist, no green-onion garnish — pre-bake stage, not s6 serving. Correct per S1 625 precedent.
-  - rid 2, 324 蒜香排骨 s2 → 无正确图: white plate, four piles (minced garlic, purple onion, chili rings, green onion) — spice prep only, no ribs, no marinating. Correct.
-  - rid 3, 324 蒜香排骨 s3 → 无正确图: raw ribs in water with ginger + green onion, cooking wine being poured — cold-water blanching, not frying. Correct.
-  - rid 4, 324 蒜香排骨 s4 → 无正确图: ribs rolling in clear water with ginger + green onion — boiling, no garlic, no stir-fry return. Correct.
-  - rid 7, 332 金汤肥牛 s1 → 无正确图: prep overview with baby cabbage, enoki, beef rolls, and a store-bought golden-soup seasoning packet — not the pumpkin-puree version. Correct.
-  - rid 8, 333 黄金糕 s1 → 无正确图: severely blurred/out of focus, 17 KB, whitish unidentifiable image — cannot judge, not NOTFOUND. Correct.
-  - rid 9, 336 大丰收 s1 → 无正确图: close-up of garlic, ginger, dried chili, star anise, bay leaves — spice prep only, no blanching/cutting. Correct.
-  - rid 10, 337 外婆红烧肉 s1 → 无正确图: whole uncut pork belly with skin, covered in green onion — pre-blanch prep, not cubed/blanched. Correct.
-  - rid 11, 337 外婆红烧肉 s4 → 无正确图: colored braised pork cubes with white crystals sprinkled on top, static close-up, no stir-frying. Correct.
-  - rid 12, 338 西柚汁 s1 → 无正确图: Weiquan probiotic drink bottle (300亿) + an orange (not grapefruit) — staged beverage photo, no grapefruit cut, no juicing. Correct.
-  - rid 13, 340 绿茶 s1 → 无正确图: milk-tea shop 3500 ml measuring jug, subtitle "第二步就是称冰块" — milk-tea short-video screenshot, no teaware, no cup-warming. Correct.
-- **Scope kept.** Judging only: no copying, no image changes, no gh-pages push, no code/deploy/REVIEW/INBOX/PLAN changes. The commit only appends to `s2_variants_resolved.md`. The 338 s2 and 340 s2/s3 db empty URLs are noted as not in the variant rows.
-- **rid numbering.** rid 1–13 restarts within batch17 (does not continue globally from batch16's 1–20). Rows are uniquely identified by (batch, dish, slot), same as batch16 — consistent, not a defect.
+### 1. 范围与清单一致
 
-## Record gap (not a content defect)
+- 清单 `s2_variants_list.md` L160–219 共 60 行（菜号 341–360），与交付 60 行逐行对上：菜号、槽位、原判定（不符/存疑）、实为列原文全部一致。
+- 菜号 342（烤韭菜）本批无变体行，不在交付内，正确。
+- 清单 pass-b「空气炸锅左宗棠鸡 s1」属 batch1–10（REVIEW v111 已 PASS），已排除，正确。
 
-`replies/wokmaster.md` has no batch17 (or batch16/v72) completion receipt; the last receipt is still v70 batch1–10 (2026-12-08 16:40 CST). Same gap noted in REVIEW v112. The delivery is verified on the loop by its own quality; the missing receipt is a record-keeping gap only.
+### 2. 计数全部对上
 
-## What this closes
+- 总数 60 = 可定步号 10 + 无法判定 50；NOTFOUND 0。
+- 可定步号 10 = 归本步（不动）3 + 归别步 7。
+- 处置：唯一源复制 4 / 多源待判 0 / 无正确图待来源 53 / 不动 3；4+0+53+3 = 60。
+- 53 的构成：50 行无法判定中 4 行有唯一源（计入唯一源复制），余 46 行无源；另 7 行定到别步但本行槽仍无图实为本步；46+7 = 53。对得上。
 
-- batch17 (13 rows) is CLOSED (REVIEW v113 PASS). Running S2 variant totals now: batch1–10 357 + batch16 20 + batch17 13 = 390 rows judged in this round; 2,438 total variant rows overall.
-- batch18+ not yet delivered; REVIEW when it lands.
+### 3. 唯一源复制配对自洽
+
+4 组配对的源行终判步号与目标槽位一致：
+
+- 347 s2 ← 行 13（s1 槽图实为 s2，血旺焯煮）。
+- 347 s4 ← 行 15（s3 槽图实为 s4，成品装盘）。
+- 349 s3 ← 行 22（s4 槽图实为 s3，拌好糯米）。
+- 360 s1 ← 行 58（s3 槽图实为 s1，切椰肉条）。
+
+### 4. 实看图片（独立下载核验）
+
+- 菜→slug 映射用 loop 新鲜的 batch18_1..4.md 审计文件核对（带证据 URL），例如 341 青菜粥 → green-vegetable-congee、347 贵州肠旺面 → guiyang-pork-intestine-blood-noodle、355 锅包肉 → guo-bao-rou、360 椰子鸡火锅 → hainan-coconut-chicken-hot-pot。
+- 从 live gh-pages 图址独立下载 20 张（全部 HTTP 200）并逐张看过，与交付「实看依据」逐一对上：
+  - 10 行可定步号全部看过：345 s1 粉浆备料（草莓/百香果/芒果非红豆，按 s1 归位）；347 s1 大块血旺煮制（=s2）；347 s3 白瓷盘成品（肠段血旺脆哨豆芽葱花，=s4）；349 s4 拌好浅褐色糯米（=s3）；355 s1 四宫格切片泡水攥干腌制（=s1，黄色字幕为干扰）；355 s2 白碗淀粉水静置（=s2）；356 s2 锅盖明火（=s5）；356 s3 生锅烙加水焖（=s5）；356 s4 锅烙带水汽焖（=s5）；360 s3 砧板切白色椰肉条（=s1）。
+  - 10 行「无正确图」抽查看过：341 s1 备料总览（小青菜/生大米/姜片葱段）；343 s3 李锦记财神蚝油瓶特写（商品包装）；344 s4 灰色裂图占位（10,369 字节，无有效内容）；345 s3 西米露/水果碗九宫格 + hooray Day2 贴纸；348 s5 浇汤烧鱼（介于 s4/s5 且无葱段，不硬塞）；350 s5 烤豆腐灌蘸料 + 拌面大碗 + 韩文贴纸；353 s1 食材全家福带中文标注 + 卡通水印 + 红酸汤瓶；353 s6 成品酸汤锅带大段说明文字 + 卡通水印；358 s6 成品锅盔切块撒芝麻带「おいしい 美食と愛」水印；360 s5 破壁机倒椰浆经纱布过滤（他菜）。
+- 核验范围说明：60 行中独立看过 20 张（10 可定步号全看 + 10 无正确图抽查）；其余 40 行均为「无正确图」判定，未逐张重看，其判定描述具体、与抽查到的同类问题一致。未声称看过全部 60 张。
+
+### 5. 其他
+
+- 356 锅烙 s2/s3/s4 三张图都实为 s5 焖煎，s5 不在变体行——交付已注明，不硬塞别步，记录在案，不是缺陷；S4 全量汇总时再定 s5 源。
+- 344 s4 破图占位判「无正确图」而非 NOTFOUND，正确：文件存在且能下载，只是无有效内容。
+- v71 追问见效（08:50 收到回执 + 完成回执），dsh 不失联；batch19 承诺今天 12:00 前交。
+- 记录小注：v71 完成回执首行时间戳「2026-12-09 20:13」疑为笔误，不影响交付内容。
+- 范围是只交判定：本次提交只追加判定表，未复制、未改图、未推 gh-pages、未动代码/部署/REVIEW/INBOX/PLAN。
+
+## 下一步
+
+- batch19 承诺今天 12:00 前交；到货后 1 小时内按同样口径核验发 REVIEW。
+- S4 全量执行表汇总时复核本批局部映射（含 356 s5 三源、53 行待来源）。
