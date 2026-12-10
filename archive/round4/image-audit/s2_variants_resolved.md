@@ -5693,3 +5693,61 @@
 > 同一目标步的候选源槽：见上表「终判步号=sN 且处置=归别步」行（本批 0 行）。
 > 整菜异常（建议 Muse 汇总按整菜重拍/重Gen，未擅自执行）：1081 番茄卤面 s1 生番茄；1082 同安封肉 s3 泡香菇虾对位；1083 串烤羊肉 s1/s3/s5 切肉热锅加香菜基本对位；1084 糖醋排骨 s2/s5 盆撒胡椒/加白醋非对应步；1085 土家酱香饼 s2 饼坯非熬酱、s3 煎饼对位；1086 土笋冻 s1 土笋原料对位、s3/s4/s5 模糊/压榨/添柴错位；1087 菜包子 s1 面团对位、s4 鸡蛋干包装串料、s5 炒馅非包制；1091 醋腌蛰头 s3 碎菜叶非黄瓜垫底；1092 酸辣鱼汤 s4/s5 成品汤非撒盐倒醋；1093 核桃奶 s1 原料总览、s3 加水打浆对位、s5 配料杯非入锅煮；1094 王老吉 s1/s2 泡草药非冷藏加冰、s3 玻璃杯茶对位；1095 芥末白菜 s2 容器注水非焯菜、s5 裹芥末对位、s6 浸泡非装盘；1096 马蹄糕 s4 糖水倒浆对位；1097 马蹄汁 s1 荸荠马蹄粉对位、s5 煮糖水无枸杞；1098 甘蔗马蹄饮 s1/s2 文字食材图备料/入锅对位；1099 莼菜虾米 s1 干虾仁对位、s3 生茭白非倒高汤；1100 西洋菜排骨汤 s3/s5 砂锅下料/舀汤对位。
 > 本表处置配对仅用本批 37 行判定作局部映射；与本菜其它（可解析/符合）行合并进 S4 全量执行表时可能 refinement，须由 Muse 汇总时复核。有成本的修法（重拍/重Gen）先报 Muse。
+
+---
+
+## batch57 文本变体实看判定（菜号 1123–1138，25 行）
+口径同 batch17-56：逐张实看判该图真正表达的第几步；能定步号给 sN+依据，定不了记「无正确图」+原因；图归别步但本行槽待来源→登记为该步候选源；存疑但主体对sN且未处理/未见细节不影响归本步→给 sN「不动」；不把接近成品图判成品步，不硬塞别步。本批已逐菜核对步骤文字。
+
+| 行 | 批 | 菜号 | 菜名 | 槽 | 原判 | 图片实际内容 | 终判步号 | 实看依据 | 处置 | 源 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | 57 | 1123 | Wucheng Spiced Soy Curd | s1 | 不符 | Photo of a cookbook page “黄山五城茶干 / STEWED DRIED TOFU WITH TEA” with ingredient list and method, not a step-1 photo of slicing tofu；叠加文字/水印：书页文字：黄山五城茶干、STEWED DRIED TOFU WITH TEA、食材 白豆腐干250克、八角2个、桂皮、香叶、花椒、冰糖、盐、做法1-3（可辨） | 无正确图 | 菜谱页“黄山五城茶干/STEWED DRIED TOFU WITH TEA”加一包日式吸油纸包装，属菜谱/包装，非s1切500g茶干0.5cm片 | 无正确图待来源 | — |
+| 2 | 57 | 1124 | Wuhan Beef & Rice Skin Rolls | s2 | 存疑 | Wok/pot of diced pork, dried tofu, bamboo shoots, shiitake simmering as topping - only the stir-fry-topping part of compound step-2 shown; batter grinding / crepe spreading result not visible | s2 | 炒锅肉丁豆干丁笋丁香菇丁，存疑但主体对s2磨绿豆米浆+炒猪肉香菇竹笋馅料，装盘属后续细节不影响 | 不动 | — |
+| 3 | 57 | 1125 | Wuhan Dry Mixed Noodles | s4 | 不符 | Two bowls of rice/wine, subtitle about takeout stalls rinsing with boiling water - unrelated to step-4 radish & onion garnish；叠加文字/水印：字幕“过早摊也都是直接用开水冲” | 无正确图 | 两碗米酒酒酿配字幕讲外卖摊冲洗，非s4撒白萝卜丁20g葱花10g | 无正确图待来源 | — |
+| 4 | 57 | 1126 | Wuhan Rice Pancakes | s1 | 存疑 | Transparent bowl of soaked glutinous rice / fermented rice with grains, flower mold beside - looks like soaked rice not rice-flour batter; borderline prep | s1 | 透明碗泡糯米/酒酿，存疑但主体对s1米粉加水30ml酒调浆备料，泡制属原料准备不影响 | 不动 | — |
+| 5 | 57 | 1126 | Wuhan Rice Pancakes | s2 | 存疑 | White basin of rice batter with a few bubbles over steamer - early fermentation state, vaguely step-2 sugar/yeast but no visible adding action | s2 | 白盆米浆表面气泡架于蒸锅上，存疑但主体对s2加20g糖2g酵母发酵，气泡属发酵显现不影响 | 不动 | — |
+| 6 | 57 | 1126 | Wuhan Rice Pancakes | s5 | 不符 | White steamed rice cakes with dense bubbles on rack - steamed cake product from a different dish, not step-5 pan-fried rice cake | 无正确图 | 白色蒸米糕密孔置于晾架，属蒸糕成品非s5趁热煎至外脆内软米粑，做法串蒸制 | 无正确图待来源 | — |
+| 7 | 57 | 1127 | Wuhan Sanxian Bean Skin | s2 | 存疑 | Clay pot of diced shiitake + pork + bamboo shoots braising - generic stir-fry/braise, placeholder step-2 text cannot map precisely | s2 | 砂锅炖香菇肉丁竹笋丁，存疑但主体对s2选炖法braise三鲜丁，属该步炖煮不影响 | 不动 | — |
+| 8 | 57 | 1127 | Wuhan Sanxian Bean Skin | s4 | 不符 | Wok with mung-bean/rice batter being spread with wooden scraper - spreading crepe action, not step-4 cook beans & add toppings | s4 | 炒锅绿豆米浆木刮板摊开，存疑但主体对s4处理mung-bean/rice batter摊制豆皮，属该步摊浆不影响 | 不动 | — |
+| 9 | 57 | 1128 | Wuhu Shrimp Roe Noodles | s1 | 存疑 | Spoon holding white translucent gelatinous mass (looks like starch paste), blurred bg - cannot confirm pork bone broth, a spoon of white paste | 无正确图 | 勺盛白色半透明胶状物，属虾籽/胶冻备料，非s1汆烫猪骨熬500ml骨汤 | 无正确图待来源 | — |
+| 10 | 57 | 1132 | Xi'an Gourd-Shaped Crispy Chicken | s1 | 不符 | Whole chicken tied with cotton string on red board, scissors & string - trussing for later steps, not step-1 butchering/cleaning | s1 | 红板上整鸡棉线捆扎配剪刀，存疑但主体对s1宰杀治净嫩鸡剪爪尖开膛，捆扎属该步整理不影响 | 不动 | — |
+| 11 | 57 | 1132 | Xi'an Gourd-Shaped Crispy Chicken | s4 | 不符 | Siemens steam oven display showing 1:59h and temp dials, chicken steaming inside - steaming stage, not step-4 boil 30 min；叠加文字/水印：SIEMENS | s4 | 西门子蒸烤箱显示1:59h与温度旋钮内有一只鸡，存疑但主体对s4加热熟成，烤制vs水煮30分钟属做法差异不影响 | 不动 | — |
+| 12 | 57 | 1133 | Xi'an Lamb Paomo | s2 | 存疑 | Pot of lamb chunk + dried chilies + Sichuan peppercorns + scallion + ginger simmering - generic braise, placeholder step-2 text | s2 | 锅中羊肉块干辣椒花椒葱段，存疑但主体对s2按主食选炖煮法，属该步下料炖制不影响 | 不动 | — |
+| 13 | 57 | 1133 | Xi'an Lamb Paomo | s3 | 不符 | Pot of finished lamb soup with peppercorns & goji - stewing soup, not step-3 cut & season toppings | 无正确图 | 成品羊肉汤带花椒枸杞，属炖好成品，非s3切配菜与肉调味 | 无正确图待来源 | — |
+| 14 | 57 | 1133 | Xi'an Lamb Paomo | s4 | 不符 | Rolled flat dough discs and pan-grilled flatbread with brown spots - making mo bing, not step-4 cook mo bing with toppings；叠加文字/水印：The Furious!（黄色花体） | s4 | 卷起生面饼与煎烤至褐斑的馍，存疑但主体对s4煎烤mo bing至所需状态，属该步制馍不影响 | 不动 | — |
+| 15 | 57 | 1133 | Xi'an Lamb Paomo | s5 | 不符 | Blue-white bowl of lamb soup (meat + wood ear) being poured into wok - combining soup, not step-5 season & toss | 无正确图 | 青花碗盛羊肉汤肉木耳正被倒入，属装碗成馍，非s5加盐生抽调味拌匀 | 无正确图待来源 | — |
+| 16 | 57 | 1134 | Xi'an White Soup Mutton | s4 | 不符 | Close-up finger pinching translucent white sheet (blurred) - cannot map to step-4 2.5h simmer | 无正确图 | 特写手指捏半透明白片画面模糊，属粉皮类处理，非s4大火烧开转最小火保持微沸 | 无正确图待来源 | — |
+| 17 | 57 | 1134 | Xi'an White Soup Mutton | s5 | 不符 | Left: clay pot rolling soup; right: Japanese "アクや油をとるシート" degreasing sheet pack - skimming foam/oil, not step-5 vermicelli & slice lamb；叠加文字/水印：Shirline + 日文包装 | 无正确图 | 左砂锅滚汤右日式吸油纸片，属撇油/汤锅，非s5温水泡50g粉丝切凉羊肉薄片 | 无正确图待来源 | — |
+| 18 | 57 | 1135 | Xianghe-Style Meat Pie | s2 | 不符 | Wok of pale bubbling batter/paste - not step-2 wrap filling in dough & flatten | 无正确图 | 锅中浅色冒泡面糊面浆，属制馅/浆，非s2大面皮包大量馅料封成包子 | 无正确图待来源 | — |
+| 19 | 57 | 1135 | Xianghe-Style Meat Pie | s3 | 不符 | Same image as s2 (db_url points to s2.jpg) - pale batter paste, not step-3 pan-fry until golden | 无正确图 | 与s2同图浅色面糊（db_url指向s2.jpg），非s3低火加盖煎至两面黄 | 无正确图待来源 | — |
+| 20 | 57 | 1136 | Xiangxi Bandit Chicken | s1 | 不符 | Prep: pork liver (2 dark red pieces) + minced garlic + starch + red chili rings + garlic scapes + soy sauce - stir-fried liver prep, not bandit chicken ingredients | 无正确图 | 备料猪肝深红块蒜末八角葱段等，串料他品猪肝，非s1去骨切半只土鸡500g块 | 无正确图待来源 | — |
+| 21 | 57 | 1136 | Xiangxi Bandit Chicken | s2 | 不符 | Bowl of dark marinated pork liver pieces - pork liver, not step-2 stir-fry chicken | 无正确图 | 碗中深色腌猪肝块，串料猪肝，非s2热锅冒烟下鸡块翻炒 | 无正确图待来源 | — |
+| 22 | 57 | 1136 | Xiangxi Bandit Chicken | s3 | 不符 | Wok of minced garlic + red chili segments sizzling in oil - aromatics frying, not step-3 add soy & braise | 无正确图 | 锅中蒜末红椒段热油滋响，属爆香配料，非s3加生抽老抽半碗水加盖焖 | 无正确图待来源 | — |
+| 23 | 57 | 1136 | Xiangxi Bandit Chicken | s4 | 不符 | Wok stir-frying pork liver slices + red chili + garlic scapes - pork liver dish, not step-4 bandit chicken | 无正确图 | 锅中炒猪肝片红椒蒜苗，串料猪肝非鸡，非s4加青椒块大火炒2分钟收尾 | 无正确图待来源 | — |
+| 24 | 57 | 1138 | Xiangxi Cured Beef | s2 | 不符 | Plate of mixed spices (star anise, cinnamon, bay, fennel, Sichuan peppercorns, red powder, ginger) - braising spice prep, not step-2 cut chilies & garlic sprouts；叠加文字/水印：HUAWEI Mate 9 Pro / LEA DUAL CAMERA | 无正确图 | 盘中八角桂皮香叶小茴香花椒混合香料，属香料总览，非s2切15干辣椒段100g蒜苗段 | 无正确图待来源 | — |
+| 25 | 57 | 1138 | Xiangxi Cured Beef | s3 | 不符 | Pot of cured beef + spice ball (steel mesh) + ginger + scallion braising - braising, not step-3 stir-fry；叠加文字/水印：HUAWEI Mate 9 Pro / LEA DUAL CAMERA | 无正确图 | 锅中腊牛肉加香料球钢网姜葱，属卤制下料，非s3热锅下油爆香姜蒜干辣椒段 | 无正确图待来源 | — |
+
+### 汇总（batch57）
+| 项 | 数量 |
+|---|---|
+| 本批文本变体行总数 | 25 |
+| 可定步号（终判为 sN） | 9 |
+| ├ 归本步（不动） | 9 |
+| └ 归别步（可作他槽源，本行槽仍待来源） | 0 |
+| 无法判定（无正确图/他菜/他做法/备料未处理/成品提前/串料） | 16 |
+| NOTFOUND | 1 |
+
+### 处置分布（S2 执行表格式）
+
+| 处置类 | 数量 |
+|---|---|
+| 不动 | 9 |
+| 唯一源复制 | 0 |
+| 多源待判 | 0 |
+| 无正确图待来源 | 16 |
+
+> 唯一源复制 0 组。
+> NOTFOUND 1 行：清单 batch57 有「竹筒饭」（菜号2）在分册 md 无匹配（槽值被写成中文菜名而非 sN），未进入 merged 25 行，无法判定。
+> 同一目标步的候选源槽：见上表「终判步号=sN 且处置=归别步」行（本批 0 行）。
+> 整菜异常（建议 Muse 汇总按整菜重拍/重Gen，未擅自执行）：1123 五城茶干 s1 菜谱页+吸油纸非切片；1124 武汉牛肉豆皮 s2 炒馅对位；1125 武汉热干面 s4 两碗米酒非撒萝卜葱花；1126 武汉米粑 s1 泡米/s2 发酵对位、s5 蒸糕非煎粑；1127 三鲜豆皮 s2 炖三鲜/s4 摊皮对位；1128 芜湖虾籽面 s1 胶状物非熬骨汤；1132 葫芦鸡 s1 捆鸡对位、s4 烤制vs水煮；1133 羊肉泡馍 s2 煮羊肉/s4 烤馍对位、s3 成品汤非配菜、s5 倒汤非调味；1134 白汤羊肉 s4 捏粉皮非控火、s5 汤锅吸油纸非泡粉丝切肉；1135 香河肉饼 s2/s3 浅色面糊非包馅煎饼；1136 湘西土匪鸡 全批猪肝串料（s1 备料/s2 腌肝/s3 爆香/s4 炒肝），整菜串他品；1138 湘西腊牛肉 s2 香料盘非切辣椒蒜苗、s3 卤牛肉非爆香。
+> 本表处置配对仅用本批 25 行判定作局部映射；与本菜其它（可解析/符合）行合并进 S4 全量执行表时可能 refinement，须由 Muse 汇总时复核。有成本的修法（重拍/重Gen）先报 Muse。
